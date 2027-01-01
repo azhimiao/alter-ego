@@ -1,0 +1,51 @@
+ALTER EGO 非商业使用许可协议 1.0
+ALTER EGO Noncommercial License 1.0
+
+一、适用范围
+
+本协议适用于 ALTER EGO 项目中由权利人有权按本协议授权、且未另行标明许可的原创软件，包括相应的源代码和编译版本。各权利人保留其权利。本协议不改变第三方材料或其他单独授权材料的许可。
+
+二、非商业授权
+
+在遵守本协议的前提下，权利人授予您非独占、全球、免许可费的许可，允许您仅为非商业目的使用、复制、研究、修改本软件，并为非商业目的免费分发原版或修改版。个人学习、非商业教学、非商业科研和非营利演示可在该范围内进行。
+
+三、禁止商业使用
+
+不得将本软件的全部或部分、其编译版本或包含本软件的修改版本用于以获得商业利益或货币报酬为目的的活动，包括但不限于以下行为。
+
+1. 销售、出租、付费授权、打包转售或以本软件提供收费服务。
+2. 将本软件集成到商业产品、付费平台、订阅服务、商业 SaaS 或以广告、引流等方式获利的服务。
+3. 将本软件用于营利性业务运营、商业项目交付、收费定制或为商业产品开展研发。
+
+判断用途以实际目的为准。免费提供、改名、修改、重新编译或通过网络提供访问本身均不免除本条限制。本协议不授予商业使用权。
+
+四、再分发条件
+
+分发原版或修改版时，须随附本协议全文和适用的署名、版权及许可声明，保留 NOTICE.md 以及相关第三方声明。修改版须明确标注已作修改。不得向接收者授予本协议未授予的原软件权利，不得暗示原作者为修改版背书。
+
+五、独立授权与例外
+
+第三方库、字体、模型权重、解剖图谱和按独立许可发布的衍生材料遵循各自的条款。详见 NOTICE.md。本协议不限制这些独立许可赋予的权利，不限制适用法律允许的行为，也不影响代码托管平台条款已授予的权利。未明确授予的权利由权利人保留。
+
+六、终止与免责声明
+
+违反本协议时，本协议授予的许可自动终止。软件按现状提供，在适用法律允许的范围内不提供任何明示或默示担保。权利人在适用法律允许的范围内不承担因使用软件产生的损失或责任。本软件为研究原型，不得代替专业诊疗或紧急救助。
+
+本协议以中文为准。以下英文摘要方便阅读。
+
+English summary
+
+The original ALTER EGO software, including source and compiled forms,
+is made available for noncommercial use only. You may use, copy, study,
+modify and redistribute it at no charge for noncommercial purposes.
+Commercial exploitation of all or part of the software, including
+commercial integration, sales, paid services, monetized hosting,
+commercial operations and commercial product development, is prohibited.
+
+Redistributions must preserve this license, NOTICE.md and applicable
+attribution and third-party notices. Identify modifications. Separately
+licensed materials remain subject to their own terms. This license does
+not curtail rights under those licenses, applicable law or hosting
+platform terms. Violations terminate this grant. The software is provided
+as is, without warranties or liability to the extent permitted by law.
+The Chinese text above controls.

@@ -19,7 +19,7 @@ NAME = "ALTER-EGO-Mobile"
 TOP = (
     "ALTER EGO.exe", "启动备用.cmd", "连接安卓手机.cmd", "快速开始.txt", "README.md", "PRODUCT.md",
     "DESIGN.md", ".impeccable/design.json", "package.json", "package-lock.json",
-    ".gitignore",
+    ".gitignore", ".gitattributes", "LICENSE", "NOTICE.md", "HANDOFF.md", "Prepare-Windows.cmd",
 )
 DIRS = ("apps", "docs", "packages", "references", "runtime", "samples", "scripts", "tools")
 SKIP = frozenset({
@@ -63,6 +63,7 @@ def select():
 def validate(files: list[Path]):
     names = {p.relative_to(ROOT).as_posix() for p in files}
     required = (
+        "LICENSE", "NOTICE.md", "HANDOFF.md",
         "apps/web/out/index.html", "apps/web/out/phone/index.html", "apps/web/out/view/index.html",
         "tools/android/ALTER-EGO-Android.apk", "tools/android/host/phone_host.py",
         "apps/web/out/models/skin-female.glb", "apps/web/out/models/skin-male.glb", "apps/api/launch.py",

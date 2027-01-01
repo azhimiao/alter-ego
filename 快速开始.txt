@@ -1,5 +1,6 @@
 ALTER EGO  ·  中文移动预览版
 本机身心研究与三维解剖工作台
+仅限非商业使用。详见 LICENSE 和 NOTICE.md。
 
 GitHub 版首次使用请先阅读 README.md，按要求运行 Prepare-Windows.cmd。以下步骤适用于已准备好本机运行环境的目录。
 
