@@ -1,0 +1,221 @@
+{
+  "head": {
+    "vertices": 51450,
+    "controls": 1306,
+    "testVertices": 7570,
+    "errorMmP50P95Max": [
+      0.0145,
+      0.1122,
+      0.998
+    ],
+    "initialInverted": 0,
+    "corrections": 0,
+    "maxCorrectionMm": 0.0,
+    "minDeterminant": 0.2481153169422842,
+    "maxDeterminant": 1.3071649880584426
+  },
+  "thorax": {
+    "vertices": 203425,
+    "controls": 2581,
+    "testVertices": 43259,
+    "errorMmP50P95Max": [
+      0.1072,
+      2.2434,
+      35.549
+    ],
+    "initialInverted": 2330,
+    "corrections": 336,
+    "maxCorrectionMm": 15.185503179986917,
+    "minDeterminant": 0.03464304427113044,
+    "maxDeterminant": 2.246553885444445
+  },
+  "leg": {
+    "vertices": 5976,
+    "controls": 1409,
+    "testVertices": 2247,
+    "errorMmP50P95Max": [
+      0.1608,
+      1.1168,
+      6.2627
+    ],
+    "initialInverted": 0,
+    "corrections": 0,
+    "maxCorrectionMm": 0.0,
+    "minDeterminant": 0.13700787916163482,
+    "maxDeterminant": 2.501888331302755
+  },
+  "maleContact": {
+    "exposedBeforeEachPass": [
+      334,
+      0
+    ],
+    "verticesOver01mmAndMaxMm": {
+      "adductors_r": [
+        36,
+        1.8592
+      ],
+      "arteries_arm_l": [
+        59,
+        1.9859
+      ],
+      "arteries_arm_r": [
+        163,
+        5.0662
+      ],
+      "arteries_leg_r": [
+        21,
+        1.6611
+      ],
+      "forearm_muscles_r": [
+        56,
+        2.0857
+      ],
+      "gluteal_l": [
+        114,
+        3.6114
+      ],
+      "gluteal_r": [
+        17,
+        2.0957
+      ],
+      "hand_l": [
+        42,
+        2.1446
+      ],
+      "hand_r": [
+        90,
+        4.6438
+      ],
+      "neck_muscles_l": [
+        151,
+        2.911
+      ],
+      "neck_muscles_r": [
+        132,
+        3.4202
+      ],
+      "quadriceps_l": [
+        48,
+        2.4983
+      ],
+      "quadriceps_r": [
+        28,
+        2.2033
+      ],
+      "veins_arm_l": [
+        18,
+        2.6774
+      ],
+      "veins_arm_r": [
+        126,
+        5.368
+      ],
+      "veins_leg_l": [
+        713,
+        7.8416
+      ],
+      "veins_leg_r": [
+        794,
+        9.873
+      ]
+    }
+  },
+  "femaleContact": {
+    "exposedBeforeEachPass": [
+      3511,
+      20,
+      3,
+      0
+    ],
+    "verticesOver01mmAndMaxMm": {
+      "adductors_l": [
+        21,
+        1.5728
+      ],
+      "adductors_r": [
+        59,
+        6.829
+      ],
+      "arteries_arm_l": [
+        694,
+        6.9921
+      ],
+      "arteries_arm_r": [
+        748,
+        6.6858
+      ],
+      "arteries_leg_r": [
+        88,
+        2.5019
+      ],
+      "forearm_muscles_l": [
+        450,
+        9.254
+      ],
+      "forearm_muscles_r": [
+        498,
+        9.2704
+      ],
+      "gluteal_l": [
+        52,
+        5.0126
+      ],
+      "gluteal_r": [
+        19,
+        8.152
+      ],
+      "hamstrings_l": [
+        14,
+        1.5604
+      ],
+      "hand_l": [
+        679,
+        5.121
+      ],
+      "hand_muscles_l": [
+        386,
+        6.6526
+      ],
+      "hand_muscles_r": [
+        501,
+        6.5741
+      ],
+      "hand_r": [
+        654,
+        5.6761
+      ],
+      "neck_muscles_l": [
+        103,
+        2.2808
+      ],
+      "neck_muscles_r": [
+        109,
+        2.3361
+      ],
+      "quadriceps_l": [
+        108,
+        13.0078
+      ],
+      "quadriceps_r": [
+        80,
+        11.6211
+      ],
+      "veins_arm_l": [
+        678,
+        8.549
+      ],
+      "veins_arm_r": [
+        743,
+        9.6363
+      ],
+      "veins_leg_l": [
+        911,
+        20.9791
+      ],
+      "veins_leg_r": [
+        986,
+        20.9994
+      ]
+    }
+  }
+}

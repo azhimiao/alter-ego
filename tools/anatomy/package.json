@@ -1,0 +1,15 @@
+{
+  "name": "alter-ego-atlas-build",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reproducible atlas authoring utilities. Models and coordinate data use CC BY-SA 4.0.",
+  "devDependencies": {
+    "@gltf-transform/core": "4.2.1",
+    "@gltf-transform/extensions": "4.2.1",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "meshoptimizer": "1.0.1",
+    "open-anatomy-3d": "0.1.0",
+    "three": "0.180.0"
+  }
+}

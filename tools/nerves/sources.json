@@ -1,0 +1,742 @@
+{
+  "repository": "https://github.com/olivercase/body_parts_3d_api",
+  "commit": "fd527e6f4daf732fd814314d9257df5877b844bc",
+  "sourceLicense": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+  "objects": {
+    "FJ3893": {
+      "bp": "BP29166",
+      "fma": "FMA80540",
+      "name": "Trunk of right auriculotemporal nerve",
+      "sha256": "1a2820984531bce032339479d2206e1908f3512a7f40ad18b255f68324d9a36a",
+      "path": "meshes/FJ3893_BP29166_FMA80540_Trunk of right auriculotemporal nerve.obj"
+    },
+    "FJ3896": {
+      "bp": "BP29352",
+      "fma": "FMA53311",
+      "name": "Buccal branch of right facial nerve",
+      "sha256": "76e5894cb39a6dae74745dd8cd05038f34a10d4ab5d897b5172f9b11a3476950",
+      "path": "meshes/FJ3896_BP29352_FMA53311_Buccal branch of right facial nerve.obj"
+    },
+    "FJ3897": {
+      "bp": "BP29111",
+      "fma": "FMA53067",
+      "name": "Right buccal nerve",
+      "sha256": "2f5b9de8f0879b7b6dcd72d759ed98d079637c4c31dce3bb5bf0388b9efc19c5",
+      "path": "meshes/FJ3897_BP29111_FMA53067_Right buccal nerve.obj"
+    },
+    "FJ3898": {
+      "bp": "BP29302",
+      "fma": "FMA53398",
+      "name": "Cervical branch of right facial nerve",
+      "sha256": "37fc40c0f053ffe99538b456b443edc94832c7d86af9da83a80e00d088e121b0",
+      "path": "meshes/FJ3898_BP29302_FMA53398_Cervical branch of right facial nerve.obj"
+    },
+    "FJ3899": {
+      "bp": "BP29410",
+      "fma": "FMA65421",
+      "name": "Trunk of right facial nerve",
+      "sha256": "b9a13f88f9282463941529d7b081e5885fa650071b17b8dfc4fde0bec675b600",
+      "path": "meshes/FJ3899_BP29410_FMA65421_Trunk of right facial nerve.obj"
+    },
+    "FJ3901": {
+      "bp": "BP29500",
+      "fma": "FMA50894",
+      "name": "Left glossopharyngeal nerve",
+      "sha256": "75b6042e1038a077c1c26e4158cc51930a4fa61749603a07f2d8131882f83d8c",
+      "path": "meshes/FJ3901_BP29500_FMA50894_Left glossopharyngeal nerve.obj"
+    },
+    "FJ3903": {
+      "bp": "BP29069",
+      "fma": "FMA80518",
+      "name": "Trunk of right inferior alveolar nerve",
+      "sha256": "2eab9520e09631b4d0b618204dfdf480f07a29f5d1c4954c3bfe72fcda5b3aa3",
+      "path": "meshes/FJ3903_BP29069_FMA80518_Trunk of right inferior alveolar nerve.obj"
+    },
+    "FJ3923": {
+      "bp": "BP29761",
+      "fma": "FMA80695",
+      "name": "Trunk of left recurrent laryngeal nerve",
+      "sha256": "d7a4d859120d395bc487b1ceb87f46d4e5157926802371da94ec9e2edc5a8164",
+      "path": "meshes/FJ3923_BP29761_FMA80695_Trunk of left recurrent laryngeal nerve.obj"
+    },
+    "FJ3926": {
+      "bp": "BP29477",
+      "fma": "FMA18157",
+      "name": "Trunk of left vagus nerve",
+      "sha256": "d9a723878f9fc77ca8e82778dcbd08a40fc27b5d3880c404f30747f854d3074c",
+      "path": "meshes/FJ3926_BP29477_FMA18157_Trunk of left vagus nerve.obj"
+    },
+    "FJ3928": {
+      "bp": "BP29554",
+      "fma": "FMA81015",
+      "name": "Trunk of left accessory nerve",
+      "sha256": "77f13262c3670ff37fc3b9b0a25710a4c8bf226a80280d2abbc4c2fd8557cd47",
+      "path": "meshes/FJ3928_BP29554_FMA81015_Trunk of left accessory nerve.obj"
+    },
+    "FJ3931": {
+      "bp": "BP29210",
+      "fma": "FMA80541",
+      "name": "Trunk of left auriculotemporal nerve",
+      "sha256": "3c52884c9eb53a7d4b2f5183b95bc9f3b49a00d256b9d3fb875ca561f46f15f6",
+      "path": "meshes/FJ3931_BP29210_FMA80541_Trunk of left auriculotemporal nerve.obj"
+    },
+    "FJ3934": {
+      "bp": "BP29347",
+      "fma": "FMA53312",
+      "name": "Buccal branch of left facial nerve",
+      "sha256": "48441f4fa6ed429d30d34c85346c2c4e3295f6cd7b3b1ea6e2f0d73c684482a4",
+      "path": "meshes/FJ3934_BP29347_FMA53312_Buccal branch of left facial nerve.obj"
+    },
+    "FJ3935": {
+      "bp": "BP29164",
+      "fma": "FMA53068",
+      "name": "Left buccal nerve",
+      "sha256": "51d301007c9d8587bcf90f8d10a04252632a21ad109e46be86f57c11e019b83c",
+      "path": "meshes/FJ3935_BP29164_FMA53068_Left buccal nerve.obj"
+    },
+    "FJ3936": {
+      "bp": "BP29357",
+      "fma": "FMA53399",
+      "name": "Cervical branch of left facial nerve",
+      "sha256": "25cbcd7e3810161533c9ae6403106abfb66493fd3f968108c7cb0590400c44be",
+      "path": "meshes/FJ3936_BP29357_FMA53399_Cervical branch of left facial nerve.obj"
+    },
+    "FJ3938": {
+      "bp": "BP29462",
+      "fma": "FMA65422",
+      "name": "Trunk of left facial nerve",
+      "sha256": "11e87253b185411f5d8755b26547b421936b20263dbd01fe77bd05af111a4ec9",
+      "path": "meshes/FJ3938_BP29462_FMA65422_Trunk of left facial nerve.obj"
+    },
+    "FJ3939": {
+      "bp": "BP29500",
+      "fma": "FMA50894",
+      "name": "Left glossopharyngeal nerve",
+      "sha256": "b5974899a90d02463da0385030c9105cbcb37e71f4e34d0b8d4d9b13a5b66291",
+      "path": "meshes/FJ3939_BP29500_FMA50894_Left glossopharyngeal nerve.obj"
+    },
+    "FJ3941": {
+      "bp": "BP29459",
+      "fma": "FMA80483",
+      "name": "Trunk of left hypoglossal nerve",
+      "sha256": "bdef6f96d99391903b39322a760318ecaaa0aa534efe21796004bc81a7fa5d73",
+      "path": "meshes/FJ3941_BP29459_FMA80483_Trunk of left hypoglossal nerve.obj"
+    },
+    "FJ3942": {
+      "bp": "BP29102",
+      "fma": "FMA80519",
+      "name": "Trunk of left inferior alveolar nerve",
+      "sha256": "47f86e1c2bd4aefa937b1e30c56fdb7371c94564ef58161b9fa44485e8317bab",
+      "path": "meshes/FJ3942_BP29102_FMA80519_Trunk of left inferior alveolar nerve.obj"
+    },
+    "FJ3949": {
+      "bp": "BP29199",
+      "fma": "FMA80512",
+      "name": "Trunk of left lingual nerve",
+      "sha256": "fc111c90759c98a8884557b3dc6fc1dbf8dec735ff6a1ab96b163b0eafc392bd",
+      "path": "meshes/FJ3949_BP29199_FMA80512_Trunk of left lingual nerve.obj"
+    },
+    "FJ3951": {
+      "bp": "BP29377",
+      "fma": "FMA52998",
+      "name": "Left mandibular nerve",
+      "sha256": "258363cb099ac440b381d0770b4b3c342ba01cc99a376f3860a54280f96d1117",
+      "path": "meshes/FJ3951_BP29377_FMA52998_Left mandibular nerve.obj"
+    },
+    "FJ3952": {
+      "bp": "BP29350",
+      "fma": "FMA53367",
+      "name": "Marginal mandibular branch of left facial nerve",
+      "sha256": "09bfef79c73f8403193e446bf31392cfff2944293f7e528fd5f260fcddbd3ca3",
+      "path": "meshes/FJ3952_BP29350_FMA53367_Marginal mandibular branch of left facial nerve.obj"
+    },
+    "FJ3953": {
+      "bp": "BP29133",
+      "fma": "FMA53105",
+      "name": "Left masseteric nerve",
+      "sha256": "a48bd762e1328199f01b85ca0d4acdde7240da0557fe81dbda080af5bd2d5ee7",
+      "path": "meshes/FJ3953_BP29133_FMA53105_Left masseteric nerve.obj"
+    },
+    "FJ3954": {
+      "bp": "BP29330",
+      "fma": "FMA80595",
+      "name": "Trunk of left maxillary nerve",
+      "sha256": "3e079970c3f9693ffd478eafc0185f454edd3c6694165cb6ac0d73a99d17910b",
+      "path": "meshes/FJ3954_BP29330_FMA80595_Trunk of left maxillary nerve.obj"
+    },
+    "FJ3956": {
+      "bp": "BP28937",
+      "fma": "FMA53252",
+      "name": "Left mental nerve",
+      "sha256": "fa99a0de8a38dde67a7c5e19a7a86aca6b4e02f456fa0f52e8833f9b1a0097bb",
+      "path": "meshes/FJ3956_BP28937_FMA53252_Left mental nerve.obj"
+    },
+    "FJ3964": {
+      "bp": "BP29185",
+      "fma": "FMA53287",
+      "name": "Occipital branch of left posterior auricular nerve",
+      "sha256": "a8574c2831da4a4c26075ab5fe459d559aa02d5cddc05447a60adb79ace79cc9",
+      "path": "meshes/FJ3964_BP29185_FMA53287_Occipital branch of left posterior auricular nerve.obj"
+    },
+    "FJ3973": {
+      "bp": "BP29299",
+      "fma": "FMA80806",
+      "name": "Trunk of left posterior auricular nerve",
+      "sha256": "234271390320724163cbf55c77243b3d1afa1e3cace71142b6448c801dee2fb3",
+      "path": "meshes/FJ3973_BP29299_FMA80806_Trunk of left posterior auricular nerve.obj"
+    },
+    "FJ3979": {
+      "bp": "BP29341",
+      "fma": "FMA80828",
+      "name": "Trunk of temporal branch of left facial nerve",
+      "sha256": "ce680d0639aadc62c6e18942ed7af63a364d3204c904ecd6f7059b6344bd28be",
+      "path": "meshes/FJ3979_BP29341_FMA80828_Trunk of temporal branch of left facial nerve.obj"
+    },
+    "FJ3980": {
+      "bp": "BP29463",
+      "fma": "FMA65424",
+      "name": "Trunk of left trigeminal nerve",
+      "sha256": "f7e1789b0df8a66ffad551245e3d2043a79f38764669d995a7ab69d650661d0e",
+      "path": "meshes/FJ3980_BP29463_FMA65424_Trunk of left trigeminal nerve.obj"
+    },
+    "FJ3982": {
+      "bp": "BP29360",
+      "fma": "FMA80847",
+      "name": "Trunk of zygomatic branch of left facial nerve",
+      "sha256": "e94ea3c1e818677f7b160d1cdff827430a1c662ad1921ebf7b64d147a11c8a1d",
+      "path": "meshes/FJ3982_BP29360_FMA80847_Trunk of zygomatic branch of left facial nerve.obj"
+    },
+    "FJ3984": {
+      "bp": "BP29156",
+      "fma": "FMA80511",
+      "name": "Trunk of right lingual nerve",
+      "sha256": "ee5a91f1c971091bfa3398f7d102669308fe82380e22563a81369ecf00c2d8a1",
+      "path": "meshes/FJ3984_BP29156_FMA80511_Trunk of right lingual nerve.obj"
+    },
+    "FJ3985": {
+      "bp": "BP29281",
+      "fma": "FMA52997",
+      "name": "Right mandibular nerve",
+      "sha256": "a82827feaf5225334b8f5985c1df076f1fa8b1d1eb83b83ec7541c2716d7e2b8",
+      "path": "meshes/FJ3985_BP29281_FMA52997_Right mandibular nerve.obj"
+    },
+    "FJ3986": {
+      "bp": "BP29323",
+      "fma": "FMA53366",
+      "name": "Marginal mandibular branch of right facial nerve",
+      "sha256": "80a6d4373045f7517d8f260a4bd190fef198cc3d847346e874e3f5c57050e99f",
+      "path": "meshes/FJ3986_BP29323_FMA53366_Marginal mandibular branch of right facial nerve.obj"
+    },
+    "FJ3987": {
+      "bp": "BP29127",
+      "fma": "FMA53104",
+      "name": "Right masseteric nerve",
+      "sha256": "74c93dcd7b7cde15193c6df645ac0820e1988ef7dc21f0bee9f6c0af8ccaf568",
+      "path": "meshes/FJ3987_BP29127_FMA53104_Right masseteric nerve.obj"
+    },
+    "FJ3988": {
+      "bp": "BP29403",
+      "fma": "FMA80594",
+      "name": "Trunk of right maxillary nerve",
+      "sha256": "4d33aeccaf8e6c2f637cabb7179b4892f7a6bff650496463115b8b8c01484fd2",
+      "path": "meshes/FJ3988_BP29403_FMA80594_Trunk of right maxillary nerve.obj"
+    },
+    "FJ3990": {
+      "bp": "BP28919",
+      "fma": "FMA53251",
+      "name": "Right mental nerve",
+      "sha256": "cac2afe3a3e1de780161592f430b2734420e6535ed5b1115dc5070fe29db42d5",
+      "path": "meshes/FJ3990_BP28919_FMA53251_Right mental nerve.obj"
+    },
+    "FJ3998": {
+      "bp": "BP29193",
+      "fma": "FMA53286",
+      "name": "Occipital branch of right posterior auricular nerve",
+      "sha256": "8740a2827b8403d9b8b3b69a3c2d9b549cbac6e1c3564b8a5ebea25242e77fae",
+      "path": "meshes/FJ3998_BP29193_FMA53286_Occipital branch of right posterior auricular nerve.obj"
+    },
+    "FJ4001": {
+      "bp": "BP29285",
+      "fma": "FMA80805",
+      "name": "Trunk of right posterior auricular nerve",
+      "sha256": "f6be92e38f7139381d0c1ea43be98fe2da0ad068c01c17bd28e8e5a6b813ad49",
+      "path": "meshes/FJ4001_BP29285_FMA80805_Trunk of right posterior auricular nerve.obj"
+    },
+    "FJ4021": {
+      "bp": "BP29389",
+      "fma": "FMA80694",
+      "name": "Trunk of right recurrent laryngeal nerve",
+      "sha256": "788f9eee2f853038749d9de7f7158d31666ccdc292143ba661afad7047de5fac",
+      "path": "meshes/FJ4021_BP29389_FMA80694_Trunk of right recurrent laryngeal nerve.obj"
+    },
+    "FJ4024": {
+      "bp": "BP29476",
+      "fma": "FMA18151",
+      "name": "Trunk of right vagus nerve",
+      "sha256": "be374d656c6ec642a93681673744d0330b06d70a84d0dd53bcd3dcde870284df",
+      "path": "meshes/FJ4024_BP29476_FMA18151_Trunk of right vagus nerve.obj"
+    },
+    "FJ4025": {
+      "bp": "BP29541",
+      "fma": "FMA81014",
+      "name": "Trunk of right accessory nerve",
+      "sha256": "f61eb9a8d12433202449935ff9b051ecb7012d305cfcd4cb25a7c79da31ac23d",
+      "path": "meshes/FJ4025_BP29541_FMA81014_Trunk of right accessory nerve.obj"
+    },
+    "FJ4027": {
+      "bp": "BP29430",
+      "fma": "FMA80482",
+      "name": "Trunk of right hypoglossal nerve",
+      "sha256": "680000147b0ac768185da3310b3aaf910889d8428fd5891a8db3e1d2f32d320f",
+      "path": "meshes/FJ4027_BP29430_FMA80482_Trunk of right hypoglossal nerve.obj"
+    },
+    "FJ4038": {
+      "bp": "BP29432",
+      "fma": "FMA65423",
+      "name": "Trunk of right trigeminal nerve",
+      "sha256": "e9169b6ac3881ded050f2fd6c7605cc4692d1b3696a0567154fc68c60aad5bc4",
+      "path": "meshes/FJ4038_BP29432_FMA65423_Trunk of right trigeminal nerve.obj"
+    },
+    "FJ4040": {
+      "bp": "BP29394",
+      "fma": "FMA80827",
+      "name": "Trunk of temporal branch of right facial nerve",
+      "sha256": "88a32aa7f67701ff5cf919c53e878bfe27a36c8b3a028593a9e650338dbed642",
+      "path": "meshes/FJ4040_BP29394_FMA80827_Trunk of temporal branch of right facial nerve.obj"
+    },
+    "FJ4041": {
+      "bp": "BP29335",
+      "fma": "FMA80846",
+      "name": "Trunk of zygomatic branch of right facial nerve",
+      "sha256": "342d43a3a773f420bbda1c3767ca6a4b7faf4eae51236ec4a76db97c10d82fdf",
+      "path": "meshes/FJ4041_BP29335_FMA80846_Trunk of zygomatic branch of right facial nerve.obj"
+    },
+    "FJ4156": {
+      "bp": "BP29455",
+      "fma": "FMA6201",
+      "name": "Pericardial branch of phrenic nerve",
+      "sha256": "b52a9b3469141b1fae1905f8d98551baa859ff2d97ee4153821970dc39449258",
+      "path": "meshes/FJ4156_BP29455_FMA6201_Pericardial branch of phrenic nerve.obj"
+    },
+    "FJ4157": {
+      "bp": "BP29423",
+      "fma": "FMA65387",
+      "name": "Trunk of left phrenic nerve",
+      "sha256": "8f0b011b7675e9484f6779d05368853541cd498971e31ff0e024d8bdc8971fa7",
+      "path": "meshes/FJ4157_BP29423_FMA65387_Trunk of left phrenic nerve.obj"
+    },
+    "FJ4158": {
+      "bp": "BP29313",
+      "fma": "FMA65326",
+      "name": "Left anterior interosseous nerve",
+      "sha256": "8dfe1d72b88241c98e172662d81ac35440f848aca553475caca50090b3ba21b1",
+      "path": "meshes/FJ4158_BP29313_FMA65326_Left anterior interosseous nerve.obj"
+    },
+    "FJ4159": {
+      "bp": "BP29800",
+      "fma": "FMA8922",
+      "name": "Anterior cutaneous branch of left first intercostal nerve",
+      "sha256": "f2342030606f6555098659bdd09e806e8650fb3dda298e6e1cc387cc6bee5215",
+      "path": "meshes/FJ4159_BP29800_FMA8922_Anterior cutaneous branch of left first intercostal nerve.obj"
+    },
+    "FJ4163": {
+      "bp": "BP29795",
+      "fma": "FMA6115",
+      "name": "Anterior cutaneous branch of left second intercostal nerve",
+      "sha256": "011f5a6487e6e919695e114c498e35cfb35f41aed2e06b3714da0a3a2d1eb8d0",
+      "path": "meshes/FJ4163_BP29795_FMA6115_Anterior cutaneous branch of left second intercostal nerve.obj"
+    },
+    "FJ4171": {
+      "bp": "BP29488",
+      "fma": "FMA37074",
+      "name": "Left axillary nerve",
+      "sha256": "ba5be7fa0836ccfa72b016da504ab8ff04498c053d3ca4f5cf6b7ff18940418d",
+      "path": "meshes/FJ4171_BP29488_FMA37074_Left axillary nerve.obj"
+    },
+    "FJ4172": {
+      "bp": "BP29806",
+      "fma": "FMA37071",
+      "name": "Left radial nerve",
+      "sha256": "a6cd726af7026964e340fdae14c1dc22a8c8fbe0ed8996c937709e83a4cef909",
+      "path": "meshes/FJ4172_BP29806_FMA37071_Left radial nerve.obj"
+    },
+    "FJ4173": {
+      "bp": "BP29081",
+      "fma": "FMA65396",
+      "name": "Trunk of left great auricular nerve",
+      "sha256": "82f55fb034d158ce9c7a767e7e52fc5e598c149f2f9e2a9265c7c553acdcd3ba",
+      "path": "meshes/FJ4173_BP29081_FMA65396_Trunk of left great auricular nerve.obj"
+    },
+    "FJ4174": {
+      "bp": "BP29305",
+      "fma": "FMA85332",
+      "name": "Trunk of left first intercostal nerve",
+      "sha256": "46617af185bdc1d74b152120664ef2146ac553e30366798bd0f8dfa18b7dac29",
+      "path": "meshes/FJ4174_BP29305_FMA85332_Trunk of left first intercostal nerve.obj"
+    },
+    "FJ4178": {
+      "bp": "BP29343",
+      "fma": "FMA85334",
+      "name": "Trunk of left second intercostal nerve",
+      "sha256": "d49324805db7d3ecfaec13bde329278c658bfd417d33343ec4809d5231b0615a",
+      "path": "meshes/FJ4178_BP29343_FMA85334_Trunk of left second intercostal nerve.obj"
+    },
+    "FJ4185": {
+      "bp": "BP29040",
+      "fma": "FMA65908",
+      "name": "Left second intercostobrachial nerve",
+      "sha256": "9f467fa539885021336d9800ba581f7dea01aba5478d34d940ca6fd7e07f26f9",
+      "path": "meshes/FJ4185_BP29040_FMA65908_Left second intercostobrachial nerve.obj"
+    },
+    "FJ4197": {
+      "bp": "BP29803",
+      "fma": "FMA6752",
+      "name": "Lateral cutaneous branch of left first intercostal nerve",
+      "sha256": "c9545d536395b7f1e7abdb333040021fcfc92157e08c2031266fb8e15c932821",
+      "path": "meshes/FJ4197_BP29803_FMA6752_Lateral cutaneous branch of left first intercostal nerve.obj"
+    },
+    "FJ4209": {
+      "bp": "BP29800",
+      "fma": "FMA8922",
+      "name": "Anterior cutaneous branch of left first intercostal nerve",
+      "sha256": "33a4919560df3ea0a4391d234540396e39447bc22cfa6f4066e8d30d0a851918",
+      "path": "meshes/FJ4209_BP29800_FMA8922_Anterior cutaneous branch of left first intercostal nerve.obj"
+    },
+    "FJ4213": {
+      "bp": "BP29795",
+      "fma": "FMA6115",
+      "name": "Anterior cutaneous branch of left second intercostal nerve",
+      "sha256": "ab74313bb7e1c9974b1095c80f925bcae65d9a9a09ceff0a4c8df1c77687ca93",
+      "path": "meshes/FJ4213_BP29795_FMA6115_Anterior cutaneous branch of left second intercostal nerve.obj"
+    },
+    "FJ4221": {
+      "bp": "BP28988",
+      "fma": "FMA65389",
+      "name": "Left lesser occipital nerve",
+      "sha256": "879fc0bde040b9ba28fe0f78a4fcf02fea3e24bd69193f85cb6cd3c375dab314",
+      "path": "meshes/FJ4221_BP28988_FMA65389_Left lesser occipital nerve.obj"
+    },
+    "FJ4222": {
+      "bp": "BP29235",
+      "fma": "FMA79667",
+      "name": "Trunk of left long thoracic nerve",
+      "sha256": "4fb3e702f359607165b89d30d4d94c6883d64e9f878583db223fb5187a9062ae",
+      "path": "meshes/FJ4222_BP29235_FMA79667_Trunk of left long thoracic nerve.obj"
+    },
+    "FJ4223": {
+      "bp": "BP29528",
+      "fma": "FMA65295",
+      "name": "Left medial pectoral nerve",
+      "sha256": "3ba80e21c2805f78aa0c8067342c5a644b08745515e2b928f4abd33d2bee32ae",
+      "path": "meshes/FJ4223_BP29528_FMA65295_Left medial pectoral nerve.obj"
+    },
+    "FJ4224": {
+      "bp": "BP29809",
+      "fma": "FMA37068",
+      "name": "Left median nerve",
+      "sha256": "0005af3008aa7ae05d1c8900bd559458f897d89fc99c4899323195af81ba99e3",
+      "path": "meshes/FJ4224_BP29809_FMA37068_Left median nerve.obj"
+    },
+    "FJ4225": {
+      "bp": "BP29815",
+      "fma": "FMA37066",
+      "name": "Left musculocutaneous nerve",
+      "sha256": "33bcb8e18b548e418eaef9905d8639382498628b0937a2faba4b43b2d257e303",
+      "path": "meshes/FJ4225_BP29815_FMA37066_Left musculocutaneous nerve.obj"
+    },
+    "FJ4226": {
+      "bp": "BP29455",
+      "fma": "FMA6201",
+      "name": "Pericardial branch of phrenic nerve",
+      "sha256": "d3f8a433870376379548dbe56681a08da7878626188da6f51e5fe241842c67b9",
+      "path": "meshes/FJ4226_BP29455_FMA6201_Pericardial branch of phrenic nerve.obj"
+    },
+    "FJ4240": {
+      "bp": "BP29806",
+      "fma": "FMA37071",
+      "name": "Left radial nerve",
+      "sha256": "b7bbc22a41bcfc72af2c1a9b6fedd888e372d784887ef4d7400f079e678f698d",
+      "path": "meshes/FJ4240_BP29806_FMA37071_Left radial nerve.obj"
+    },
+    "FJ4241": {
+      "bp": "BP29108",
+      "fma": "FMA79671",
+      "name": "Trunk of left subclavian nerve",
+      "sha256": "b27ca8eaf3d1050b81333c317d2ea749fde10da49a43d51a5c5c47fb84edf350",
+      "path": "meshes/FJ4241_BP29108_FMA79671_Trunk of left subclavian nerve.obj"
+    },
+    "FJ4242": {
+      "bp": "BP29426",
+      "fma": "FMA65306",
+      "name": "Left superior subscapular nerve",
+      "sha256": "b73b9361cbfbc1acee0ef817cb279f9d80f1ea7c006cbacffd0673dd5e63343a",
+      "path": "meshes/FJ4242_BP29426_FMA65306_Left superior subscapular nerve.obj"
+    },
+    "FJ4243": {
+      "bp": "BP29488",
+      "fma": "FMA37074",
+      "name": "Left axillary nerve",
+      "sha256": "1744a5584078ab48f0a1fd4e4c06efefd304c61208eda1f2792d17d745179d12",
+      "path": "meshes/FJ4243_BP29488_FMA37074_Left axillary nerve.obj"
+    },
+    "FJ4244": {
+      "bp": "BP29533",
+      "fma": "FMA65416",
+      "name": "Left supraclavicular nerve",
+      "sha256": "87ec4b0e8a2b26d9bd68b76692583907e77495006c04cc27c2ec40f0268027da",
+      "path": "meshes/FJ4244_BP29533_FMA65416_Left supraclavicular nerve.obj"
+    },
+    "FJ4245": {
+      "bp": "BP29808",
+      "fma": "FMA7023",
+      "name": "Trunk of left first thoracic nerve",
+      "sha256": "730268434b74e1ae81dc620a8b841836a9212fbff2cbd201f0a3a1fde4439034",
+      "path": "meshes/FJ4245_BP29808_FMA7023_Trunk of left first thoracic nerve.obj"
+    },
+    "FJ4248": {
+      "bp": "BP29807",
+      "fma": "FMA7025",
+      "name": "Trunk of left second thoracic nerve",
+      "sha256": "0248dfe17771bcf2f714318160d7f184cb3127473096329899efc3a946feaee8",
+      "path": "meshes/FJ4248_BP29807_FMA7025_Trunk of left second thoracic nerve.obj"
+    },
+    "FJ4256": {
+      "bp": "BP29546",
+      "fma": "FMA65292",
+      "name": "Left thoracodorsal nerve",
+      "sha256": "97fbf447a823d44529a6f69a382395cad552bda6200a9ffa53d06c9f7b3724c2",
+      "path": "meshes/FJ4256_BP29546_FMA65292_Left thoracodorsal nerve.obj"
+    },
+    "FJ4257": {
+      "bp": "BP29547",
+      "fma": "FMA55173",
+      "name": "Left transverse cervical nerve",
+      "sha256": "de235ed7814f81c43919c28cd13ab6501b05f6b1a85ace86b0a98d4de34f91f7",
+      "path": "meshes/FJ4257_BP29547_FMA55173_Left transverse cervical nerve.obj"
+    },
+    "FJ4258": {
+      "bp": "BP29812",
+      "fma": "FMA37321",
+      "name": "Left ulnar nerve",
+      "sha256": "e83c41c5d566d299f56e4e68ae45022fa7b41a649e4a2a6e4de1cc6ba17ad38f",
+      "path": "meshes/FJ4258_BP29812_FMA37321_Left ulnar nerve.obj"
+    },
+    "FJ4260": {
+      "bp": "BP29456",
+      "fma": "FMA6442",
+      "name": "Left first cervical nerve",
+      "sha256": "105b1717c2f70059928f164a575199ebdf801905c80372c3be1228aff88fb9af",
+      "path": "meshes/FJ4260_BP29456_FMA6442_Left first cervical nerve.obj"
+    },
+    "FJ4261": {
+      "bp": "BP29310",
+      "fma": "FMA7003",
+      "name": "Trunk of left second cervical nerve",
+      "sha256": "7c350173fe65eacc6f48aff7a2c224e6f1f904e63f05fe41cec69f42d902e746",
+      "path": "meshes/FJ4261_BP29310_FMA7003_Trunk of left second cervical nerve.obj"
+    },
+    "FJ4262": {
+      "bp": "BP29408",
+      "fma": "FMA7005",
+      "name": "Trunk of left third cervical nerve",
+      "sha256": "a13f145f88a653114ecdef8f416bb29cc1237cccd254ec03ec6b405103c2c252",
+      "path": "meshes/FJ4262_BP29408_FMA7005_Trunk of left third cervical nerve.obj"
+    },
+    "FJ4263": {
+      "bp": "BP29309",
+      "fma": "FMA7007",
+      "name": "Trunk of left fourth cervical nerve",
+      "sha256": "94f418aa78b950bf3f39ebe6086795c6c66c0fee49c5ed795f6523d0c4f21eb0",
+      "path": "meshes/FJ4263_BP29309_FMA7007_Trunk of left fourth cervical nerve.obj"
+    },
+    "FJ4264": {
+      "bp": "BP29324",
+      "fma": "FMA24105",
+      "name": "Trunk of left fifth cervical nerve",
+      "sha256": "c45e251cfc015a3fd9834805a55e29fb3123485d3bc321af2b1442fa975d9c00",
+      "path": "meshes/FJ4264_BP29324_FMA24105_Trunk of left fifth cervical nerve.obj"
+    },
+    "FJ4265": {
+      "bp": "BP29315",
+      "fma": "FMA7011",
+      "name": "Trunk of left sixth cervical nerve",
+      "sha256": "4f8c708b7a866609078ce513432b060fd9bf04f2b899aef52ebaf9c8af13a200",
+      "path": "meshes/FJ4265_BP29315_FMA7011_Trunk of left sixth cervical nerve.obj"
+    },
+    "FJ4266": {
+      "bp": "BP29366",
+      "fma": "FMA7013",
+      "name": "Trunk of left seventh cervical nerve",
+      "sha256": "d22ca0d722f811e9fba1cc51accfbd50d0e8805070b6fe0616cf9700e57e529a",
+      "path": "meshes/FJ4266_BP29366_FMA7013_Trunk of left seventh cervical nerve.obj"
+    },
+    "FJ4267": {
+      "bp": "BP29406",
+      "fma": "FMA7015",
+      "name": "Trunk of left eighth cervical nerve",
+      "sha256": "6e3be4f8b771cd9d2226869e18f2c8e99155319063c44ec1c6869bb930674002",
+      "path": "meshes/FJ4267_BP29406_FMA7015_Trunk of left eighth cervical nerve.obj"
+    },
+    "FJ4268": {
+      "bp": "BP29802",
+      "fma": "FMA44997",
+      "name": "Medial dorsal digital branch of left radial nerve to left middle finger",
+      "sha256": "2d5746ee24015a824621a25a34a94799b269222d108785e11c6fe69e0276453d",
+      "path": "meshes/FJ4268_BP29802_FMA44997_Medial dorsal digital branch of left radial nerve to left middle finger.obj"
+    },
+    "FJ4269": {
+      "bp": "BP29786",
+      "fma": "FMA44977",
+      "name": "First dorsal digital branch of radial nerve",
+      "sha256": "db79eeaa7ce17b437e79846dea09b93ea021e2b0d54dade976b98fe5d6d00d00",
+      "path": "meshes/FJ4269_BP29786_FMA44977_First dorsal digital branch of radial nerve.obj"
+    },
+    "FJ4270": {
+      "bp": "BP29794",
+      "fma": "FMA44979",
+      "name": "First dorsal digital branch of left radial nerve",
+      "sha256": "22cb87e03de72e017a4caa63603f93793a30cc300570be73990562cad5210fdc",
+      "path": "meshes/FJ4270_BP29794_FMA44979_First dorsal digital branch of left radial nerve.obj"
+    },
+    "FJ4271": {
+      "bp": "BP29790",
+      "fma": "FMA44986",
+      "name": "Dorsal digital branch of left radial nerve to medial side of left index finger",
+      "sha256": "180533a3530d9d7c10415f3e6126ca181147b36d84538707f9ca59c9cde17d1f",
+      "path": "meshes/FJ4271_BP29790_FMA44986_Dorsal digital branch of left radial nerve to medial side of left index finger.obj"
+    },
+    "FJ4272": {
+      "bp": "BP29116",
+      "fma": "FMA55150",
+      "name": "Inferior root of left ansa cervicalis",
+      "sha256": "13a4040cfd9b84f740223933856e1af0ebe737b0af2b2a524e6ae3a4b13c42fb",
+      "path": "meshes/FJ4272_BP29116_FMA55150_Inferior root of left ansa cervicalis.obj"
+    },
+    "FJ4273": {
+      "bp": "BP29300",
+      "fma": "FMA65364",
+      "name": "Inferior trunk of left brachial nerve plexus",
+      "sha256": "d04bdf01c87bb85a6476fae87427993eacf640093acbd279954352a2a42486db",
+      "path": "meshes/FJ4273_BP29300_FMA65364_Inferior trunk of left brachial nerve plexus.obj"
+    },
+    "FJ4274": {
+      "bp": "BP29122",
+      "fma": "FMA45239",
+      "name": "Lateral cord of left brachial nerve plexus",
+      "sha256": "b386c72f814da56f26b3fa8647e53d76b75f20008a7b6678d50d644c0358f445",
+      "path": "meshes/FJ4274_BP29122_FMA45239_Lateral cord of left brachial nerve plexus.obj"
+    },
+    "FJ4275": {
+      "bp": "BP29196",
+      "fma": "FMA45241",
+      "name": "Medial cord of left brachial nerve plexus",
+      "sha256": "dafa39b78d7491f619aa9aa09e676da0560dd86357cc4d118e7ab4ce7cc89e7d",
+      "path": "meshes/FJ4275_BP29196_FMA45241_Medial cord of left brachial nerve plexus.obj"
+    },
+    "FJ4276": {
+      "bp": "BP29380",
+      "fma": "FMA65366",
+      "name": "Middle trunk of left brachial nerve plexus",
+      "sha256": "af471cdd660e8ec2dd4f783e2d3537c0cb0f96f522031d88389fa1fc12481526",
+      "path": "meshes/FJ4276_BP29380_FMA65366_Middle trunk of left brachial nerve plexus.obj"
+    },
+    "FJ4278": {
+      "bp": "BP29777",
+      "fma": "FMA44984",
+      "name": "Lateral dorsal digital branch of radial nerve to index finger",
+      "sha256": "6fb98b933f510a6be6e93040652ef57e590163bb2b0c88ec17b5b2b19be5e2db",
+      "path": "meshes/FJ4278_BP29777_FMA44984_Lateral dorsal digital branch of radial nerve to index finger.obj"
+    },
+    "FJ4279": {
+      "bp": "BP29423",
+      "fma": "FMA65387",
+      "name": "Trunk of left phrenic nerve",
+      "sha256": "9d9fb727aa8a3bd4d8596f2cdda44a6bf1e8ef941f288d3ade9542203d99d846",
+      "path": "meshes/FJ4279_BP29423_FMA65387_Trunk of left phrenic nerve.obj"
+    },
+    "FJ4280": {
+      "bp": "BP29303",
+      "fma": "FMA45243",
+      "name": "Posterior cord of left brachial nerve plexus",
+      "sha256": "2951c684acb4242e581f95e2d17bbe59e485bbc77c1d148d7284c68d1883135d",
+      "path": "meshes/FJ4280_BP29303_FMA45243_Posterior cord of left brachial nerve plexus.obj"
+    },
+    "FJ4281": {
+      "bp": "BP29027",
+      "fma": "FMA65338",
+      "name": "Lateral proper palmar digital branch of left median nerve to left thumb",
+      "sha256": "d88b84cc7425ef07af878e7e653dfb6dc19da4bb3f7c357596a06bb49ed0b3d0",
+      "path": "meshes/FJ4281_BP29027_FMA65338_Lateral proper palmar digital branch of left median nerve to left thumb.obj"
+    },
+    "FJ4282": {
+      "bp": "BP29041",
+      "fma": "FMA65344",
+      "name": "Medial proper palmar digital branch of left median nerve to left index finger",
+      "sha256": "32c713dcc51b4795a93a5f92837ea3bd3c8d385d7b8d8041941b17fc466c838f",
+      "path": "meshes/FJ4282_BP29041_FMA65344_Medial proper palmar digital branch of left median nerve to left index finger.obj"
+    },
+    "FJ4283": {
+      "bp": "BP29095",
+      "fma": "FMA65348",
+      "name": "Medial proper palmar digital branch of left median nerve to left middle finger",
+      "sha256": "59eb7f2804fb9cb54f54e98411c5b72e71a1e287cfca48eb177cecf1b36a7b92",
+      "path": "meshes/FJ4283_BP29095_FMA65348_Medial proper palmar digital branch of left median nerve to left middle finger.obj"
+    },
+    "FJ4284": {
+      "bp": "BP29101",
+      "fma": "FMA65342",
+      "name": "Lateral proper palmar digital branch of left median nerve to left index finger",
+      "sha256": "75ad7bedddb7d669889e2e9d7f1e93b4ea38ea039f6028aae27ff87f3e2a7ba2",
+      "path": "meshes/FJ4284_BP29101_FMA65342_Lateral proper palmar digital branch of left median nerve to left index finger.obj"
+    },
+    "FJ4285": {
+      "bp": "BP29115",
+      "fma": "FMA44867",
+      "name": "Lateral proper palmar digital branch of median nerve to middle finger",
+      "sha256": "320f55307f8ff753ed20beedd13d8716e6b391f324db59dc1d658c4c2b6615c8",
+      "path": "meshes/FJ4285_BP29115_FMA44867_Lateral proper palmar digital branch of median nerve to middle finger.obj"
+    },
+    "FJ4286": {
+      "bp": "BP29194",
+      "fma": "FMA44871",
+      "name": "Lateral proper palmar digital branch of left median nerve to left ring finger",
+      "sha256": "9e26a20ae66a12b1aa1feaa692c8e7ab76379a9d5ea744d812d95a09e915a9df",
+      "path": "meshes/FJ4286_BP29194_FMA44871_Lateral proper palmar digital branch of left median nerve to left ring finger.obj"
+    },
+    "FJ4287": {
+      "bp": "BP28982",
+      "fma": "FMA65340",
+      "name": "Medial proper palmar digital branch of left median nerve to left thumb",
+      "sha256": "33073fc6ea60d9d09a2952586de20e064098c3562cfd57b52b89a269c263409b",
+      "path": "meshes/FJ4287_BP28982_FMA65340_Medial proper palmar digital branch of left median nerve to left thumb.obj"
+    },
+    "FJ4289": {
+      "bp": "BP29238",
+      "fma": "FMA55148",
+      "name": "Superior root of left ansa cervicalis",
+      "sha256": "f691e848def35a5db5aa32f27e75fbde6ff9fe58a0102b7ec84ba3b4c0b7587d",
+      "path": "meshes/FJ4289_BP29238_FMA55148_Superior root of left ansa cervicalis.obj"
+    },
+    "FJ4290": {
+      "bp": "BP29296",
+      "fma": "FMA65362",
+      "name": "Superior trunk of left brachial nerve plexus",
+      "sha256": "eef38026c899cc0602025cbdff6efab87c45da270b2b4ff63989f1bd5db52077",
+      "path": "meshes/FJ4290_BP29296_FMA65362_Superior trunk of left brachial nerve plexus.obj"
+    },
+    "FJ4291": {
+      "bp": "BP29635",
+      "fma": "FMA75533",
+      "name": "Set of phrenico-abdominal branches of phrenic nerve",
+      "sha256": "20c14106def611e9545307c64a636fdbbfa2f7f354463eca4b8f1c1b6a7c4d4a",
+      "path": "meshes/FJ4291_BP29635_FMA75533_Set of phrenico-abdominal branches of phrenic nerve.obj"
+    },
+    "FJ4426": {
+      "bp": "BP29816",
+      "fma": "FMA242005",
+      "name": "Neural tissue of spinal cord",
+      "sha256": "16a3dbf5a0fbc6334df956071a8e27b4f538a9d1f18178919984df0856aa7053",
+      "path": "meshes/FJ4426_BP29816_FMA242005_Neural tissue of spinal cord.obj"
+    }
+  }
+}

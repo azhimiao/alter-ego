@@ -1,0 +1,33 @@
+Round 0 initial DPI 96
+initial paint failures 0
+  DPI 96 failures 0
+  DPI 96 failures 0
+  DPI 120 failures 0
+  DPI 120 failures 0
+  DPI 144 failures 0
+  DPI 168 failures 0
+  DPI 192 failures 0
+  DPI 192 failures 0
+  DPI 240 failures 0
+  DPI 288 failures 0
+  DPI 144 failures 0
+  DPI 96 failures 0
+  DPI 96 failures 0
+Hidden form closed and disposed
+Round 1 initial DPI 96
+initial paint failures 0
+  DPI 96 failures 0
+  DPI 96 failures 0
+  DPI 120 failures 0
+  DPI 120 failures 0
+  DPI 144 failures 0
+  DPI 168 failures 0
+  DPI 192 failures 0
+  DPI 192 failures 0
+  DPI 240 failures 0
+  DPI 288 failures 0
+  DPI 144 failures 0
+  DPI 96 failures 0
+  DPI 96 failures 0
+Hidden form closed and disposed
+SUMMARY cycles=210 draws=2100 validFonts=2100 errors=0 browserCalls=0

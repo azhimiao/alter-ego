@@ -1,0 +1,334 @@
+[
+  {
+    "step": "phone",
+    "seconds": 5.72,
+    "browser": "149.0.7827.55",
+    "home": {
+      "探索": [
+        24,
+        752,
+        90,
+        56
+      ],
+      "身心助手": [
+        114,
+        752,
+        161,
+        56
+      ],
+      "更多": [
+        276,
+        752,
+        90,
+        56
+      ]
+    },
+    "requests": [
+      "skin-female.glb"
+    ]
+  },
+  {
+    "step": "resize",
+    "seconds": 6.91,
+    "size": [
+      320,
+      640
+    ],
+    "insets": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "targets": {
+      "探索": [
+        24,
+        578,
+        72,
+        46
+      ],
+      "身心助手": [
+        96,
+        578,
+        128,
+        46
+      ],
+      "更多": [
+        224,
+        578,
+        72,
+        46
+      ]
+    }
+  },
+  {
+    "step": "resize",
+    "seconds": 8.06,
+    "size": [
+      360,
+      800
+    ],
+    "insets": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "targets": {
+      "探索": [
+        24,
+        722,
+        83,
+        56
+      ],
+      "身心助手": [
+        107,
+        722,
+        147,
+        56
+      ],
+      "更多": [
+        253,
+        722,
+        83,
+        56
+      ]
+    }
+  },
+  {
+    "step": "resize",
+    "seconds": 9.25,
+    "size": [
+      412,
+      915
+    ],
+    "insets": {
+      "top": 25,
+      "right": 0,
+      "bottom": 22,
+      "left": 0
+    },
+    "targets": {
+      "探索": [
+        24,
+        823,
+        96,
+        56
+      ],
+      "身心助手": [
+        120,
+        823,
+        171,
+        56
+      ],
+      "更多": [
+        292,
+        823,
+        96,
+        56
+      ]
+    }
+  },
+  {
+    "step": "resize",
+    "seconds": 10.36,
+    "size": [
+      420,
+      460
+    ],
+    "insets": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "targets": {
+      "探索": [
+        24,
+        398,
+        98,
+        46
+      ],
+      "身心助手": [
+        122,
+        398,
+        175,
+        46
+      ],
+      "更多": [
+        298,
+        398,
+        98,
+        46
+      ]
+    }
+  },
+  {
+    "step": "resize",
+    "seconds": 11.5,
+    "size": [
+      844,
+      390
+    ],
+    "insets": {
+      "top": 0,
+      "right": 30,
+      "bottom": 10,
+      "left": 30
+    },
+    "targets": {
+      "探索": [
+        255,
+        328,
+        88,
+        44
+      ],
+      "身心助手": [
+        343,
+        328,
+        157,
+        44
+      ],
+      "更多": [
+        501,
+        328,
+        88,
+        44
+      ]
+    }
+  },
+  {
+    "step": "trusted-touch",
+    "seconds": 15.26,
+    "degrees": 50,
+    "initial": [
+      248,
+      212
+    ],
+    "after_drag": [
+      229,
+      206
+    ],
+    "after_pinch": [
+      236,
+      167
+    ],
+    "maxPointers": 2,
+    "moves": 30
+  },
+  {
+    "step": "inverse-gestures",
+    "seconds": 18.3,
+    "restored": [
+      249,
+      212
+    ]
+  },
+  {
+    "step": "touch-pick",
+    "seconds": 19.94,
+    "region": "下腹部"
+  },
+  {
+    "step": "back",
+    "seconds": 21.39,
+    "from_page": "探索"
+  },
+  {
+    "step": "back",
+    "seconds": 22.5,
+    "from_page": "更多"
+  },
+  {
+    "step": "back",
+    "seconds": 24.0,
+    "from_page": "身心助手"
+  },
+  {
+    "step": "nested-back",
+    "seconds": 25.42
+  },
+  {
+    "step": "composer",
+    "seconds": 26.5,
+    "size": [
+      320,
+      640
+    ],
+    "field": [
+      74,
+      546,
+      172,
+      44
+    ]
+  },
+  {
+    "step": "composer",
+    "seconds": 27.55,
+    "size": [
+      844,
+      390
+    ],
+    "field": [
+      115,
+      323,
+      614,
+      44
+    ]
+  },
+  {
+    "step": "context-opt-in",
+    "seconds": 32.72,
+    "revision": 0
+  },
+  {
+    "step": "clear-conversation",
+    "seconds": 32.86,
+    "revision": 0
+  },
+  {
+    "step": "keyboard-sized-viewport",
+    "seconds": 33.88,
+    "field": [
+      74,
+      433,
+      241,
+      44
+    ],
+    "send": [
+      322,
+      433,
+      44,
+      44
+    ]
+  },
+  {
+    "step": "consent-before",
+    "seconds": 38.69,
+    "revision": 0
+  },
+  {
+    "step": "consent-after",
+    "seconds": 45.86,
+    "revision": 1,
+    "region": "left_shoulder",
+    "entries": 11,
+    "sessions": 2
+  },
+  {
+    "step": "on-demand",
+    "seconds": 48.67,
+    "requests": [
+      "skin-female.glb",
+      "anatomy-female.glb",
+      "skin-female.glb",
+      "anatomy-female.glb",
+      "nerves-female.glb",
+      "extensions-female.glb"
+    ]
+  },
+  {
+    "step": "anatomy",
+    "seconds": 52.73
+  }
+]

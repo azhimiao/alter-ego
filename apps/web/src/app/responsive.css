@@ -1,0 +1,988 @@
+@media (min-width: 1550px) and (min-height: 970px) {
+  :root {
+    font-size: 15px;
+  }
+  .layerList button {
+    font-size: 15px;
+    gap: 15px;
+  }
+  .layerGroup {
+    padding: 21px 15px 13px;
+  }
+  .layerTop h2,
+  .atlasBottom button {
+    font-size: 15px;
+  }
+  .quoteBody p {
+    font-size: 15px;
+  }
+  .observation {
+    font-size: 14.5px;
+    margin: 19px 0;
+  }
+  .graphNode b {
+    font-size: 13.5px;
+  }
+  .graphNode span {
+    font-size: 11.5px;
+  }
+  .dock {
+    gap: 14px;
+  }
+  .inputDock {
+    padding-left: 17px;
+  }
+  .inputDock .send {
+    height: 46px;
+    width: 46px;
+  }
+  .cameraTools {
+    bottom: 4.4vh;
+  }
+  .credit {
+    bottom: 5vh;
+  }
+}
+@media (max-width: 1280px) {
+  :root {
+    --edge: 2.5vw;
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand > span {
+    font-size: 18px;
+    letter-spacing: 0.12em;
+  }
+  .brand svg {
+    width: 35px;
+    height: 35px;
+  }
+  .headerIdentity {
+    gap: 12px;
+  }
+  .modes button {
+    padding-inline: 15px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .mainTools .lineSep {
+    margin-inline: 4px;
+  }
+  .mainTools .tool {
+    width: 32px;
+  }
+  .dataButton {
+    padding-inline: 7px;
+  }
+  .layerList button {
+    gap: 10px;
+  }
+  .mainTools {
+    gap: 1px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1180px) {
+  .cameraTools .portraitToggle {
+    width: 31px;
+    padding: 0;
+    justify-content: center;
+  }
+  .cameraTools .portraitToggle span {
+    display: none;
+  }
+}
+@media (max-width: 1110px) {
+  :root {
+    --edge: 19px;
+    --panel: 293px;
+    --toolbar: 159px;
+  }
+  .brand > span {
+    font-size: 16px;
+  }
+  .modes button {
+    padding-inline: 12px;
+  }
+  .dataButton span {
+    display: none;
+  }
+  .topRail .tool,
+  .dataButton {
+    width: 35px;
+    height: 35px;
+  }
+  .profileSwitch {
+    gap: 5px;
+    padding-inline: 9px;
+  }
+  .mainTools .lineSep {
+    margin: 0 3px;
+  }
+  .cameraTools button {
+    width: 31px;
+  }
+  .layerList button {
+    gap: 7px;
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+  .layerGroup {
+    padding-inline: 10px;
+  }
+  .floatingPanel {
+    padding: 17px;
+  }
+  .stageWrap {
+    right: 10%;
+  }
+  .stageWrap:has(.ghostLabels),
+  .workbench:has(.catalog) .stageWrap {
+    right: 0;
+  }
+  .orientation {
+    display: none;
+  }
+  .dock {
+    width: 44vw;
+  }
+  .suggestions button {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 990px) {
+  .headerIdentity {
+    gap: 7px;
+  }
+  .brand > span {
+    display: none;
+  }
+  .entrance .brand > span {
+    display: inline;
+  }
+  .stageWrap {
+    right: 12%;
+  }
+  .modes button {
+    font-size: 13px;
+    gap: 5px;
+    padding-inline: 10px;
+  }
+  .modes button svg {
+    width: 16px;
+  }
+  .dock {
+    width: min(450px, 47vw);
+  }
+  .cameraTools {
+    padding: 4px;
+  }
+  .cameraTools button {
+    width: 29px;
+  }
+  .cameraTools .lineSep {
+    margin-inline: 2px;
+  }
+  .credit {
+    font-size: 10.5px;
+  }
+  .layerList button {
+    gap: 7px;
+  }
+  .layerList button i {
+    display: none;
+  }
+}
+@media (max-width: 910px) and (min-width: 761px) {
+  :root {
+    --panel: 270px;
+    --edge: 13px;
+    --toolbar: 128px;
+    --ceiling: 74px;
+    --deck: 133px;
+  }
+  .mainTools .expandControl,
+  .modes button svg,
+  .credit {
+    display: none;
+  }
+  .cameraTools {
+    right: auto;
+    left: var(--edge);
+    bottom: 33px;
+  }
+  .cameraTools button {
+    width: 30px;
+  }
+  .cameraTools .portraitToggle {
+    width: 30px;
+    padding: 0;
+    justify-content: center;
+  }
+  .cameraTools .portraitToggle span {
+    display: none;
+  }
+  .cameraTools .lineSep {
+    display: none;
+  }
+  .modes button {
+    height: 33px;
+    padding-inline: 13px;
+  }
+  .dock {
+    left: auto;
+    right: var(--edge);
+    transform: none;
+    width: min(490px, 62vw);
+    bottom: 21px;
+  }
+  .suggestions {
+    gap: 6px;
+  }
+  .suggestions button {
+    padding-inline: 10px;
+  }
+  .layerGroup {
+    padding: 15px 6px 8px;
+  }
+  .layerTop {
+    margin-inline: 6px;
+  }
+  .layerTop h2 {
+    font-size: 12.5px;
+  }
+  .layerList button {
+    font-size: 12.5px;
+    padding-inline: 6px;
+  }
+  .atlasBottom button {
+    padding: 9px 5px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .layerArt {
+    width: 30px;
+  }
+  .floatingPanel {
+    padding: 14px;
+    border-radius: 19px;
+  }
+  .selectedHeading h2 {
+    font-size: 19px;
+  }
+  .catalog {
+    width: 228px;
+    padding: 12px;
+  }
+  .stageWrap {
+    right: 14%;
+  }
+  .stageWrap:has(.ghostLabels) {
+    right: 9%;
+  }
+  .signalReadings > div > span {
+    font-size: 11px;
+  }
+  .signalReadings > div > strong {
+    font-size: 15px;
+  }
+  .signalReadings > div > strong em {
+    font-size: 9px;
+  }
+  .pinLabel {
+    left: 40px;
+  }
+  .floatingAnchor[data-flip='yes'] .pinLabel {
+    right: 40px;
+  }
+  .leader {
+    display: none;
+  }
+}
+@media (max-height: 810px) {
+  :root {
+    --ceiling: 70px;
+    --deck: 114px;
+  }
+  .cameraTools {
+    bottom: 23px;
+  }
+  .credit {
+    bottom: 29px;
+  }
+  .dock {
+    bottom: 18px;
+    gap: 8px;
+  }
+  .suggestions button {
+    padding-block: 5px;
+  }
+  .floatingPanel {
+    padding-block: 17px;
+  }
+  .floatingPanel.chainPanel {
+    padding: 15px 18px;
+  }
+  .selectedHeading {
+    margin: 5px 0 11px;
+  }
+  .quoteBody {
+    padding: 9px 13px;
+  }
+  .observation {
+    margin: 11px 0;
+  }
+  .signalBlock {
+    padding-block: 11px;
+    margin-top: 12px;
+  }
+  .signalReadings {
+    margin: 9px 0 3px;
+  }
+  .graphArea {
+    aspect-ratio: auto;
+    height: 196px;
+    min-height: 0;
+  }
+  .loopGraph {
+    margin: 9px 0;
+  }
+  .graphNode {
+    gap: 0;
+  }
+  .experiment,
+  .evidenceCompare {
+    margin-top: 9px;
+    padding-top: 10px;
+  }
+  .evidenceCompare p,
+  .mainHypo {
+    line-height: 1.55;
+  }
+  .layerGroup {
+    padding-top: 13px;
+  }
+  .layerTop {
+    margin-bottom: 11px;
+  }
+  .orientation {
+    bottom: calc(var(--deck) + 4px);
+  }
+}
+@media (max-height: 790px) and (min-height: 541px) {
+  .atlasTools .layerList button {
+    min-height: 47px;
+  }
+  .layerTop {
+    margin-block: 2px 8px;
+  }
+  .atlasTools .atlasBottom {
+    margin-top: 8px;
+    padding-top: 4px;
+  }
+  .atlasBottom button {
+    padding-block: 7px;
+  }
+  .orientation {
+    bottom: calc(var(--deck) - 15px);
+  }
+}
+@media (max-height: 700px) and (min-height: 541px) {
+  :root {
+    --ceiling: 61px;
+    --deck: 97px;
+  }
+  .modes {
+    padding: 3px;
+  }
+  .modes button {
+    height: 33px;
+  }
+  .layerTop {
+    margin-bottom: 5px;
+  }
+  .layerList {
+    gap: 2px;
+  }
+  .layerList button {
+    min-height: 44px;
+  }
+  .layerArt {
+    height: 36px;
+  }
+  .orientation {
+    display: none;
+  }
+  .atlasBottom {
+    margin-top: 6px;
+  }
+  .atlasBottom button {
+    padding-block: 4px;
+  }
+  .atlasTools {
+    max-height: calc(100dvh - var(--ceiling) - var(--deck));
+    overflow-y: auto;
+    scrollbar-width: none;
+    padding: 2px;
+  }
+  .atlasBottom button {
+    font-size: 12px;
+  }
+  .layerGroup {
+    padding-bottom: 5px;
+  }
+  .dock {
+    bottom: 9px;
+    gap: 5px;
+  }
+  .inputDock {
+    height: 50px;
+  }
+  .inputDock .send {
+    width: 37px;
+    height: 37px;
+  }
+  .cameraTools {
+    bottom: 14px;
+  }
+  .credit {
+    bottom: 19px;
+  }
+  .floatingPanel {
+    padding-block: 13px;
+  }
+  .floatingPanel .subhead {
+    min-height: 28px;
+  }
+  .floatingPanel .selectedHeading h2 {
+    font-size: 20px;
+  }
+  .floatingPanel .quoteBody p,
+  .floatingPanel .observation {
+    font-size: 13px;
+  }
+  .catalog {
+    gap: 7px;
+  }
+  .catalogList {
+    height: 22vh;
+  }
+  .sheet {
+    max-height: calc(100dvh - 20px);
+  }
+  .sheetTitle {
+    padding-block: 9px;
+  }
+}
+@media (max-width: 760px), (max-height: 540px) {
+  :root {
+    --edge: 12px;
+    --ceiling: 104px;
+    --deck: 143px;
+    --panel: 100%;
+    font-size: 14px;
+  }
+  .topRail {
+    padding: 7px var(--edge);
+    align-items: flex-start;
+  }
+  .headerIdentity {
+    position: relative;
+    z-index: 6;
+  }
+  .profileSwitch {
+    font-size: 12px;
+  }
+  .brand svg {
+    width: 31px;
+    height: 31px;
+  }
+  .brand > span,
+  .mainTools .expandControl,
+  .credit,
+  .orientation,
+  .dataButton span {
+    display: none;
+  }
+  .entrance .brand > span {
+    display: inline;
+  }
+  .mainTools {
+    padding: 0;
+    gap: 0;
+  }
+  .mainTools .tool,
+  .dataButton {
+    width: 34px;
+    height: 38px;
+  }
+  .mainTools .lineSep {
+    margin: 0 3px;
+  }
+  .mainTools .tool svg,
+  .dataButton svg {
+    width: 17px;
+    height: 17px;
+  }
+  .modes {
+    width: min(calc(100vw - var(--edge) * 2), 460px);
+    bottom: 7px;
+    gap: 0;
+    padding: 4px;
+  }
+  .modes button {
+    height: 34px;
+    flex: 1;
+    padding-inline: 3px;
+    font-size: 13px;
+  }
+  .modes button svg {
+    display: none;
+  }
+  .atrium,
+  .entrance {
+    background-size: cover;
+  }
+  .stageWrap,
+  .workbench:has(.catalog) .stageWrap {
+    inset: var(--ceiling) 0 var(--deck);
+  }
+  .stageWrap .pinLabel {
+    left: 25px;
+    bottom: 19px;
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  .stageWrap .leader {
+    display: none;
+  }
+  .floatingAnchor[data-flip='yes'] .pinLabel {
+    left: auto;
+    right: 25px;
+  }
+  .miniAtlas,
+  .cameraTools {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: calc(50% + (var(--ceiling) - var(--deck)) * 0.5);
+    transform: translateY(-50%);
+    z-index: 3;
+    background: #ffffffc9;
+    padding: 4px;
+    border-radius: 21px;
+    gap: 2px;
+    backdrop-filter: blur(17px);
+    height: max-content;
+    box-shadow: var(--shadow);
+    outline: 1px solid #4e728619;
+  }
+  .miniAtlas {
+    left: var(--edge);
+  }
+  .cameraTools {
+    right: var(--edge);
+    bottom: auto;
+  }
+  .cameraTools .portraitToggle {
+    width: 100%;
+    padding: 0;
+    justify-content: center;
+  }
+  .portraitToggle span {
+    display: none;
+  }
+  .miniAtlas button,
+  .cameraTools button {
+    height: 38px;
+    width: 35px;
+    border-radius: 17px;
+    color: #41607a;
+  }
+  .miniAtlas button:not(.tool) {
+    height: 48px;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 10px;
+  }
+  .miniAtlas button[aria-pressed='true'] {
+    background: #e0f1fd;
+    color: #056aa4;
+  }
+  .cameraTools .lineSep {
+    height: 1px;
+    width: 60%;
+  }
+  .mobileReveal {
+    position: absolute;
+    z-index: 4;
+    bottom: calc(var(--deck) - 28px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 17px;
+    font-size: 13px;
+    max-width: 75vw;
+    border-radius: 20px;
+    background: #ffffffe8;
+    color: #144b73;
+  }
+  .mobileReveal:active:not(:disabled) {
+    transform: translateX(-50%) translateY(1px);
+  }
+  .mobileReveal span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .mobileShade {
+    position: absolute;
+    z-index: 5;
+    inset: var(--ceiling) 0 0;
+    background: #2b465f22;
+  }
+  .floatingPanel,
+  .catalog {
+    top: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    right: auto;
+    bottom: 0;
+    z-index: 6;
+    width: min(540px, 100%);
+    padding: 16px 20px max(20px, env(safe-area-inset-bottom));
+    border-radius: 25px 25px 0 0;
+    background: #f9fcfffa;
+    max-height: min(77dvh, calc(100dvh - var(--ceiling)));
+  }
+  .catalog {
+    bottom: 9px;
+    width: min(calc(100vw - 18px), 460px);
+    border-radius: 22px;
+    max-height: calc(100dvh - var(--ceiling) - 13px);
+  }
+  .hideDetails {
+    font-size: 12px;
+    margin: -5px auto 2px;
+    display: flex;
+    color: var(--muted);
+  }
+  .floatingPanel.chainPanel {
+    padding: 14px 21px 24px;
+  }
+  .dock {
+    width: min(calc(100% - 22px), 555px);
+    bottom: max(env(safe-area-inset-bottom), 10px);
+    gap: 8px;
+  }
+  .inputDock {
+    height: 52px;
+    padding: 6px;
+    gap: 4px;
+  }
+  .inputDock input {
+    font-size: 14px;
+    padding-inline: 2px;
+  }
+  .inputDock > .lineSep {
+    margin-inline: 0 4px;
+  }
+  .inputDock .send {
+    width: 38px;
+    height: 38px;
+  }
+  .suggestions {
+    gap: 6px;
+  }
+  .suggestions button {
+    padding: 5px 10px;
+    gap: 4px;
+  }
+  .toast {
+    width: max-content;
+    max-width: 86vw;
+  }
+  .sheet,
+  .sheet-shape {
+    margin: auto;
+    max-width: calc(100vw - 18px);
+    max-height: calc(100dvh - 20px);
+    border-radius: 21px;
+    --inside: 17px;
+  }
+  .sheetTitle {
+    padding-block: 10px;
+  }
+  .sheetTitle h2 {
+    font-size: 17px;
+  }
+  .sheet-shape {
+    margin: auto auto 8px;
+    max-height: 47dvh;
+  }
+  .shaping .stageWrap,
+  .workbench.shaping:has(.catalog) .stageWrap {
+    bottom: 47dvh;
+    right: 0;
+  }
+  .shapeEditor .saveAppearance {
+    bottom: -22px;
+    margin-bottom: -22px;
+    padding-block: 9px;
+  }
+  .shapeAngles .quiet {
+    font-size: 12px;
+    padding-inline: 9px;
+  }
+  .shapeAngles .segmented button {
+    font-size: 11px;
+    white-space: nowrap;
+    min-width: 0;
+  }
+  .shapeEditor .segmented button {
+    font-size: 12px;
+  }
+  .sheetBody {
+    padding: 15px var(--inside) 22px;
+  }
+  .graphArea {
+    height: auto;
+    aspect-ratio: 302/183;
+    min-height: 194px;
+    max-height: 260px;
+  }
+  .bigLinks button {
+    gap: 12px;
+  }
+  .hotkeys > div {
+    grid-template-columns: 32% 1fr;
+  }
+  .shareRow,
+  .reportLine {
+    gap: 9px;
+  }
+  .stack .actionRow {
+    gap: 6px;
+  }
+  .stack .actionRow > :is(.primary, .quiet) {
+    padding-inline: 10px;
+  }
+  .readOnlyScene,
+  .previewBrief .readOnlyScene {
+    min-height: 0;
+  }
+  .sheet-brief {
+    height: calc(100dvh - 20px);
+  }
+  .sheet-brief > .sheetBody {
+    padding: 0;
+  }
+  .stageWrap .pinLabel {
+    width: max-content;
+    left: 18px;
+    bottom: 14px;
+    max-width: calc(42vw - 32px);
+    line-height: 1.45;
+    white-space: normal;
+    text-align: left;
+  }
+  .stageWrap .floatingAnchor[data-flip='yes'] .pinLabel {
+    right: 18px;
+  }
+  .stageWrap .pinLabel i {
+    flex-shrink: 0;
+  }
+  .floatingAnchor .pinLabel svg {
+    display: none;
+  }
+}
+@media (max-width: 435px) {
+  .searchBar {
+    grid-template-columns: 1fr;
+  }
+  .sheet-share .stack .actionRow button {
+    flex: 1 0 auto;
+  }
+  .stack {
+    gap: 14px;
+  }
+  .simpleFacts > div {
+    gap: 8px;
+    font-size: 12px;
+  }
+  .simpleFacts small {
+    font-size: 11px;
+  }
+  .sheet {
+    --inside: 14px;
+  }
+  .hotkeys > div {
+    font-size: 12px;
+  }
+  .noteBar {
+    padding: 13px;
+    gap: 8px;
+  }
+}
+@media (max-width: 368px) {
+  .modes button {
+    font-size: 12px;
+  }
+  .suggestions button {
+    padding-inline: 8px;
+    font-size: 11px;
+  }
+  .inputDock input {
+    font-size: 12px;
+  }
+  .mainTools .tool,
+  .dataButton {
+    width: 31px;
+  }
+  .miniAtlas button,
+  .cameraTools button {
+    width: 30px;
+  }
+  .miniAtlas button:not(.tool) {
+    height: 41px;
+  }
+  .cameraTools button {
+    height: 33px;
+  }
+  .sheetTitle h2 {
+    font-size: 16px;
+  }
+  .stack .actionRow > :is(.primary, .quiet) {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+}
+@media (max-height: 540px) and (min-width: 541px) {
+  :root {
+    --ceiling: 56px;
+    --deck: 66px;
+  }
+  .topRail {
+    align-items: center;
+    padding-block: 0;
+  }
+  .headerIdentity {
+    gap: 4px;
+  }
+  .profileSwitch {
+    font-size: 11px;
+    padding-inline: 6px;
+  }
+  .brand svg {
+    width: 25px;
+  }
+  .modes {
+    width: 46vw;
+    bottom: auto;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 3px;
+  }
+  .modes button {
+    font-size: 11.5px;
+    padding: 1px;
+    height: 30px;
+  }
+  .mainTools .tool,
+  .dataButton {
+    width: 29px;
+    height: 33px;
+  }
+  .mainTools .lineSep {
+    display: none;
+  }
+  .miniAtlas,
+  .cameraTools {
+    padding: 3px;
+    gap: 0;
+  }
+  .miniAtlas button,
+  .cameraTools button {
+    height: 30px;
+    width: 32px;
+  }
+  .miniAtlas button:not(.tool) {
+    height: 34px;
+  }
+  .miniAtlas button span,
+  .suggestions {
+    display: none;
+  }
+  .mobileReveal {
+    left: 10px;
+    transform: none;
+    bottom: 14px;
+    max-width: 25vw;
+  }
+  .mobileReveal:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .dock {
+    width: 57vw;
+    bottom: 8px;
+  }
+  .inputDock {
+    height: 47px;
+  }
+  .inputDock input {
+    font-size: 13px;
+  }
+  .floatingPanel,
+  .catalog {
+    top: var(--ceiling);
+    right: 5px;
+    left: auto;
+    bottom: 4px;
+    transform: none;
+    max-height: none;
+    width: min(400px, 72vw);
+    border-radius: 20px;
+  }
+  .sheet-shape {
+    margin: auto 6px auto auto;
+    width: 43vw !important;
+    max-height: calc(100dvh - 16px);
+  }
+  .shaping .stageWrap,
+  .workbench.shaping:has(.catalog) .stageWrap {
+    bottom: 4px;
+    right: 42vw;
+  }
+}
+@media (max-height: 540px) and (max-width: 540px) {
+  :root {
+    --ceiling: 89px;
+    --deck: 104px;
+  }
+  .miniAtlas button:not(.tool) {
+    height: 31px;
+  }
+  .cameraTools button,
+  .miniAtlas button {
+    height: 29px;
+  }
+  .miniAtlas button span,
+  .suggestions {
+    display: none;
+  }
+  .mobileReveal {
+    bottom: 68px;
+    max-width: 55vw;
+    padding-block: 4px;
+  }
+  .inputDock {
+    height: 47px;
+  }
+  .inputDock input {
+    font-size: 12px;
+  }
+  .miniAtlas,
+  .cameraTools {
+    padding: 2px;
+    gap: 0;
+  }
+}

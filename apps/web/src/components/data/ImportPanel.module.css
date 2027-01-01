@@ -1,0 +1,458 @@
+.panel {
+  --ink: #0f243c;
+  --muted: #4c657c;
+  --blue: #036ca7;
+  --rule: rgb(80 130 165 / 20%);
+  --wash: rgb(231 245 254 / 66%);
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.panel *,
+.panel *::before,
+.panel *::after {
+  box-sizing: border-box;
+}
+.panel :is(p, fieldset, pre, legend) {
+  margin: 0;
+  padding: 0;
+}
+.panel :is(fieldset, legend) {
+  min-width: 0;
+  border: 0;
+}
+.panel :is(button, a, input, select, summary) {
+  font: inherit;
+  color: inherit;
+}
+.panel :is(button, a, summary, label, input, select) {
+  cursor: pointer;
+}
+.panel button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.panel :is(button, input, select):disabled {
+  cursor: default;
+  opacity: 0.52;
+}
+.panel :is(a, button, input, select, summary, pre, .tableScroll):focus-visible {
+  outline: 2px solid #0275b8;
+  outline-offset: 2px;
+}
+.panel svg {
+  flex: none;
+}
+.panel input:is([type='checkbox'], [type='radio']) {
+  flex: none;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: #0276b9;
+}
+
+.profile,
+.file,
+.summary,
+.date,
+.actions,
+.paging,
+.paging > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+.profile,
+.file span,
+.summary span,
+.formats p,
+.explanation,
+.paging,
+.details {
+  color: var(--muted);
+  font-size: 13px;
+}
+.profile {
+  gap: 3px 7px;
+}
+.profile strong,
+.profile svg {
+  color: var(--blue);
+}
+.panel .drop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 23px 14px;
+  color: var(--blue);
+  background: radial-gradient(ellipse at 50% 0, #fff, transparent 80%), var(--wash);
+  border: 1.5px dashed #74b5d7;
+  border-radius: 18px;
+  box-shadow: inset 0 1px 3px #fff;
+}
+.drop > * {
+  pointer-events: none;
+}
+.drop strong {
+  margin-top: 4px;
+  font-size: 16px;
+}
+.drop span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.panel .drop:is(:hover, [data-dragging='true']) {
+  background: #e0f3ff;
+  border-color: var(--blue);
+}
+.formats > div {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 3px 12px;
+  padding: 11px 3px;
+}
+.formats > div + div {
+  border-top: 1px solid var(--rule);
+}
+.formats svg {
+  color: var(--blue);
+}
+.formats a,
+.panel .photoLink,
+.date button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 550;
+}
+.formats a {
+  min-height: 36px;
+  font-size: 13px;
+}
+.panel .photoLink {
+  gap: 10px;
+  border-top: 1px solid var(--rule);
+  padding: 14px 3px 4px;
+  text-align: left;
+}
+.photoLink svg:last-child {
+  margin-left: auto;
+}
+.details summary {
+  width: fit-content;
+  padding-block: 4px;
+}
+.details p {
+  margin-top: 7px;
+}
+.details pre,
+.warning ul,
+.markers > div,
+.tableScroll {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  max-height: 14rem;
+}
+.details pre {
+  white-space: pre-wrap;
+  font: inherit;
+  color: var(--ink);
+  background: var(--wash);
+  border-radius: 9px;
+  padding: 10px;
+  margin-top: 6px;
+}
+.formats a:hover,
+.photoLink:hover,
+.date button:hover,
+.panel summary:hover {
+  text-underline-offset: 3px;
+  text-decoration: underline;
+}
+.state {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  padding: 24px 4px;
+  color: var(--muted);
+  text-align: center;
+}
+.state svg {
+  color: #147a67;
+}
+.state strong {
+  color: var(--ink);
+  font-size: 17px;
+}
+.state button {
+  margin-top: 9px;
+}
+.state .spinner {
+  color: var(--blue);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spinner {
+    animation: turning 1s linear infinite;
+  }
+}
+@keyframes turning {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.file {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 10px;
+}
+.file strong {
+  font-size: 16px;
+}
+.panel .error,
+.warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #fff7e7;
+  color: #7a4905;
+  border-radius: 9px;
+  font-size: 13px;
+}
+.panel .error {
+  background: #fff0ef;
+  color: #962f29;
+}
+.error svg,
+.warning svg {
+  margin-top: 2px;
+}
+.warning ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  max-height: 8rem;
+}
+.review {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.summary strong {
+  font-size: 16px;
+}
+.panel .merge {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 22px;
+  padding: 5px 0;
+}
+.merge legend {
+  color: #84500e;
+}
+.merge label,
+.paging label {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  min-height: 32px;
+}
+.tableScroll {
+  max-height: clamp(12rem, 35dvh, 22rem);
+}
+.table {
+  table-layout: fixed;
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  color: var(--muted);
+  font-size: 13px;
+}
+.table :is(th, td) {
+  padding: 8px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 450;
+}
+.table th:first-child {
+  width: 108px;
+}
+.table thead {
+  position: sticky;
+  top: 0;
+  background: #eef8ff;
+  color: var(--ink);
+}
+.table tbody th span {
+  display: block;
+  color: #84500e;
+  font-size: 12px;
+}
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 16px;
+}
+.metrics b {
+  color: var(--ink);
+  font-weight: 600;
+}
+.paging:empty {
+  display: none;
+}
+.paging > div {
+  margin-left: auto;
+  max-width: 100%;
+  flex-wrap: nowrap;
+}
+.paging select {
+  min-width: 0;
+  height: 34px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 9px;
+  padding: 0 5px;
+}
+.paging button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+}
+.date input {
+  padding: 6px 9px;
+  min-height: 38px;
+  min-width: 0;
+  max-width: 100%;
+  background: rgb(255 255 255 / 80%);
+  border: 1px solid #a8c3d6;
+  border-radius: 9px;
+}
+.date button {
+  padding: 7px 4px;
+}
+.markers legend {
+  font-weight: 600;
+}
+.markers legend span {
+  color: var(--blue);
+  padding-left: 7px;
+  font-weight: 500;
+}
+.markers > div {
+  margin-top: 5px;
+}
+.markers label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 10px 6px;
+  border-bottom: 1px solid var(--rule);
+}
+.markers label:has(:checked),
+.markers label:hover {
+  background: var(--wash);
+}
+.markers label input[type='checkbox'] {
+  margin-top: 3px;
+}
+.markers label b {
+  color: var(--blue);
+  padding-left: 6px;
+}
+.markers label small {
+  margin-left: 10px;
+  color: var(--muted);
+}
+.markers label span span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+.actions {
+  justify-content: flex-end;
+  border-top: 1px solid var(--rule);
+  padding-top: 14px;
+  row-gap: 8px;
+}
+.panel .primary,
+.panel .secondary {
+  min-height: 42px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: 550;
+}
+.panel .primary {
+  color: #fff;
+  background: linear-gradient(130deg, #0277b7, #03649d);
+  box-shadow: 0 4px 12px rgb(2 126 191 / 13%);
+}
+.panel .primary:enabled:hover {
+  background: #035c90;
+}
+.panel .secondary {
+  color: var(--ink);
+  border: 1px solid #bdd3e3;
+}
+.panel .secondary:enabled:hover,
+.paging button:enabled:hover {
+  background: var(--wash);
+}
+
+@container (max-width: 465px) {
+  .formats > div {
+    grid-template-columns: 20px 1fr;
+    align-items: start;
+    gap: 1px 9px;
+    padding: 9px 0;
+  }
+  .formats a {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .markers label small {
+    display: block;
+    margin-left: 0;
+  }
+  .table th:first-child {
+    width: 90px;
+  }
+  .table :is(th, td) {
+    padding: 8px 3px;
+  }
+  .table tbody th {
+    font-size: 12px;
+  }
+  .profile span {
+    width: 100%;
+  }
+  .panel .primary,
+  .panel .secondary {
+    padding-inline: 10px;
+  }
+  .date {
+    gap: 6px;
+  }
+  .actions {
+    gap: 7px;
+  }
+}

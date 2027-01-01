@@ -1,0 +1,231 @@
+<!doctype html>
+<html>
+  <meta charset="utf-8" />
+  <script type="importmap">
+    { "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }
+  </script>
+  <script type="module">
+    import * as T from 'three'
+    import { enterXR, canEnterXR } from '/apps/web/src/components/scene/immersive.js'
+    import { Stage } from '/apps/web/src/components/scene/immersive/stage'
+    import { audit, exitAndCheck } from '/audit.js'
+    import { compareRays } from '/rays.js'
+    const S = (window.S = { exits: 0, requests: 0, mode: 'normal', eyes: 1 })
+    Object.defineProperty(window, 'XRWebGLBinding', { configurable: true, value: undefined })
+    Object.defineProperty(window, 'XRWebGLLayer', {
+      configurable: true,
+      value: class Layer {
+        constructor(session, gl, opts) {
+          this.framebuffer = null
+          this.framebufferWidth = 1800
+          this.framebufferHeight = 1300
+          this.ignoreDepthValues = true
+        }
+        getViewport(view) {
+          return { x: view.eye === 'right' ? 900 : 0, y: 0, width: 1800 / S.eyes, height: 1300 }
+        }
+      },
+    })
+    const cam = new T.PerspectiveCamera(70, 1800 / 1300, 0.04, 14)
+    function configure(x, y, z, pitch = 0, yaw = 0) {
+      cam.position.set(x, y, z)
+      cam.rotation.set(pitch, yaw, 0, 'YXZ')
+      cam.updateMatrixWorld(true)
+    }
+    const hand = new T.Object3D()
+    let origin
+    function aim(x, y, z) {
+      hand.position.copy(origin)
+      hand.quaternion.setFromUnitVectors(
+        new T.Vector3(0, 0, -1),
+        new T.Vector3(x, y, z).sub(origin).normalize(),
+      )
+      hand.updateMatrixWorld(true)
+    }
+    const matrixOf = (object) => ({ matrix: object.matrixWorld.elements })
+    const proj = (eye) => {
+      const camera = cam.clone()
+      camera.aspect = 1800 / 1300 / S.eyes
+      camera.translateX(S.eyes === 1 ? 0 : eye === 'left' ? -0.032 : 0.032)
+      camera.updateMatrixWorld(true)
+      camera.updateProjectionMatrix()
+      return { eye, transform: matrixOf(camera), projectionMatrix: camera.projectionMatrix.elements }
+    }
+    class Session extends EventTarget {
+      constructor() {
+        super()
+        this.frame = 0
+        this.listeners = new Map()
+        this.visibilityState = 'visible'
+        this.floor = S.mode !== 'fallback'
+        this.ref = new EventTarget()
+        if (this.floor) this.enabledFeatures = ['local-floor']
+        const height = this.floor ? 1.6 : 0
+        configure(0, height, 0, -0.23)
+        origin = new T.Vector3(0.23, height - 0.31, -0.3)
+        aim(0.12, height - 0.34, -1.9)
+        this.inputSources = [{ targetRaySpace: {}, targetRayMode: 'tracked-pointer' }]
+        this.fakeFrame = {
+          session: this,
+          getPose: () => ({ transform: matrixOf(hand) }),
+          getViewerPose: () => ({
+            transform: matrixOf(cam),
+            views: S.eyes === 1 ? [proj('none')] : [proj('left'), proj('right')],
+          }),
+        }
+      }
+      async requestReferenceSpace(type) {
+        if (type === 'local-floor' && !this.floor) throw Error('no-floor')
+        this.kind = type
+        if (S.mode === 'no-ref') throw new DOMException('no-ref', 'NotSupportedError')
+        return this.ref
+      }
+      updateRenderState(state) {
+        this.state = state
+      }
+      requestAnimationFrame(fn) {
+        this.cb = fn
+        return 1
+      }
+      cancelAnimationFrame() {
+        this.cb = null
+      }
+      step() {
+        if (this.cb) this.cb(++this.frame, this.fakeFrame)
+      }
+      fire() {
+        const event = new Event('select')
+        event.inputSource = this.inputSources[0]
+        event.frame = this.fakeFrame
+        this.dispatchEvent(event)
+      }
+      async end() {
+        if (this.done) return
+        this.done = true
+        this.dispatchEvent(new Event('end'))
+        this.cb = null
+      }
+    }
+    Object.defineProperty(navigator, 'xr', {
+      configurable: true,
+      value: {
+        async isSessionSupported(mode) {
+          if (S.mode === 'restricted') throw Error('denied')
+          return mode === 'immersive-vr' && S.mode !== 'unsupported'
+        },
+        async requestSession(mode, opts) {
+          S.requests++
+          if (!S.click) throw Error('activation lost')
+          if (S.mode === 'denied') throw new DOMException('denied', 'SecurityError')
+          if (mode !== 'immersive-vr') throw Error('wrong mode')
+          return (S.session = new Session())
+        },
+      },
+    })
+    WebGL2RenderingContext.prototype.makeXRCompatible = () => Promise.resolve()
+    const render = Stage.prototype.render
+    Stage.prototype.render = function (renderer, frame) {
+      S.stage = this
+      S.main = renderer.domElement
+      S.renderer = renderer
+      return render.call(this, renderer, frame)
+    }
+    const load = Stage.prototype.load
+    Stage.prototype.load = async function (...args) {
+      S.stage = this
+      return load.call(this, ...args)
+    }
+    Object.assign(window, {
+      audit,
+      exitAndCheck,
+      compareRays,
+      // Each 900x1300 eye is deliberately narrow. Look at each side object,
+      // then require both eye frusta to contain its complete world bounds.
+      lookAtSide: (side) => {
+        const stage = S.stage
+        const target = side === 'panel' ? stage.panel.mesh : stage.magnifier.root
+        const before = stage.room.matrixWorld.clone()
+        const bounds = new T.Box3().setFromObject(target)
+        cam.lookAt(bounds.getCenter(new T.Vector3()))
+        cam.updateMatrixWorld(true)
+        S.session.step()
+        if (!stage.room.matrixWorld.equals(before)) throw Error('Room followed head rotation')
+        for (const view of S.session.fakeFrame.getViewerPose().views) {
+          const matrix = new T.Matrix4().fromArray(view.projectionMatrix)
+          matrix.multiply(new T.Matrix4().fromArray(view.transform.matrix).invert())
+          const screen = bounds.clone().applyMatrix4(matrix)
+          const cube = new T.Box3(new T.Vector3(-1, -1, -1), new T.Vector3(1, 1, 1))
+          if (screen.isEmpty() || !cube.containsBox(screen))
+            throw Error('Clipped ' + side + ' in ' + view.eye)
+        }
+      },
+      check: async (mode) => {
+        S.mode = mode
+        return canEnterXR()
+      },
+      start: async (mode = 'normal', sex = 'female', layer = 'muscle', regionId = 'deltoid_l') => {
+        S.mode = mode
+        S.click = true
+        const pending = enterXR({ sex, layer, regionId, onExit: () => S.exits++ })
+        S.click = false
+        try {
+          S.quit = await pending
+          return 'ok'
+        } catch (e) {
+          return e.message
+        }
+      },
+      report: () => {
+        let p = S.stage.panel,
+          a = p.atlas
+        return {
+          heading: p.heading,
+          failed: p.failed,
+          credits: p.credits,
+          loaded: !!a,
+          kind: S.session.kind,
+          layer: a?.layer,
+          selected: a?.selected?.label,
+          isolate: a?.isolated,
+          outline: a?.outline,
+          meshCount: a?.targets?.length,
+          meshes: a?.targets.map((m) => m.name).slice(0, 5),
+          yaw: a?.root.rotation.y,
+          hand: S.stage.hands[0].root.visible,
+          exits: S.exits,
+        }
+      },
+      step: () => S.session.step(),
+      key: (code) => window.dispatchEvent(new KeyboardEvent('keydown', { code })),
+      snap: () => {
+        S.session.step()
+        return S.main.toDataURL('image/png')
+      },
+      panel: () => S.stage.panel.surface.ctx.canvas.toDataURL('image/png'),
+      action: (name) => {
+        let p = S.stage.panel
+        let b = p.buttons.find((b) => b.action === name)
+        if (!b) throw Error('missing ' + name)
+        const x = (b.x + b.width / 2) / 1024 - 0.5,
+          y = 0.5 - (b.y + b.height / 2) / 1408
+        const point = p.mesh.localToWorld(new T.Vector3(x * 0.704, y * 0.968, 0))
+        aim(point.x, point.y, point.z)
+        S.session.fire()
+      },
+      selectAt: (x, y, z) => {
+        aim(x, y, z)
+        S.session.fire()
+      },
+      pickPart: (name) => {
+        const m = S.stage.panel.atlas.targets.find((m) => m.name === name)
+        if (!m) throw Error('cannot find ' + name)
+        const point = new T.Box3().setFromObject(m).getCenter(new T.Vector3())
+        aim(point.x, point.y, point.z)
+        S.session.fire()
+      },
+      face: (x, y, z, pitch, yaw) => configure(x, y, z, pitch, yaw),
+      aim,
+    })
+    window.ready = true
+  </script>
+</html>

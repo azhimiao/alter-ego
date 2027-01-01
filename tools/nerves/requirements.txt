@@ -1,0 +1,5 @@
+numpy==2.4.6
+scipy==1.17.1
+# Optional shell refit
+trimesh==5.2.6
+rtree==1.4.1

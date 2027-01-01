@@ -1,0 +1,91 @@
+.pair-entry {
+  height: 100dvh;
+  display: flex;
+  overflow: auto;
+  padding: max(34px, env(safe-area-inset-top)) 24px max(28px, env(safe-area-inset-bottom));
+  background:
+    linear-gradient(165deg, #e6f4fe80, #fcfdfff5 64%),
+    url(/space/atrium.webp) center top/cover;
+}
+.pair-entry form {
+  width: min(100%, 368px);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+.pair-entry .brand {
+  justify-content: center;
+}
+.pair-entry .brand > span {
+  display: inline;
+  font-size: 16px;
+}
+.pair-mark {
+  align-self: center;
+  background: linear-gradient(155deg, white, #e1f4ff);
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: clamp(30px, 7vh, 68px) 0 27px;
+  color: var(--deep);
+  box-shadow:
+    0 0 0 10px #ffffff63,
+    0 14px 40px #2096d124;
+}
+.pair-entry h1 {
+  font-size: 26px;
+  line-height: 1.45;
+  text-align: center;
+  font-weight: 600;
+  margin: 0;
+}
+.pair-entry p,
+.pair-entry small {
+  margin: 15px 0 0;
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 15px;
+}
+.pair-entry small {
+  font-size: 13px;
+}
+.pair-entry p span {
+  white-space: nowrap;
+}
+.pair-entry input {
+  border: 1px solid #b4cada;
+  box-shadow: 0 5px 18px #2355730c;
+  margin-top: 30px;
+  background: white;
+  text-align: center;
+  font-size: clamp(22px, 7vw, 28px);
+  letter-spacing: 0.35em;
+  text-indent: 0.35em;
+  border-radius: 20px;
+  height: 72px;
+  padding: 0;
+}
+.pair-entry input::placeholder {
+  color: #bccbd9;
+}
+.pair-entry button {
+  border-radius: 32px;
+  margin-top: 20px;
+  min-height: 56px;
+  background: linear-gradient(125deg, #143957, #156e9b);
+  font-size: 16px;
+  color: white;
+}
+.pair-entry [role='alert'] {
+  color: #a24429;
+}
+@media (max-height: 550px) {
+  .pair-mark {
+    display: none;
+  }
+  .pair-entry .brand {
+    margin-bottom: 20px;
+  }
+}

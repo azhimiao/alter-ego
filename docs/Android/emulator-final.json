@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "checks": [
+    "Isolated emulator loopback ready",
+    "Pairing UI ready",
+    "One-time pairing succeeded",
+    "Temporary archive loaded",
+    "Interactive central torso pick (540,935) 腹部结构详情",
+    "Interactive central torso pick (540,980) 下腹部结构详情",
+    "Interactive central torso pick (540,1025) 盆腔区域结构详情",
+    "Companion opened",
+    "Consent default off and opt-in acknowledged",
+    "Software keyboard visible True, send button [897, 2023, 1018, 2144] to [897, 1348, 1018, 1469], field [196, 1348, 887, 1469]",
+    "Back dismissed keyboard and retained assistant, send position restored",
+    "Synthetic companion conversation succeeded",
+    "Only explicit confirmation created a diary entry",
+    "Explore menu opened",
+    "Hardware Back restored home",
+    "Neural anatomy layer loaded on demand"
+  ],
+  "responses": {
+    "entry OK": 1,
+    "asset OK": 48,
+    "state 401": 1,
+    "pair OK": 1,
+    "home OK": 1,
+    "state OK": 2,
+    "skin OK": 1,
+    "anatomy OK": 1,
+    "turn OK": 1,
+    "note OK": 1,
+    "nerves OK": 1,
+    "extensions OK": 1
+  }
+}

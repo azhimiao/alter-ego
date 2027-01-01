@@ -1,0 +1,5 @@
+# Python 3.11. The optional re-fit and geometry audit also use libigl and trimesh.
+numpy==2.4.6
+scipy==1.17.1
+libigl==2.6.3
+trimesh==5.2.6

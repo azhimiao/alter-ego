@@ -1,0 +1,347 @@
+.chainCap {
+  margin: 7px 0 5px;
+}
+.chainCap .link {
+  font-size: 12px;
+}
+.mainHypo {
+  font-size: 14px;
+  line-height: 1.65;
+  font-weight: 540;
+}
+.loopGraph {
+  margin-block: 15px;
+}
+.graphArea {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 302/195;
+  min-height: 205px;
+}
+.graphArea > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.graphNode {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 40%;
+  height: 22%;
+  border: 1px solid #81b5d4;
+  background: #f8fcff;
+  border-radius: 12px;
+  color: #245570;
+  flex-direction: column;
+  gap: 1px;
+  padding: 3px 4px;
+  line-height: 1.45;
+  box-shadow: 0 2px 4px #42678909;
+}
+.graphNode span {
+  font-size: 10.5px;
+  display: flex;
+  gap: 6px;
+  font-weight: 470;
+}
+.graphNode em {
+  font-style: normal;
+  color: #006b4d;
+  font-weight: 650;
+}
+.graphNode b {
+  font-size: 12.5px;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.graphNode.measured {
+  border-color: #0886c6;
+  color: #026fa6;
+}
+.graphNode.inferred {
+  border: 1.4px dashed #aa88da;
+  background: #f7f3ff;
+  color: #6138ab;
+}
+.graphNode.general_mechanism {
+  border: 1.6px dotted #7f94a7;
+  color: #456075;
+  background: #f6f9fb;
+}
+.graphNode[aria-pressed='true'],
+.graphNode:hover:not(:disabled) {
+  border-color: #0a80b9;
+  color: #005786;
+  background: #def3ff;
+  box-shadow: 0 0 0 3px #1886c620;
+}
+.graphNode:active:not(:disabled) {
+  transform: translate(-50%, -48%);
+}
+.graphLegend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 8px 0;
+}
+.ruleNote {
+  background: #eef5fa;
+  padding: 14px 15px;
+  border-radius: 13px;
+  margin: 15px 0;
+}
+.ruleNote p {
+  font-size: 13px;
+  color: #334f68;
+  margin: 6px 0;
+}
+.ruleNote p:last-child {
+  margin: 0;
+}
+.experiment,
+.evidenceCompare,
+.anatomyRelated {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: 14px;
+}
+.channels {
+  display: flex;
+  gap: 7px;
+  margin: 10px 0 8px;
+}
+.channels button {
+  flex: 1;
+  min-height: 39px;
+  gap: 6px;
+  border-radius: 11px;
+  border: 1px solid #cdbde9;
+  color: #633bad;
+  background: #f6f2ff;
+  font-size: 13px;
+}
+.channels button:nth-child(2) {
+  border-color: #a5ddd2;
+  color: #006a58;
+  background: #edfcf7;
+}
+.channels button:hover:not(:disabled),
+.channels button[aria-pressed='true'] {
+  background: #6944ae;
+  color: white;
+  border-color: #6944ae;
+}
+.channels button:nth-child(2):hover:not(:disabled),
+.channels button:nth-child(2)[aria-pressed='true'] {
+  background: #057463;
+  color: #fff;
+  border-color: #057463;
+}
+.trialNote,
+.correction {
+  color: #096454;
+  background: #e3f6ef;
+  padding: 11px 13px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+.trialNote small {
+  display: block;
+  margin-top: 3px;
+}
+.evidenceCompare p {
+  font-size: 13px;
+  color: #49637c;
+  margin-top: 6px;
+}
+.evidenceCompare .measuredLine {
+  color: var(--blue);
+}
+.evidenceCompare .link {
+  margin-top: 5px;
+}
+.timeMode {
+  margin: 12px 0 18px;
+}
+.timeline {
+  padding: 0 0 0 1px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: 310px;
+  overflow-y: auto;
+}
+.timeline:before {
+  content: '';
+  position: absolute;
+  top: 26px;
+  bottom: 28px;
+  left: 18px;
+  width: 1px;
+  background: #d1bfa7;
+}
+.checkpoint {
+  padding: 9px 10px 9px 12px;
+  gap: 14px;
+  position: relative;
+  text-align: left;
+  justify-content: start;
+  border-radius: 11px;
+  min-height: 62px;
+  flex: none;
+}
+.checkpoint i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #1984b8;
+  box-shadow: 0 0 0 3px #f4f9fc;
+  flex: none;
+}
+.checkpoint.past i {
+  border-color: #cf924c;
+}
+.checkpoint span {
+  flex: 1;
+}
+.checkpoint small {
+  display: block;
+  margin-top: 2px;
+}
+.checkpoint:hover,
+.checkpoint[aria-pressed='true'] {
+  background: #e8f4fbcc;
+  color: #0b649e;
+}
+.checkpoint.past:hover,
+.checkpoint.past[aria-pressed='true'] {
+  background: #fff6e8cc;
+  color: #945514;
+}
+.checkpoint.past[aria-pressed='true'] i {
+  background: #d98d36;
+  box-shadow: 0 0 0 3px #f9debd;
+}
+.comparison {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 13px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+.comparison > div {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.7fr 1fr 1fr;
+  font-size: 13px;
+}
+.comparison > div b:not(:first-child) {
+  text-align: right;
+}
+.comparison > div b:nth-child(2) {
+  color: var(--amber);
+}
+.comparison > div b:last-child {
+  color: var(--blue);
+}
+.comparison small {
+  font-size: 10px;
+}
+.floatingPanel .actionRow > button {
+  flex: auto;
+  padding-inline: 8px;
+}
+.clinicalTag {
+  margin: 7px 0 17px;
+}
+.visitList {
+  display: grid;
+  gap: 0;
+  margin-top: 6px;
+}
+.visitList > div {
+  padding: 14px 0 10px;
+  border-bottom: 1px solid var(--line);
+}
+.visitList > div:last-child {
+  padding-bottom: 2px;
+  border: none;
+}
+.visit {
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+}
+.visit b {
+  display: block;
+  margin: 4px 0;
+}
+.visit p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  color: #4e677d;
+  font-size: 13px;
+  font-weight: 430;
+}
+.visitList .link {
+  margin-top: 5px;
+  font-size: 12px;
+}
+.auditNotes {
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin: 18px 0 14px;
+}
+.auditNotes summary {
+  font-size: 13px;
+  color: #895111;
+}
+.auditNotes p {
+  font-size: 12.5px;
+  color: #516a80;
+  margin-top: 5px;
+}
+.clinicalPanel > .hint {
+  margin-top: 12px;
+}
+.anatomyName {
+  font-size: 13px;
+  color: #526d83;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+.anatomyName em {
+  display: block;
+}
+.infoInline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 14px 0;
+  gap: 8px;
+  color: var(--blue);
+  font-size: 12px;
+}
+.infoInline span + span {
+  padding-left: 8px;
+  border-left: 1px solid var(--line);
+}
+.anatomyRelated .filterRow {
+  margin-top: 11px;
+}
+.structurePanel .subhead h2 {
+  flex: 1;
+}
+.structurePanel .quiet {
+  background: #f9fcffe6;
+}

@@ -1,0 +1,2755 @@
+[
+  {
+    "key": "sciatic_nerve_r",
+    "label": "右坐骨神经",
+    "en": "Right sciatic nerve",
+    "latin": "Nervus ischiadicus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sciatic_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0629918,
+      0.8453413,
+      -0.0721547
+    ],
+    "female": [
+      -0.0591652,
+      0.8322954,
+      -0.1004273
+    ],
+    "radius": 0.29059,
+    "aliases": [
+      "右侧坐骨神经",
+      "right_sciatic_nerve"
+    ]
+  },
+  {
+    "key": "sciatic_nerve_l",
+    "label": "左坐骨神经",
+    "en": "Left sciatic nerve",
+    "latin": "Nervus ischiadicus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sciatic_nerve_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.0647634,
+      0.8456594,
+      -0.0722733
+    ],
+    "female": [
+      0.0468586,
+      0.8318473,
+      -0.09619
+    ],
+    "radius": 0.29085,
+    "aliases": [
+      "左侧坐骨神经",
+      "left_sciatic_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "tibial_nerve_r",
+    "label": "右胫神经",
+    "en": "Right tibial nerve",
+    "latin": "Nervus tibialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "tibial_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0869448,
+      0.3106287,
+      -0.0382657
+    ],
+    "female": [
+      -0.1424709,
+      0.3232413,
+      -0.0272325
+    ],
+    "radius": 0.27069,
+    "aliases": [
+      "右侧胫神经",
+      "right_tibial_nerve"
+    ]
+  },
+  {
+    "key": "tibial_nerve_l",
+    "label": "左胫神经",
+    "en": "Left tibial nerve",
+    "latin": "Nervus tibialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "tibial_nerve_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.088385,
+      0.3110966,
+      -0.038347
+    ],
+    "female": [
+      0.1432146,
+      0.3238107,
+      -0.0289486
+    ],
+    "radius": 0.27121,
+    "aliases": [
+      "左侧胫神经",
+      "left_tibial_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "common_fibular_nerve_r",
+    "label": "右腓总神经",
+    "en": "Right common fibular nerve",
+    "latin": "Nervus fibularis communis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "common_fibular_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.0935243,
+      0.4754679,
+      -0.0482759
+    ],
+    "female": [
+      -0.1348324,
+      0.4974183,
+      -0.0262523
+    ],
+    "radius": 0.08524,
+    "aliases": [
+      "右侧腓总神经",
+      "right_common_fibular_nerve",
+      "Right common peroneal nerve",
+      "Right Nervus peroneus communis"
+    ]
+  },
+  {
+    "key": "common_fibular_nerve_l",
+    "label": "左腓总神经",
+    "en": "Left common fibular nerve",
+    "latin": "Nervus fibularis communis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "common_fibular_nerve_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.0945308,
+      0.4755456,
+      -0.0484945
+    ],
+    "female": [
+      0.1345077,
+      0.4974677,
+      -0.027451
+    ],
+    "radius": 0.08518,
+    "aliases": [
+      "左侧腓总神经",
+      "left_common_fibular_nerve",
+      "Left common peroneal nerve",
+      "Left Nervus peroneus communis"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "superficial_fibular_nerve_r",
+    "label": "右腓浅神经",
+    "en": "Right superficial fibular nerve",
+    "latin": "Nervus fibularis superficialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "superficial_fibular_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.1085801,
+      0.249179,
+      -0.0375489
+    ],
+    "female": [
+      -0.1633606,
+      0.2615978,
+      -0.0291722
+    ],
+    "radius": 0.16373,
+    "aliases": [
+      "右侧腓浅神经",
+      "right_superficial_fibular_nerve",
+      "Right superficial peroneal nerve"
+    ]
+  },
+  {
+    "key": "superficial_fibular_nerve_l",
+    "label": "左腓浅神经",
+    "en": "Left superficial fibular nerve",
+    "latin": "Nervus fibularis superficialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "superficial_fibular_nerve_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.1099249,
+      0.2490038,
+      -0.0371966
+    ],
+    "female": [
+      0.1632584,
+      0.2615085,
+      -0.0276713
+    ],
+    "radius": 0.16317,
+    "aliases": [
+      "左侧腓浅神经",
+      "left_superficial_fibular_nerve",
+      "Left superficial peroneal nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "deep_fibular_nerve_r",
+    "label": "右腓深神经",
+    "en": "Right deep fibular nerve",
+    "latin": "Nervus fibularis profundus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "deep_fibular_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0932228,
+      0.1939316,
+      -0.0211247
+    ],
+    "female": [
+      -0.1503637,
+      0.2046095,
+      -0.0132225
+    ],
+    "radius": 0.22062,
+    "aliases": [
+      "右侧腓深神经",
+      "right_deep_fibular_nerve",
+      "Right deep peroneal nerve"
+    ]
+  },
+  {
+    "key": "deep_fibular_nerve_l",
+    "label": "左腓深神经",
+    "en": "Left deep fibular nerve",
+    "latin": "Nervus fibularis profundus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "deep_fibular_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0942471,
+      0.1971788,
+      -0.0210688
+    ],
+    "female": [
+      0.1512913,
+      0.2082059,
+      -0.0136539
+    ],
+    "radius": 0.21642,
+    "aliases": [
+      "左侧腓深神经",
+      "left_deep_fibular_nerve",
+      "Left deep peroneal nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "deep_fibular_nerve_muscular_branches_r",
+    "label": "右腓深神经肌支",
+    "en": "Right muscular branches of deep fibular nerve",
+    "latin": "Rami musculares nervi fibularis profundi",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "deep_fibular_nerve_muscular_branches_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0936917,
+      0.0617688,
+      -0.0053831
+    ],
+    "female": [
+      -0.1380409,
+      0.0646088,
+      -0.0044813
+    ],
+    "radius": 0.01884,
+    "aliases": [
+      "右侧腓深神经肌支",
+      "right_deep_fibular_nerve_muscular_branches"
+    ]
+  },
+  {
+    "key": "deep_fibular_nerve_muscular_branches_l",
+    "label": "左腓深神经肌支",
+    "en": "Left muscular branches of deep fibular nerve",
+    "latin": "Rami musculares nervi fibularis profundi",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "deep_fibular_nerve_muscular_branches_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0950106,
+      0.0619837,
+      -0.005263
+    ],
+    "female": [
+      0.1372764,
+      0.0646975,
+      -0.0057001
+    ],
+    "radius": 0.01873,
+    "aliases": [
+      "左侧腓深神经肌支",
+      "left_deep_fibular_nerve_muscular_branches"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "medial_sural_cutaneous_nerve_r",
+    "label": "右腓肠内侧皮神经",
+    "en": "Right medial sural cutaneous nerve",
+    "latin": "Nervus cutaneus medialis surae",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_sural_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.070591,
+      0.4868664,
+      -0.0581557
+    ],
+    "female": [
+      -0.1139805,
+      0.5114099,
+      -0.0390124
+    ],
+    "radius": 0.07454,
+    "aliases": [
+      "右侧腓肠内侧皮神经",
+      "right_medial_sural_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "medial_sural_cutaneous_nerve_l",
+    "label": "左腓肠内侧皮神经",
+    "en": "Left medial sural cutaneous nerve",
+    "latin": "Nervus cutaneus medialis surae",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_sural_cutaneous_nerve_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.072246,
+      0.4870522,
+      -0.0573721
+    ],
+    "female": [
+      0.1158551,
+      0.5116895,
+      -0.0381976
+    ],
+    "radius": 0.07412,
+    "aliases": [
+      "左侧腓肠内侧皮神经",
+      "left_medial_sural_cutaneous_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "sural_communicating_branch_r",
+    "label": "右腓总神经腓肠交通支",
+    "en": "Right sural communicating branch of common fibular nerve",
+    "latin": "Ramus communicans suralis nervi fibularis communis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sural_communicating_branch_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0856557,
+      0.383053,
+      -0.0588185
+    ],
+    "female": [
+      -0.1350499,
+      0.3997235,
+      -0.0355171
+    ],
+    "radius": 0.0382,
+    "aliases": [
+      "右侧腓总神经腓肠交通支",
+      "right_sural_communicating_branch",
+      "右腓肠交通支"
+    ]
+  },
+  {
+    "key": "sural_communicating_branch_l",
+    "label": "左腓总神经腓肠交通支",
+    "en": "Left sural communicating branch of common fibular nerve",
+    "latin": "Ramus communicans suralis nervi fibularis communis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sural_communicating_branch_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.0876317,
+      0.3828391,
+      -0.0589587
+    ],
+    "female": [
+      0.1360334,
+      0.3995537,
+      -0.0352437
+    ],
+    "radius": 0.03819,
+    "aliases": [
+      "左侧腓总神经腓肠交通支",
+      "left_sural_communicating_branch",
+      "左腓肠交通支"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "sural_nerve_r",
+    "label": "右腓肠神经",
+    "en": "Right sural nerve",
+    "latin": "Nervus suralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sural_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0669781,
+      0.1362089,
+      -0.0627023
+    ],
+    "female": [
+      -0.1382917,
+      0.1439164,
+      -0.0475163
+    ],
+    "radius": 0.30939,
+    "aliases": [
+      "右侧腓肠神经",
+      "right_sural_nerve"
+    ]
+  },
+  {
+    "key": "sural_nerve_l",
+    "label": "左腓肠神经",
+    "en": "Left sural nerve",
+    "latin": "Nervus suralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sural_nerve_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.0692384,
+      0.1357223,
+      -0.062394
+    ],
+    "female": [
+      0.1403936,
+      0.1433531,
+      -0.0481133
+    ],
+    "radius": 0.30954,
+    "aliases": [
+      "左侧腓肠神经",
+      "left_sural_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "medial_plantar_nerve_r",
+    "label": "右足底内侧神经（近段）",
+    "en": "Right medial plantar nerve",
+    "latin": "Nervus plantaris medialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_plantar_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.0685696,
+      0.0393567,
+      -0.0028095
+    ],
+    "female": [
+      -0.1142157,
+      0.0412254,
+      0.0240576
+    ],
+    "radius": 0.04197,
+    "aliases": [
+      "右侧足底内侧神经（近段）",
+      "right_medial_plantar_nerve",
+      "右足底内侧神经"
+    ]
+  },
+  {
+    "key": "medial_plantar_nerve_l",
+    "label": "左足底内侧神经（近段）",
+    "en": "Left medial plantar nerve",
+    "latin": "Nervus plantaris medialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_plantar_nerve_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.0698478,
+      0.0394954,
+      -0.0029522
+    ],
+    "female": [
+      0.1153388,
+      0.0414151,
+      0.0222238
+    ],
+    "radius": 0.04123,
+    "aliases": [
+      "左侧足底内侧神经（近段）",
+      "left_medial_plantar_nerve",
+      "左足底内侧神经"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "medial_dorsal_cutaneous_nerve_r",
+    "label": "右足背内侧皮神经",
+    "en": "Right medial dorsal cutaneous nerve of foot",
+    "latin": "Nervus cutaneus medialis dorsalis pedis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_dorsal_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0992464,
+      0.050633,
+      0.0480899
+    ],
+    "female": [
+      -0.1325423,
+      0.0531999,
+      0.0258129
+    ],
+    "radius": 0.08765,
+    "aliases": [
+      "右侧足背内侧皮神经",
+      "right_medial_dorsal_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "medial_dorsal_cutaneous_nerve_l",
+    "label": "左足背内侧皮神经",
+    "en": "Left medial dorsal cutaneous nerve of foot",
+    "latin": "Nervus cutaneus medialis dorsalis pedis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_dorsal_cutaneous_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.1011157,
+      0.0501471,
+      0.0480759
+    ],
+    "female": [
+      0.1336554,
+      0.0528935,
+      0.0267805
+    ],
+    "radius": 0.08812,
+    "aliases": [
+      "左侧足背内侧皮神经",
+      "left_medial_dorsal_cutaneous_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "intermediate_dorsal_cutaneous_nerve_r",
+    "label": "右足背中间皮神经",
+    "en": "Right intermediate dorsal cutaneous nerve of foot",
+    "latin": "Nervus cutaneus intermedius dorsalis pedis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "intermediate_dorsal_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.1114426,
+      0.0481568,
+      0.0086201
+    ],
+    "female": [
+      -0.1491551,
+      0.0502214,
+      -0.0054345
+    ],
+    "radius": 0.05987,
+    "aliases": [
+      "右侧足背中间皮神经",
+      "right_intermediate_dorsal_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "intermediate_dorsal_cutaneous_nerve_l",
+    "label": "左足背中间皮神经",
+    "en": "Left intermediate dorsal cutaneous nerve of foot",
+    "latin": "Nervus cutaneus intermedius dorsalis pedis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "intermediate_dorsal_cutaneous_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.1127787,
+      0.0483059,
+      0.0085996
+    ],
+    "female": [
+      0.1489553,
+      0.0503859,
+      -0.005946
+    ],
+    "radius": 0.06036,
+    "aliases": [
+      "左侧足背中间皮神经",
+      "left_intermediate_dorsal_cutaneous_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "superior_gluteal_nerve_r",
+    "label": "右臀上神经",
+    "en": "Right superior gluteal nerve",
+    "latin": "Nervus gluteus superior",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "superior_gluteal_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0722652,
+      0.9438508,
+      -0.0534404
+    ],
+    "female": [
+      -0.0646311,
+      0.9153222,
+      -0.0514595
+    ],
+    "radius": 0.07337,
+    "aliases": [
+      "右侧臀上神经",
+      "right_superior_gluteal_nerve"
+    ]
+  },
+  {
+    "key": "superior_gluteal_nerve_l",
+    "label": "左臀上神经",
+    "en": "Left superior gluteal nerve",
+    "latin": "Nervus gluteus superior",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "superior_gluteal_nerve_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.0740952,
+      0.944005,
+      -0.0535204
+    ],
+    "female": [
+      0.0600144,
+      0.915515,
+      -0.0521302
+    ],
+    "radius": 0.07221,
+    "aliases": [
+      "左侧臀上神经",
+      "left_superior_gluteal_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "nerve_to_piriformis_r",
+    "label": "右梨状肌神经",
+    "en": "Right nerve to piriformis muscle",
+    "latin": "Nervus musculi piriformis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "nerve_to_piriformis_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0318944,
+      0.9371167,
+      -0.0600943
+    ],
+    "female": [
+      -0.0288332,
+      0.9226077,
+      -0.0511703
+    ],
+    "radius": 0.05246,
+    "aliases": [
+      "右侧梨状肌神经",
+      "right_nerve_to_piriformis"
+    ]
+  },
+  {
+    "key": "nerve_to_piriformis_l",
+    "label": "左梨状肌神经",
+    "en": "Left nerve to piriformis muscle",
+    "latin": "Nervus musculi piriformis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "nerve_to_piriformis_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.0323264,
+      0.9369214,
+      -0.0600635
+    ],
+    "female": [
+      0.0194808,
+      0.9231328,
+      -0.0508173
+    ],
+    "radius": 0.05513,
+    "aliases": [
+      "左侧梨状肌神经",
+      "left_nerve_to_piriformis"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "nerve_to_quadratus_femoris_r",
+    "label": "右股方肌神经",
+    "en": "Right nerve to quadratus femoris muscle",
+    "latin": "Nervus musculi quadrati femoris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "nerve_to_quadratus_femoris_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0419607,
+      0.9465363,
+      -0.0449623
+    ],
+    "female": [
+      -0.037531,
+      0.9278622,
+      -0.0391187
+    ],
+    "radius": 0.1327,
+    "aliases": [
+      "右侧股方肌神经",
+      "right_nerve_to_quadratus_femoris"
+    ]
+  },
+  {
+    "key": "nerve_to_quadratus_femoris_l",
+    "label": "左股方肌神经",
+    "en": "Left nerve to quadratus femoris muscle",
+    "latin": "Nervus musculi quadrati femoris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "nerve_to_quadratus_femoris_l"
+    ],
+    "side": "left",
+    "view": "back",
+    "male": [
+      0.0427312,
+      0.946357,
+      -0.0448284
+    ],
+    "female": [
+      0.0314606,
+      0.9282775,
+      -0.0394389
+    ],
+    "radius": 0.13332,
+    "aliases": [
+      "左侧股方肌神经",
+      "left_nerve_to_quadratus_femoris"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "femoral_nerve_r",
+    "label": "右股神经",
+    "en": "Right femoral nerve",
+    "latin": "Nervus femoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "femoral_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0767835,
+      0.9945208,
+      -0.011947
+    ],
+    "female": [
+      -0.0651193,
+      0.9709504,
+      -0.0219727
+    ],
+    "radius": 0.3435,
+    "aliases": [
+      "右侧股神经",
+      "right_femoral_nerve"
+    ]
+  },
+  {
+    "key": "femoral_nerve_l",
+    "label": "左股神经",
+    "en": "Left femoral nerve",
+    "latin": "Nervus femoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "femoral_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0776416,
+      0.9943745,
+      -0.0117055
+    ],
+    "female": [
+      0.0645846,
+      0.9708153,
+      -0.0215523
+    ],
+    "radius": 0.34425,
+    "aliases": [
+      "左侧股神经",
+      "left_femoral_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "anterior_femoral_cutaneous_branches_r",
+    "label": "右股神经前皮支",
+    "en": "Right anterior cutaneous branches of femoral nerve",
+    "latin": "Rami cutanei anteriores nervi femoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "anterior_femoral_cutaneous_branches_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0558145,
+      0.7103943,
+      0.0280413
+    ],
+    "female": [
+      -0.0528489,
+      0.736765,
+      0.0450556
+    ],
+    "radius": 0.19022,
+    "aliases": [
+      "右侧股神经前皮支",
+      "right_anterior_femoral_cutaneous_branches"
+    ]
+  },
+  {
+    "key": "anterior_femoral_cutaneous_branches_l",
+    "label": "左股神经前皮支",
+    "en": "Left anterior cutaneous branches of femoral nerve",
+    "latin": "Rami cutanei anteriores nervi femoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "anterior_femoral_cutaneous_branches_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0574001,
+      0.7096663,
+      0.0279702
+    ],
+    "female": [
+      0.0601993,
+      0.7345542,
+      0.0428337
+    ],
+    "radius": 0.19012,
+    "aliases": [
+      "左侧股神经前皮支",
+      "left_anterior_femoral_cutaneous_branches"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "lateral_femoral_cutaneous_nerve_r",
+    "label": "右股外侧皮神经",
+    "en": "Right lateral femoral cutaneous nerve",
+    "latin": "Nervus cutaneus lateralis femoris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "lateral_femoral_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.1382561,
+      0.7926241,
+      0.0370704
+    ],
+    "female": [
+      -0.1454518,
+      0.80755,
+      0.0024697
+    ],
+    "radius": 0.32603,
+    "aliases": [
+      "右侧股外侧皮神经",
+      "right_lateral_femoral_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "lateral_femoral_cutaneous_nerve_l",
+    "label": "左股外侧皮神经",
+    "en": "Left lateral femoral cutaneous nerve",
+    "latin": "Nervus cutaneus lateralis femoris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "lateral_femoral_cutaneous_nerve_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.1405381,
+      0.7910836,
+      0.0346529
+    ],
+    "female": [
+      0.1464745,
+      0.8101953,
+      0.0070128
+    ],
+    "radius": 0.32764,
+    "aliases": [
+      "左侧股外侧皮神经",
+      "left_lateral_femoral_cutaneous_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "obturator_nerve_r",
+    "label": "右闭孔神经",
+    "en": "Right obturator nerve",
+    "latin": "Nervus obturatorius",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "obturator_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0445578,
+      1.0209731,
+      -0.0300322
+    ],
+    "female": [
+      -0.0338316,
+      0.9952996,
+      -0.0255223
+    ],
+    "radius": 0.13301,
+    "aliases": [
+      "右侧闭孔神经",
+      "right_obturator_nerve"
+    ]
+  },
+  {
+    "key": "obturator_nerve_l",
+    "label": "左闭孔神经",
+    "en": "Left obturator nerve",
+    "latin": "Nervus obturatorius",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "obturator_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.044645,
+      1.0209335,
+      -0.0299301
+    ],
+    "female": [
+      0.0335484,
+      0.9952619,
+      -0.0249027
+    ],
+    "radius": 0.13296,
+    "aliases": [
+      "左侧闭孔神经",
+      "left_obturator_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "obturator_nerve_anterior_branch_r",
+    "label": "右闭孔神经前支",
+    "en": "Right anterior branch of obturator nerve",
+    "latin": "Ramus anterior nervi obturatorii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "obturator_nerve_anterior_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0449784,
+      0.740594,
+      0.0056307
+    ],
+    "female": [
+      -0.0387794,
+      0.7612444,
+      0.0136881
+    ],
+    "radius": 0.16646,
+    "aliases": [
+      "右侧闭孔神经前支",
+      "right_obturator_nerve_anterior_branch"
+    ]
+  },
+  {
+    "key": "obturator_nerve_anterior_branch_l",
+    "label": "左闭孔神经前支",
+    "en": "Left anterior branch of obturator nerve",
+    "latin": "Ramus anterior nervi obturatorii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "obturator_nerve_anterior_branch_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0466062,
+      0.7402655,
+      0.005647
+    ],
+    "female": [
+      0.0439338,
+      0.7583875,
+      0.0144634
+    ],
+    "radius": 0.16619,
+    "aliases": [
+      "左侧闭孔神经前支",
+      "left_obturator_nerve_anterior_branch"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "obturator_nerve_posterior_branch_r",
+    "label": "右闭孔神经后支",
+    "en": "Right posterior branch of obturator nerve",
+    "latin": "Ramus posterior nervi obturatorii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "obturator_nerve_posterior_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0486616,
+      0.8149315,
+      -0.001689
+    ],
+    "female": [
+      -0.0484885,
+      0.8122918,
+      -0.0344608
+    ],
+    "radius": 0.08551,
+    "aliases": [
+      "右侧闭孔神经后支",
+      "right_obturator_nerve_posterior_branch"
+    ]
+  },
+  {
+    "key": "obturator_nerve_posterior_branch_l",
+    "label": "左闭孔神经后支",
+    "en": "Left posterior branch of obturator nerve",
+    "latin": "Ramus posterior nervi obturatorii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "obturator_nerve_posterior_branch_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0502697,
+      0.8148766,
+      -0.0015845
+    ],
+    "female": [
+      0.0474784,
+      0.8114436,
+      -0.0276393
+    ],
+    "radius": 0.08587,
+    "aliases": [
+      "左侧闭孔神经后支",
+      "left_obturator_nerve_posterior_branch"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "iliohypogastric_nerve_r",
+    "label": "右髂腹下神经",
+    "en": "Right iliohypogastric nerve",
+    "latin": "Nervus iliohypogastricus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "iliohypogastric_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.0714686,
+      1.1022822,
+      -0.0379134
+    ],
+    "female": [
+      -0.0537638,
+      1.0591822,
+      -0.029423
+    ],
+    "radius": 0.09391,
+    "aliases": [
+      "右侧髂腹下神经",
+      "right_iliohypogastric_nerve"
+    ]
+  },
+  {
+    "key": "iliohypogastric_nerve_l",
+    "label": "左髂腹下神经",
+    "en": "Left iliohypogastric nerve",
+    "latin": "Nervus iliohypogastricus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "iliohypogastric_nerve_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.0713929,
+      1.1021557,
+      -0.0377949
+    ],
+    "female": [
+      0.0507702,
+      1.0588231,
+      -0.027481
+    ],
+    "radius": 0.09463,
+    "aliases": [
+      "左侧髂腹下神经",
+      "left_iliohypogastric_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "ilioinguinal_nerve_r",
+    "label": "右髂腹股沟神经",
+    "en": "Right ilio-inguinal nerve",
+    "latin": "Nervus ilioinguinalis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ilioinguinal_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.1270898,
+      1.0207331,
+      -0.0005948
+    ],
+    "female": [
+      -0.1113422,
+      0.9956208,
+      -0.0285466
+    ],
+    "radius": 0.17274,
+    "aliases": [
+      "右侧髂腹股沟神经",
+      "right_ilioinguinal_nerve",
+      "Right ilioinguinal nerve"
+    ]
+  },
+  {
+    "key": "ilioinguinal_nerve_l",
+    "label": "左髂腹股沟神经",
+    "en": "Left ilio-inguinal nerve",
+    "latin": "Nervus ilioinguinalis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ilioinguinal_nerve_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.1284093,
+      1.0208203,
+      -5.93e-05
+    ],
+    "female": [
+      0.1125176,
+      0.995644,
+      -0.0279424
+    ],
+    "radius": 0.17271,
+    "aliases": [
+      "左侧髂腹股沟神经",
+      "left_ilioinguinal_nerve",
+      "Left ilioinguinal nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "genitofemoral_nerve_r",
+    "label": "右生殖股神经",
+    "en": "Right genitofemoral nerve",
+    "latin": "Nervus genitofemoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "genitofemoral_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0368166,
+      1.0859834,
+      -0.0214314
+    ],
+    "female": [
+      -0.0253323,
+      1.0472869,
+      -0.0145104
+    ],
+    "radius": 0.05867,
+    "aliases": [
+      "右侧生殖股神经",
+      "right_genitofemoral_nerve"
+    ]
+  },
+  {
+    "key": "genitofemoral_nerve_l",
+    "label": "左生殖股神经",
+    "en": "Left genitofemoral nerve",
+    "latin": "Nervus genitofemoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "genitofemoral_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0369145,
+      1.0860246,
+      -0.021532
+    ],
+    "female": [
+      0.0252797,
+      1.0471095,
+      -0.0123657
+    ],
+    "radius": 0.05885,
+    "aliases": [
+      "左侧生殖股神经",
+      "left_genitofemoral_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "femoral_branch_genitofemoral_nerve_r",
+    "label": "右生殖股神经股支",
+    "en": "Right femoral branch of genitofemoral nerve",
+    "latin": "Ramus femoralis nervi genitofemoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "femoral_branch_genitofemoral_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0537437,
+      0.915949,
+      0.0251421
+    ],
+    "female": [
+      -0.0528016,
+      0.8998398,
+      0.015859
+    ],
+    "radius": 0.12241,
+    "aliases": [
+      "右侧生殖股神经股支",
+      "right_femoral_branch_genitofemoral_nerve"
+    ]
+  },
+  {
+    "key": "femoral_branch_genitofemoral_nerve_l",
+    "label": "左生殖股神经股支",
+    "en": "Left femoral branch of genitofemoral nerve",
+    "latin": "Ramus femoralis nervi genitofemoralis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "femoral_branch_genitofemoral_nerve_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0548819,
+      0.9160847,
+      0.0255706
+    ],
+    "female": [
+      0.0471289,
+      0.9004653,
+      0.0163857
+    ],
+    "radius": 0.12233,
+    "aliases": [
+      "左侧生殖股神经股支",
+      "left_femoral_branch_genitofemoral_nerve"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "sympathetic_trunk_r",
+    "label": "右交感干（颈胸段）",
+    "en": "Right sympathetic trunk",
+    "latin": "Truncus sympathicus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sympathetic_trunk_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0143285,
+      1.364828,
+      -0.0480652
+    ],
+    "female": [
+      -0.0113425,
+      1.2632535,
+      -0.0428997
+    ],
+    "radius": 0.21676,
+    "aliases": [
+      "右侧交感干（颈胸段）",
+      "right_sympathetic_trunk",
+      "右交感干",
+      "右交感链",
+      "右交感神经干",
+      "右交感神经链"
+    ]
+  },
+  {
+    "key": "sympathetic_trunk_l",
+    "label": "左交感干（颈胸段）",
+    "en": "Left sympathetic trunk",
+    "latin": "Truncus sympathicus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sympathetic_trunk_l"
+    ],
+    "side": "left",
+    "view": "front",
+    "male": [
+      0.0142707,
+      1.3648965,
+      -0.0480216
+    ],
+    "female": [
+      0.0134425,
+      1.2612562,
+      -0.0410298
+    ],
+    "radius": 0.21679,
+    "aliases": [
+      "左侧交感干（颈胸段）",
+      "left_sympathetic_trunk",
+      "左交感干",
+      "左交感链",
+      "左交感神经干",
+      "左交感神经链"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "sympathetic_nerves_r",
+    "label": "右交感神经分支（部分）",
+    "en": "Right sympathetic nerves",
+    "latin": "Nervi sympathici",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sympathetic_nerves_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.0163855,
+      1.296935,
+      -0.0606643
+    ],
+    "female": [
+      -0.0140231,
+      1.2102799,
+      -0.0441597
+    ],
+    "radius": 0.20617,
+    "aliases": [
+      "右侧交感神经分支（部分）",
+      "right_sympathetic_nerves",
+      "右交感神经分支"
+    ]
+  },
+  {
+    "key": "sympathetic_nerves_l",
+    "label": "左交感神经分支（部分）",
+    "en": "Left sympathetic nerves",
+    "latin": "Nervi sympathici",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "sympathetic_nerves_l"
+    ],
+    "side": "left",
+    "view": "left",
+    "male": [
+      0.0162955,
+      1.2969623,
+      -0.0606597
+    ],
+    "female": [
+      0.0139152,
+      1.2089978,
+      -0.043959
+    ],
+    "radius": 0.20617,
+    "aliases": [
+      "左侧交感神经分支（部分）",
+      "left_sympathetic_nerves",
+      "左交感神经分支"
+    ],
+    "mirrored": true
+  },
+  {
+    "key": "brachial_plexus_roots_r",
+    "label": "右臂丛根（部分）",
+    "en": "Right roots of brachial plexus",
+    "latin": "Radices plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_roots_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0294827,
+      1.4536984,
+      -0.0234313
+    ],
+    "female": [
+      -0.0141078,
+      1.3562201,
+      -0.028861
+    ],
+    "radius": 0.0484,
+    "aliases": [
+      "右侧臂丛根（部分）",
+      "right_brachial_plexus_roots",
+      "右臂丛神经根",
+      "右臂丛根"
+    ]
+  },
+  {
+    "key": "brachial_plexus_superior_trunk_r",
+    "label": "右臂丛上干",
+    "en": "Right superior trunk of brachial plexus",
+    "latin": "Truncus superior plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_superior_trunk_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0661117,
+      1.4376644,
+      -0.0230296
+    ],
+    "female": [
+      -0.0283629,
+      1.3352487,
+      -0.0317636
+    ],
+    "radius": 0.02678,
+    "aliases": [
+      "右侧臂丛上干",
+      "right_brachial_plexus_superior_trunk",
+      "右臂丛神经上干"
+    ]
+  },
+  {
+    "key": "brachial_plexus_superior_trunk_anterior_division_r",
+    "label": "右臂丛上干前股",
+    "en": "Right anterior division of superior trunk of brachial plexus",
+    "latin": "Divisio anterior trunci superioris plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_superior_trunk_anterior_division_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0972955,
+      1.4091054,
+      -0.0212266
+    ],
+    "female": [
+      -0.0702391,
+      1.2857583,
+      -0.0327538
+    ],
+    "radius": 0.04171,
+    "aliases": [
+      "右侧臂丛上干前股",
+      "right_brachial_plexus_superior_trunk_anterior_division"
+    ]
+  },
+  {
+    "key": "brachial_plexus_superior_trunk_posterior_division_r",
+    "label": "右臂丛上干后股",
+    "en": "Right posterior division of superior trunk of brachial plexus",
+    "latin": "Divisio posterior trunci superioris plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_superior_trunk_posterior_division_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0886887,
+      1.4128314,
+      -0.0286402
+    ],
+    "female": [
+      -0.0481905,
+      1.297021,
+      -0.0369812
+    ],
+    "radius": 0.02643,
+    "aliases": [
+      "右侧臂丛上干后股",
+      "right_brachial_plexus_superior_trunk_posterior_division"
+    ]
+  },
+  {
+    "key": "brachial_plexus_middle_trunk_r",
+    "label": "右臂丛中干",
+    "en": "Right middle trunk of brachial plexus",
+    "latin": "Truncus medius plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_middle_trunk_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0653541,
+      1.4319851,
+      -0.0276804
+    ],
+    "female": [
+      -0.0214235,
+      1.3293666,
+      -0.0341983
+    ],
+    "radius": 0.02177,
+    "aliases": [
+      "右侧臂丛中干",
+      "right_brachial_plexus_middle_trunk",
+      "右臂丛神经中干"
+    ]
+  },
+  {
+    "key": "brachial_plexus_middle_trunk_anterior_division_r",
+    "label": "右臂丛中干前股",
+    "en": "Right anterior division of middle trunk of brachial plexus",
+    "latin": "Divisio anterior trunci medii plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_middle_trunk_anterior_division_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0934814,
+      1.4133513,
+      -0.0191062
+    ],
+    "female": [
+      -0.063467,
+      1.2931598,
+      -0.0322482
+    ],
+    "radius": 0.03514,
+    "aliases": [
+      "右侧臂丛中干前股",
+      "right_brachial_plexus_middle_trunk_anterior_division"
+    ]
+  },
+  {
+    "key": "brachial_plexus_middle_trunk_posterior_division_r",
+    "label": "右臂丛中干后股",
+    "en": "Right posterior division of middle trunk of brachial plexus",
+    "latin": "Divisio posterior trunci medii plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_middle_trunk_posterior_division_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0876341,
+      1.4128511,
+      -0.0267504
+    ],
+    "female": [
+      -0.0480719,
+      1.2963648,
+      -0.0361182
+    ],
+    "radius": 0.026,
+    "aliases": [
+      "右侧臂丛中干后股",
+      "right_brachial_plexus_middle_trunk_posterior_division"
+    ]
+  },
+  {
+    "key": "brachial_plexus_inferior_trunk_r",
+    "label": "右臂丛下干",
+    "en": "Right inferior trunk of brachial plexus",
+    "latin": "Truncus inferior plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_inferior_trunk_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0666144,
+      1.4285165,
+      -0.0175177
+    ],
+    "female": [
+      -0.0278432,
+      1.3211149,
+      -0.0285941
+    ],
+    "radius": 0.01827,
+    "aliases": [
+      "右侧臂丛下干",
+      "right_brachial_plexus_inferior_trunk",
+      "右臂丛神经下干"
+    ]
+  },
+  {
+    "key": "brachial_plexus_inferior_trunk_anterior_division_r",
+    "label": "右臂丛下干前股",
+    "en": "Right anterior division of inferior trunk of brachial plexus",
+    "latin": "Divisio anterior trunci inferioris plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_inferior_trunk_anterior_division_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0881714,
+      1.4100331,
+      -0.0161058
+    ],
+    "female": [
+      -0.0549143,
+      1.2885472,
+      -0.0288666
+    ],
+    "radius": 0.02655,
+    "aliases": [
+      "右侧臂丛下干前股",
+      "right_brachial_plexus_inferior_trunk_anterior_division"
+    ]
+  },
+  {
+    "key": "brachial_plexus_inferior_trunk_posterior_division_r",
+    "label": "右臂丛下干后股",
+    "en": "Right posterior division of inferior trunk of brachial plexus",
+    "latin": "Divisio posterior trunci inferioris plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_inferior_trunk_posterior_division_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0960427,
+      1.4102552,
+      -0.0148911
+    ],
+    "female": [
+      -0.0706582,
+      1.2861364,
+      -0.0292826
+    ],
+    "radius": 0.03888,
+    "aliases": [
+      "右侧臂丛下干后股",
+      "right_brachial_plexus_inferior_trunk_posterior_division"
+    ]
+  },
+  {
+    "key": "brachial_plexus_posterior_cord_r",
+    "label": "右臂丛后束",
+    "en": "Right posterior cord of brachial plexus",
+    "latin": "Fasciculus posterior plexus brachialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "brachial_plexus_posterior_cord_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.1073483,
+      1.3944638,
+      -0.0261101
+    ],
+    "female": [
+      -0.0894857,
+      1.2616299,
+      -0.0365372
+    ],
+    "radius": 0.02844,
+    "aliases": [
+      "右侧臂丛后束",
+      "right_brachial_plexus_posterior_cord",
+      "右臂丛神经后束"
+    ]
+  },
+  {
+    "key": "median_nerve_r",
+    "label": "右正中神经",
+    "en": "Right median nerve",
+    "latin": "Nervus medianus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "median_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.1947226,
+      1.1380107,
+      -0.0107529
+    ],
+    "female": [
+      -0.169465,
+      1.0815436,
+      -0.0121141
+    ],
+    "radius": 0.28397,
+    "aliases": [
+      "右侧正中神经",
+      "right_median_nerve"
+    ]
+  },
+  {
+    "key": "ulnar_nerve_r",
+    "label": "右尺神经",
+    "en": "Right ulnar nerve",
+    "latin": "Nervus ulnaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ulnar_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.1742041,
+      1.1612041,
+      -0.0386424
+    ],
+    "female": [
+      -0.1515708,
+      1.0979767,
+      -0.0374117
+    ],
+    "radius": 0.26323,
+    "aliases": [
+      "右侧尺神经",
+      "right_ulnar_nerve"
+    ]
+  },
+  {
+    "key": "axillary_nerve_r",
+    "label": "右腋神经",
+    "en": "Right axillary nerve",
+    "latin": "Nervus axillaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "axillary_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.130359,
+      1.3815315,
+      -0.0190364
+    ],
+    "female": [
+      -0.1261265,
+      1.2390175,
+      -0.0331157
+    ],
+    "radius": 0.06018,
+    "aliases": [
+      "右侧腋神经",
+      "right_axillary_nerve"
+    ]
+  },
+  {
+    "key": "musculocutaneous_nerve_r",
+    "label": "右肌皮神经",
+    "en": "Right musculocutaneous nerve",
+    "latin": "Nervus musculocutaneus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "musculocutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2035533,
+      1.2215807,
+      -0.0224533
+    ],
+    "female": [
+      -0.1828637,
+      1.1401465,
+      -0.0259294
+    ],
+    "radius": 0.11063,
+    "aliases": [
+      "右侧肌皮神经",
+      "right_musculocutaneous_nerve"
+    ]
+  },
+  {
+    "key": "long_thoracic_nerve_r",
+    "label": "右胸长神经干",
+    "en": "Right long thoracic nerve",
+    "latin": "Nervus thoracicus longus",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "long_thoracic_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.1138784,
+      1.3726095,
+      -0.0071977
+    ],
+    "female": [
+      -0.1134303,
+      1.2224901,
+      -0.0258823
+    ],
+    "radius": 0.19871,
+    "aliases": [
+      "右侧胸长神经干",
+      "right_long_thoracic_nerve",
+      "右胸长神经"
+    ]
+  },
+  {
+    "key": "suprascapular_nerve_r",
+    "label": "右肩胛上神经",
+    "en": "Right suprascapular nerve",
+    "latin": "Nervus suprascapularis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "suprascapular_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.1109333,
+      1.3919821,
+      -0.0586956
+    ],
+    "female": [
+      -0.105357,
+      1.2422819,
+      -0.0515181
+    ],
+    "radius": 0.14194,
+    "aliases": [
+      "右侧肩胛上神经",
+      "right_suprascapular_nerve"
+    ]
+  },
+  {
+    "key": "subclavian_nerve_r",
+    "label": "右锁骨下肌神经干",
+    "en": "Right subclavian nerve",
+    "latin": "Nervus subclavius",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "subclavian_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.0563635,
+      1.4204853,
+      -0.0051389
+    ],
+    "female": [
+      -0.0259084,
+      1.3082712,
+      -0.0168838
+    ],
+    "radius": 0.07241,
+    "aliases": [
+      "右侧锁骨下肌神经干",
+      "right_subclavian_nerve",
+      "右锁骨下肌神经"
+    ]
+  },
+  {
+    "key": "superior_subscapular_nerve_r",
+    "label": "右上肩胛下神经",
+    "en": "Right superior subscapular nerve",
+    "latin": "Nervus subscapularis superior",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "superior_subscapular_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.0995528,
+      1.3678988,
+      -0.0564084
+    ],
+    "female": [
+      -0.0925617,
+      1.2179559,
+      -0.0487246
+    ],
+    "radius": 0.04591,
+    "aliases": [
+      "右侧上肩胛下神经",
+      "right_superior_subscapular_nerve",
+      "右肩胛下神经上支"
+    ]
+  },
+  {
+    "key": "inferior_subscapular_nerve_r",
+    "label": "右下肩胛下神经",
+    "en": "Right inferior subscapular nerve",
+    "latin": "Nervus subscapularis inferior",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "inferior_subscapular_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.1054152,
+      1.3373461,
+      -0.0686236
+    ],
+    "female": [
+      -0.1090678,
+      1.1865463,
+      -0.0546588
+    ],
+    "radius": 0.06993,
+    "aliases": [
+      "右侧下肩胛下神经",
+      "right_inferior_subscapular_nerve",
+      "右肩胛下神经下支"
+    ]
+  },
+  {
+    "key": "thoracodorsal_nerve_r",
+    "label": "右胸背神经",
+    "en": "Right thoracodorsal nerve",
+    "latin": "Nervus thoracodorsalis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "thoracodorsal_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.1433778,
+      1.2832915,
+      -0.0548102
+    ],
+    "female": [
+      -0.1376094,
+      1.1708983,
+      -0.0489338
+    ],
+    "radius": 0.11085,
+    "aliases": [
+      "右侧胸背神经",
+      "right_thoracodorsal_nerve"
+    ]
+  },
+  {
+    "key": "medial_pectoral_nerve_r",
+    "label": "右胸内侧神经",
+    "en": "Right medial pectoral nerve",
+    "latin": "Nervus pectoralis medialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_pectoral_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.077055,
+      1.3860546,
+      0.0210596
+    ],
+    "female": [
+      -0.0860851,
+      1.2259785,
+      -0.003451
+    ],
+    "radius": 0.12036,
+    "aliases": [
+      "右侧胸内侧神经",
+      "right_medial_pectoral_nerve"
+    ]
+  },
+  {
+    "key": "axillary_nerve_muscular_branches_r",
+    "label": "右腋神经肌支",
+    "en": "Right muscular branches of axillary nerve",
+    "latin": "Rami musculares nervi axillaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "axillary_nerve_muscular_branches_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.1819108,
+      1.3647521,
+      -0.0351149
+    ],
+    "female": [
+      -0.1726662,
+      1.1621892,
+      -0.0401786
+    ],
+    "radius": 0.04682,
+    "aliases": [
+      "右侧腋神经肌支",
+      "right_axillary_nerve_muscular_branches"
+    ]
+  },
+  {
+    "key": "superior_lateral_brachial_cutaneous_nerve_r",
+    "label": "右臂外侧上皮神经",
+    "en": "Right superior lateral brachial cutaneous nerve",
+    "latin": "Nervus cutaneus lateralis superior brachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "superior_lateral_brachial_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.2040295,
+      1.3371545,
+      -0.0787426
+    ],
+    "female": [
+      -0.1949393,
+      1.1898388,
+      -0.0602713
+    ],
+    "radius": 0.06871,
+    "aliases": [
+      "右侧臂外侧上皮神经",
+      "right_superior_lateral_brachial_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "inferior_lateral_brachial_cutaneous_nerve_r",
+    "label": "右臂外侧下皮神经",
+    "en": "Right inferior lateral brachial cutaneous nerve",
+    "latin": "Nervus cutaneus lateralis inferior brachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "inferior_lateral_brachial_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.2242585,
+      1.218927,
+      -0.0352725
+    ],
+    "female": [
+      -0.1954602,
+      1.1440698,
+      -0.0322422
+    ],
+    "radius": 0.03088,
+    "aliases": [
+      "右侧臂外侧下皮神经",
+      "right_inferior_lateral_brachial_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "medial_brachial_cutaneous_nerve_r",
+    "label": "右臂内侧皮神经",
+    "en": "Right medial brachial cutaneous nerve",
+    "latin": "Nervus cutaneus medialis brachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_brachial_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.1607479,
+      1.3141927,
+      -0.0140423
+    ],
+    "female": [
+      -0.1553487,
+      1.2049105,
+      -0.0283645
+    ],
+    "radius": 0.1115,
+    "aliases": [
+      "右侧臂内侧皮神经",
+      "right_medial_brachial_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "medial_antebrachial_cutaneous_nerve_r",
+    "label": "右前臂内侧皮神经",
+    "en": "Right medial antebrachial cutaneous nerve",
+    "latin": "Nervus cutaneus medialis antebrachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "medial_antebrachial_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.1725783,
+      1.2849542,
+      -0.0117377
+    ],
+    "female": [
+      -0.1626673,
+      1.1896684,
+      -0.0242926
+    ],
+    "radius": 0.10558,
+    "aliases": [
+      "右侧前臂内侧皮神经",
+      "right_medial_antebrachial_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "lateral_antebrachial_cutaneous_nerve_r",
+    "label": "右前臂外侧皮神经",
+    "en": "Right lateral antebrachial cutaneous nerve",
+    "latin": "Nervus cutaneus lateralis antebrachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "lateral_antebrachial_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "right",
+    "male": [
+      -0.2611899,
+      1.0438747,
+      0.0048415
+    ],
+    "female": [
+      -0.2183575,
+      1.0112553,
+      -0.007317
+    ],
+    "radius": 0.09288,
+    "aliases": [
+      "右侧前臂外侧皮神经",
+      "right_lateral_antebrachial_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "posterior_antebrachial_cutaneous_nerve_r",
+    "label": "右前臂后皮神经",
+    "en": "Right posterior antebrachial cutaneous nerve",
+    "latin": "Nervus cutaneus posterior antebrachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "posterior_antebrachial_cutaneous_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.2371145,
+      1.0279449,
+      -0.0440787
+    ],
+    "female": [
+      -0.2012563,
+      0.9954804,
+      -0.0491162
+    ],
+    "radius": 0.12218,
+    "aliases": [
+      "右侧前臂后皮神经",
+      "right_posterior_antebrachial_cutaneous_nerve"
+    ]
+  },
+  {
+    "key": "anterior_interosseous_nerve_r",
+    "label": "右前臂骨间前神经",
+    "en": "Right anterior interosseous nerve of forearm",
+    "latin": "Nervus interosseus anterior antebrachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "anterior_interosseous_nerve_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2341573,
+      1.0137006,
+      -0.0105353
+    ],
+    "female": [
+      -0.2002575,
+      0.9724269,
+      -0.0250423
+    ],
+    "radius": 0.10605,
+    "aliases": [
+      "右侧前臂骨间前神经",
+      "right_anterior_interosseous_nerve",
+      "右骨间前神经"
+    ]
+  },
+  {
+    "key": "posterior_interosseous_nerve_r",
+    "label": "右前臂骨间后神经",
+    "en": "Right posterior interosseous nerve of forearm",
+    "latin": "Nervus interosseus posterior antebrachii",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "posterior_interosseous_nerve_r"
+    ],
+    "side": "right",
+    "view": "back",
+    "male": [
+      -0.2359903,
+      1.0058976,
+      -0.0135414
+    ],
+    "female": [
+      -0.2009309,
+      0.9657149,
+      -0.0276449
+    ],
+    "radius": 0.08853,
+    "aliases": [
+      "右侧前臂骨间后神经",
+      "right_posterior_interosseous_nerve",
+      "右骨间后神经"
+    ]
+  },
+  {
+    "key": "radial_nerve_muscular_branches_r",
+    "label": "右桡神经肌支",
+    "en": "Right muscular branches of radial nerve",
+    "latin": "Rami musculares nervi radialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "radial_nerve_muscular_branches_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2338199,
+      1.1436638,
+      -0.0475085
+    ],
+    "female": [
+      -0.1902576,
+      1.1122652,
+      -0.0427557
+    ],
+    "radius": 0.04834,
+    "aliases": [
+      "右侧桡神经肌支",
+      "right_radial_nerve_muscular_branches"
+    ]
+  },
+  {
+    "key": "radial_nerve_deep_branch_r",
+    "label": "右桡神经深支",
+    "en": "Right deep branch of radial nerve",
+    "latin": "Ramus profundus nervi radialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "radial_nerve_deep_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2354582,
+      0.9941323,
+      -0.0191189
+    ],
+    "female": [
+      -0.201015,
+      0.9575617,
+      -0.034529
+    ],
+    "radius": 0.13711,
+    "aliases": [
+      "右侧桡神经深支",
+      "right_radial_nerve_deep_branch"
+    ]
+  },
+  {
+    "key": "radial_nerve_superficial_branch_r",
+    "label": "右桡神经浅支",
+    "en": "Right superficial branch of radial nerve",
+    "latin": "Ramus superficialis nervi radialis",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "radial_nerve_superficial_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2635218,
+      0.9376498,
+      0.0107955
+    ],
+    "female": [
+      -0.2189264,
+      0.9004969,
+      -0.0143256
+    ],
+    "radius": 0.18013,
+    "aliases": [
+      "右侧桡神经浅支",
+      "right_radial_nerve_superficial_branch"
+    ]
+  },
+  {
+    "key": "ulnar_nerve_muscular_branches_r",
+    "label": "右尺神经肌支",
+    "en": "Right muscular branches of ulnar nerve",
+    "latin": "Rami musculares nervi ulnaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ulnar_nerve_muscular_branches_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.1996871,
+      1.0205789,
+      -0.0182958
+    ],
+    "female": [
+      -0.1785259,
+      0.9800679,
+      -0.03443
+    ],
+    "radius": 0.0549,
+    "aliases": [
+      "右侧尺神经肌支",
+      "right_ulnar_nerve_muscular_branches"
+    ]
+  },
+  {
+    "key": "ulnar_nerve_deep_branch_r",
+    "label": "右尺神经深支",
+    "en": "Right deep branch of ulnar nerve",
+    "latin": "Ramus profundus nervi ulnaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ulnar_nerve_deep_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2510571,
+      0.8630941,
+      0.028939
+    ],
+    "female": [
+      -0.2146177,
+      0.8046962,
+      -0.0218036
+    ],
+    "radius": 0.02525,
+    "aliases": [
+      "右侧尺神经深支",
+      "right_ulnar_nerve_deep_branch"
+    ]
+  },
+  {
+    "key": "ulnar_nerve_superficial_branch_r",
+    "label": "右尺神经浅支",
+    "en": "Right superficial branch of ulnar nerve",
+    "latin": "Ramus superficialis nervi ulnaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ulnar_nerve_superficial_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2362689,
+      0.8894243,
+      0.0255393
+    ],
+    "female": [
+      -0.2105454,
+      0.8488264,
+      -0.0168663
+    ],
+    "radius": 0.04083,
+    "aliases": [
+      "右侧尺神经浅支",
+      "right_ulnar_nerve_superficial_branch"
+    ]
+  },
+  {
+    "key": "ulnar_nerve_palmar_branch_r",
+    "label": "右尺神经掌支",
+    "en": "Right palmar branch of ulnar nerve",
+    "latin": "Ramus palmaris nervi ulnaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ulnar_nerve_palmar_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2378583,
+      0.9123066,
+      0.0269037
+    ],
+    "female": [
+      -0.2095124,
+      0.8816905,
+      -0.0015562
+    ],
+    "radius": 0.09685,
+    "aliases": [
+      "右侧尺神经掌支",
+      "right_ulnar_nerve_palmar_branch"
+    ]
+  },
+  {
+    "key": "ulnar_nerve_palmar_digital_common_r",
+    "label": "右尺神经指掌侧总支",
+    "en": "Right common palmar digital branches of ulnar nerve",
+    "latin": "Rami digitales palmares communes nervi ulnaris",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "ulnar_nerve_palmar_digital_common_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2415082,
+      0.8302826,
+      0.0378663
+    ],
+    "female": [
+      -0.2214824,
+      0.7732863,
+      -0.0323841
+    ],
+    "radius": 0.04089,
+    "aliases": [
+      "右侧尺神经指掌侧总支",
+      "right_ulnar_nerve_palmar_digital_common",
+      "右尺神经指掌侧总神经"
+    ]
+  },
+  {
+    "key": "median_nerve_muscular_branches_r",
+    "label": "右正中神经肌支",
+    "en": "Right muscular branches of median nerve",
+    "latin": "Rami musculares nervi mediani",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "median_nerve_muscular_branches_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2136727,
+      1.0542202,
+      -0.0077795
+    ],
+    "female": [
+      -0.190223,
+      1.003733,
+      -0.0200214
+    ],
+    "radius": 0.03709,
+    "aliases": [
+      "右侧正中神经肌支",
+      "right_median_nerve_muscular_branches"
+    ]
+  },
+  {
+    "key": "median_nerve_palmar_branch_r",
+    "label": "右正中神经掌支",
+    "en": "Right palmar branch of median nerve",
+    "latin": "Ramus palmaris nervi mediani",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "median_nerve_palmar_branch_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2398065,
+      0.9061852,
+      0.0240266
+    ],
+    "female": [
+      -0.2109603,
+      0.8751862,
+      -0.0038447
+    ],
+    "radius": 0.07102,
+    "aliases": [
+      "右侧正中神经掌支",
+      "right_median_nerve_palmar_branch"
+    ]
+  },
+  {
+    "key": "median_nerve_palmar_digital_common_r",
+    "label": "右正中神经指掌侧总支",
+    "en": "Right common palmar digital branches of median nerve",
+    "latin": "Rami digitales palmares communes nervi mediani",
+    "system": "nerves",
+    "layer": "neural",
+    "meshes": [
+      "median_nerve_palmar_digital_common_r"
+    ],
+    "side": "right",
+    "view": "front",
+    "male": [
+      -0.2662548,
+      0.8420749,
+      0.0367081
+    ],
+    "female": [
+      -0.2153051,
+      0.7867462,
+      -0.0078563
+    ],
+    "radius": 0.03708,
+    "aliases": [
+      "右侧正中神经指掌侧总支",
+      "right_median_nerve_palmar_digital_common",
+      "右正中神经指掌侧总神经"
+    ]
+  }
+]

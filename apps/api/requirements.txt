@@ -1,0 +1,6 @@
+-r requirements-base.txt
+-r app/ingest/requirements.txt
+sherpa-onnx==1.12.39
+Jinja2>=3.1
+diskcache>=5.6
+llama-cpp-python==0.3.19

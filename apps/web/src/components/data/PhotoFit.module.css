@@ -1,0 +1,367 @@
+.fit {
+  --fit-accent: #07699b;
+  --fit-muted: #4d667b;
+  --fit-ink: #1c3a52;
+  container: fit / inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 11px;
+  min-width: 0;
+  border-block: 1px solid var(--line, #d5e1e9);
+  padding: 15px 0;
+  color: var(--fit-ink);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.fit * {
+  box-sizing: border-box;
+}
+.fit > * {
+  min-width: 0;
+}
+.fit p {
+  color: var(--fit-muted);
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 0;
+}
+.title,
+.title h3,
+.tools,
+.actions,
+.consent,
+.privacy,
+.summary,
+.summary b,
+.masks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.title,
+.tools,
+.actions {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.title h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 660;
+}
+.title h3 svg {
+  color: var(--fit-accent);
+}
+.title button,
+.clear {
+  color: var(--fit-accent);
+  font-size: 12px;
+  font-weight: 570;
+  padding-block: 4px;
+}
+.title button:hover,
+.clear:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fit .prompt {
+  color: #38566e;
+  font-size: 13px;
+  margin: -4px 0 0;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.pick {
+  position: relative;
+  border: 1px dashed #8db1c8;
+  background: linear-gradient(142deg, #f5fbff 18%, #ecf4fb 93%);
+  border-radius: 13px;
+  min-width: 0;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+.pick:is([data-over='true'], :hover) {
+  border-color: var(--fit-accent);
+  background: #e1f3ff;
+}
+.pick[data-filled='true'] {
+  border-style: solid;
+  border-color: #8fb8d1;
+  background: #eaf4f9;
+}
+.pick label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 6px;
+  height: 100%;
+  color: #4d8eb8;
+}
+.pick label:has(input:disabled) {
+  cursor: wait;
+}
+.pick input {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+.pick:has(input:focus-visible) {
+  outline: 3px solid #0d83bb;
+  outline-offset: 2px;
+}
+.pick img {
+  display: block;
+  width: 54px;
+  height: 76px;
+  object-fit: contain;
+}
+.pick label > span {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+.pick b {
+  font-size: 13px;
+  color: #254760;
+  font-weight: 600;
+}
+.pick small {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--fit-accent);
+  font-size: 12px;
+}
+.pick button {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  color: #30536d;
+  border: 1px solid #c8dce9;
+  background: #fff;
+}
+.pick button:hover:not(:disabled) {
+  color: #143d5a;
+  background: #def0fd;
+}
+.tips,
+.measurements {
+  font-size: 12px;
+  color: var(--fit-muted);
+}
+.fit summary {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  color: var(--fit-accent);
+  font-weight: 560;
+  min-height: 24px;
+  list-style: none;
+}
+.fit summary::-webkit-details-marker {
+  display: none;
+}
+.fit summary span {
+  margin-left: auto;
+  color: var(--fit-muted);
+  font-weight: 450;
+}
+.fit details[open] summary svg {
+  transform: rotate(180deg);
+}
+.fit details p {
+  margin-top: 6px;
+}
+.consent {
+  font-weight: 500;
+  line-height: 1.45;
+  cursor: pointer;
+  align-items: start;
+}
+.consent input {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  margin: 1px 0 0;
+  accent-color: #047bb5;
+}
+.consent:has(input:disabled) {
+  cursor: default;
+  color: var(--fit-muted);
+}
+.run {
+  min-height: 39px;
+  border: 1px solid #87bad8;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 620;
+  color: #095985;
+  background: #e7f6ff;
+}
+.run:disabled {
+  background: #eff4f8;
+  color: #51687d;
+  border-color: #cfdeea;
+  opacity: 1;
+}
+.run:hover:not(:disabled) {
+  background: #d8f0ff;
+  color: #064871;
+}
+.fit .privacy {
+  align-items: start;
+  gap: 7px;
+  margin-top: -2px;
+}
+.privacy svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.fit .problem {
+  color: #973324;
+  font-size: 13px;
+}
+.summary {
+  gap: 13px;
+}
+.summary b {
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 630;
+  color: #0d567b;
+}
+.summary p {
+  margin-top: 4px;
+}
+.masks {
+  flex: 0 0 auto;
+  gap: 3px;
+  background: linear-gradient(#edf6fc, #f7fbfe);
+  border: 1px solid #d8e6f0;
+  border-radius: 11px;
+  padding: 7px;
+}
+.masks img {
+  width: 90px;
+  height: 104px;
+  display: block;
+  object-fit: contain;
+}
+.masks img + img {
+  margin-left: -17px;
+}
+.warnings {
+  display: grid;
+  gap: 3px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: #fff3de;
+}
+.warnings p {
+  color: #81500a;
+}
+.tools {
+  align-items: start;
+  gap: 4px;
+}
+.measurements {
+  flex: 1;
+}
+.measurements[open] {
+  flex-basis: 100%;
+}
+.measurements table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.measurements caption {
+  text-align: left;
+  padding-block: 6px;
+}
+.measurements td,
+.measurements th {
+  padding: 4px;
+  text-align: right;
+  border-bottom: 1px solid #dbe7f0;
+}
+.measurements th {
+  font-weight: 560;
+  color: var(--fit-ink);
+}
+.measurements th:first-child {
+  text-align: left;
+}
+.measurements thead {
+  background: #eaf3f9;
+}
+.clear {
+  margin-left: auto;
+}
+.actions button {
+  flex: auto;
+  padding-inline: 9px;
+}
+@container fit (max-width: 350px) {
+  .pick label {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+  .pick small {
+    justify-content: center;
+  }
+  .pick button {
+    width: 27px;
+    height: 27px;
+  }
+  .masks {
+    padding: 5px;
+  }
+  .masks img {
+    width: 68px;
+    height: 82px;
+  }
+  .masks img + img {
+    margin-left: -13px;
+  }
+  .summary {
+    gap: 9px;
+  }
+  .summary b {
+    font-size: 13px;
+  }
+}
+@container fit (max-width: 270px) {
+  .fit .prompt,
+  .consent,
+  .pick b {
+    font-size: 12px;
+  }
+  .pair {
+    gap: 7px;
+  }
+  .summary {
+    flex-wrap: wrap;
+  }
+  .masks {
+    width: 100%;
+    justify-content: center;
+  }
+  .masks img {
+    width: 85px;
+    height: 98px;
+  }
+}

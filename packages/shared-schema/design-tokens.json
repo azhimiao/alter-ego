@@ -1,0 +1,58 @@
+{
+  "theme": "ALTER EGO — Pearlescent 3A Spatial Dome",
+  "antiDrift": {
+    "reject": [
+      "Apple Health / Oura flat wellness dashboards",
+      "Dark obsidian philosophical museum / cryptic jargon",
+      "Cartoonish gamification / badge streak bloat",
+      "Manual 3D form filling"
+    ],
+    "keystone": "Game-feel rather than tool-feel + Psychosomatic Therapy School"
+  },
+  "colors": {
+    "bgDomeTop": "#F8FAFC",
+    "bgDomeBottom": "#E2E8F0",
+    "surfaceGlass": "rgba(255, 255, 255, 0.78)",
+    "borderHairline": "rgba(15, 23, 42, 0.08)",
+    "textPrimary": "#0F172A",
+    "textSecondary": "#475569",
+    "signalMeasured": "#0284C7",
+    "signalInferred": "#7C3AED",
+    "signalTension": "#EA580C",
+    "signalRecovery": "#059669",
+    "signalCheckpoint": "#D97706"
+  },
+  "evidenceVisualEncoding": {
+    "measured": {
+      "borderStyle": "solid",
+      "color": "#0284C7",
+      "label": "实测信号"
+    },
+    "inferred": {
+      "borderStyle": "dashed",
+      "color": "#7C3AED",
+      "label": "AI 推演"
+    },
+    "general_mechanism": {
+      "borderStyle": "dotted",
+      "color": "#64748B",
+      "label": "通用机制"
+    }
+  },
+  "threeJsAvatarBaseline": {
+    "bodyColor": "#94A3B8",
+    "emissive": "#0369A1",
+    "emissiveIntensity": 0.14,
+    "roughness": 0.24,
+    "metalness": 0.22,
+    "clearcoat": 0.9,
+    "opacity": 0.82,
+    "wireframeOpacitySurface": 0.07,
+    "rimLightColor": "#0284C7",
+    "rimLightIntensity": 1.35
+  },
+  "typography": {
+    "numericFeature": "tabular-nums",
+    "sansStack": "Inter, 'Noto Sans SC', system-ui, sans-serif"
+  }
+}

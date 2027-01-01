@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/paper" android:importantForAutofill="noExcludeDescendants">
+    <FrameLayout android:id="@+id/surface" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ScrollView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@color/paper" android:fillViewport="true" android:overScrollMode="ifContentScrolls">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center" android:padding="26dp">
+            <ImageView android:layout_width="112dp" android:layout_height="112dp"
+                android:src="@drawable/orbit" android:importantForAccessibility="no" />
+            <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textSize="25sp" android:fontFamily="sans-serif-medium"
+                android:textColor="@color/ink" android:accessibilityLiveRegion="polite" android:text="@string/joining" />
+            <TextView android:id="@+id/caption" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:maxWidth="326dp" android:gravity="center"
+                android:lineSpacingMultiplier="1.25" android:textColor="@color/muted"
+                android:textSize="16sp" android:text="@string/waiting" />
+            <ProgressBar android:id="@+id/loading" android:layout_width="26dp"
+                android:layout_height="26dp" android:layout_marginTop="36dp" />
+            <Button android:id="@+id/retry" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/retry" android:background="@drawable/cta" android:textColor="#FFFFFF"
+                android:textSize="16sp" android:paddingHorizontal="32dp" android:paddingVertical="12dp"
+                android:minHeight="50dp" android:layout_marginTop="32dp" android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

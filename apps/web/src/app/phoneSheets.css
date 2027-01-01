@@ -1,0 +1,747 @@
+/* Phone detail views. The document publishes visualViewport.height and
+   offsetTop, including the keyboard. Keep dialog coordinates in the visual
+   viewport while retaining a dvh fallback for desktop/mobile WebViews. */
+@media screen and (max-width: 760px), screen and (max-height: 540px) {
+  dialog.sheet.detailSheet,
+  aside.catalog,
+  aside.floatingPanel {
+    --inside: 18px;
+    --usable: var(--ae-vh, 100dvh);
+    --screen-bottom: max(0px, calc(100dvh - var(--usable) - var(--ae-top, 0px)));
+    --sheet-height: calc(var(--usable) - max(12px, env(safe-area-inset-top)));
+    --foot: max(20px, calc(10px + env(safe-area-inset-bottom)));
+    --side-start: max(var(--inside), calc(10px + env(safe-area-inset-left)));
+    --side-end: max(var(--inside), calc(10px + env(safe-area-inset-right)));
+    max-width: min(100%, 620px);
+    max-height: var(--sheet-height);
+    inset: auto 0 var(--screen-bottom);
+    margin: 0 auto;
+    transform: none;
+    border: 0;
+    border-radius: 28px 28px 0 0;
+    box-shadow: 0 -10px 48px #112f451f;
+    background: linear-gradient(#f7fbff, #fff 85%);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.62;
+    overflow-wrap: anywhere;
+    overscroll-behavior: contain;
+    font-variant-numeric: tabular-nums;
+  }
+  /* Fixed heads keep Back and Close available throughout long documents. */
+  dialog.detailSheet:is(
+      .sheet-brief,
+      .sheet-library,
+      .sheet-series,
+      .sheet-protocol,
+      .sheet-log,
+      .sheet-visit,
+      .sheet-sources,
+      .sheet-legal,
+      .sheet-guide
+    ) {
+    height: var(--sheet-height);
+  }
+  dialog.detailSheet:is(
+      .sheet-brief,
+      .sheet-library,
+      .sheet-series,
+      .sheet-protocol,
+      .sheet-log,
+      .sheet-visit,
+      .sheet-sources,
+      .sheet-legal,
+      .sheet-guide
+    )
+    > .sheetBody {
+    flex: 1;
+  }
+  dialog.detailSheet[open] > .sheetTitle {
+    padding: 8px var(--side-end) 8px var(--side-start);
+    gap: 8px;
+    background: #f7fbff;
+  }
+  dialog.detailSheet[open] > .sheetTitle h2 {
+    color: var(--ink);
+    font-size: 20px;
+    font-weight: 660;
+    line-height: 1.32;
+    text-wrap: balance;
+  }
+  dialog.detailSheet .sheetTitle .tool {
+    margin-inline: -8px 0;
+    color: #164966;
+  }
+  dialog.detailSheet .sheetTitle .tool:last-child {
+    margin-inline: 0 -8px;
+    color: #345573;
+    background: #e8f2f9;
+  }
+  dialog.detailSheet:not(.sheet-brief) > .sheetBody {
+    padding: 17px var(--side-end) var(--foot) var(--side-start);
+    scroll-padding-block: 16px var(--foot);
+    overflow-x: hidden;
+  }
+  dialog.detailSheet .sheetBody:has(.inNote) {
+    scroll-padding-bottom: calc(var(--foot) + 50px);
+  }
+  dialog.detailSheet .sheetBody .inNote {
+    max-height: 27dvh;
+    overflow-y: auto;
+    font-size: 14px;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) :is(button, summary, .link) {
+    min-height: 44px;
+    min-width: 44px;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    transition:
+      background-color 120ms ease-out,
+      opacity 90ms ease-out;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) .tool {
+    width: 44px;
+    height: 44px;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) :is(button, .link):active:not(:disabled) {
+    opacity: 0.75;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel)
+    :is(button, summary, .link, input, select, textarea):focus-visible {
+    outline: 2px solid #0a78b4;
+    outline-offset: -2px;
+  }
+  :is(dialog.detailSheet, aside.catalog)
+    :is(input:not([type='checkbox'], [type='radio'], [type='file'], [type='range']), select, textarea) {
+    min-height: 46px;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 1.4;
+    scroll-margin-block: 10px;
+  }
+  :is(dialog.detailSheet, aside.catalog) :is(input, textarea)::placeholder {
+    color: #536d84;
+  }
+  :is(dialog.detailSheet, aside.catalog) input[type='checkbox'] {
+    width: 20px;
+    height: 20px;
+  }
+  :is(dialog.detailSheet .controlLabel, aside.catalog) input[type='range'] {
+    height: 44px;
+    touch-action: pan-y;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel)
+    :is(.quiet, .primary, .danger, .dottedAction, .dispute) {
+    min-height: 47px;
+    font-size: 14px;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) :is(.tiny, small, .hint) {
+    font-size: 13px;
+    line-height: 1.58;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) :is(.segmented button, .link) {
+    font-size: 14px;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) summary {
+    padding-block: 10px;
+    font-size: 14px;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel)
+    :is(.stack, .subhead, .noteBar, .actionRow, .rowBetween)
+    > * {
+    min-width: 0;
+  }
+  :is(dialog.detailSheet, aside.catalog, aside.floatingPanel) :is(.actionRow, .rowBetween) {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  dialog.detailSheet .stack .actionRow > :is(button, .field) {
+    flex: 1 0 auto;
+    max-width: 100%;
+  }
+  dialog.detailSheet .stack .actionRow > button {
+    padding-inline: 10px;
+  }
+  dialog.detailSheet .stack {
+    gap: 16px;
+  }
+  dialog.detailSheet .stack > h3 {
+    font-size: 16px;
+  }
+  dialog.detailSheet :is(.checkText, .controlLabel, .textSection > p, .linkList button) {
+    font-size: 15px;
+  }
+  dialog.detailSheet .checkText {
+    min-height: 44px;
+    padding-block: 8px;
+    gap: 11px;
+  }
+  dialog.detailSheet .selectRecords {
+    max-height: none;
+    padding-inline: 0;
+    background: transparent;
+  }
+  dialog.detailSheet .selectRecords .checkText {
+    padding: 12px 2px;
+  }
+  dialog.detailSheet .simpleFacts > div,
+  dialog.detailSheet .simpleFacts small {
+    font-size: 13px;
+  }
+  dialog.sheet-archive .simpleFacts {
+    gap: 0;
+  }
+  dialog.sheet-archive .simpleFacts > div {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    gap: 2px 12px;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: 15px;
+  }
+  dialog.sheet-archive .simpleFacts small {
+    grid-area: 2 / 1 / 3 / -1;
+  }
+  dialog.detailSheet .hotkeys > div {
+    font-size: 14px;
+  }
+  dialog.detailSheet :is(.noteBar, .ruleNote) p,
+  aside.floatingPanel :is(.ruleNote, .visit, .auditNotes) p {
+    font-size: 14px;
+    line-height: 1.68;
+  }
+  /* Let the records form a single list. Scattered nested containers make the
+     dossier hard to scan on a small screen. Warnings keep their own tint. */
+  :is(dialog.detailSheet .stack, aside.floatingPanel) .ruleNote,
+  dialog.detailSheet :is(.noteBar:not(.amber), .hypoRow:not(.exactHypo)) {
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+  }
+  dialog.detailSheet .hypoRow + .hypoRow {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+  }
+  dialog.detailSheet :is(.bigLinks, .settingList, .linkList) > :is(button, label) {
+    min-height: 56px;
+    padding: 13px 1px;
+    gap: 12px;
+    line-height: 1.5;
+  }
+  dialog.detailSheet .bigLinks button > span {
+    font-size: 16px;
+    min-width: 0;
+  }
+  dialog.detailSheet :is(.bigLinks, .settingList) svg:first-child {
+    color: var(--blue);
+  }
+  dialog.detailSheet :is(.bigLinks, .settingList, .linkList) > button:hover {
+    background-color: transparent;
+  }
+  dialog.detailSheet :is(.bigLinks, .settingList, .linkList) > button:active {
+    color: var(--deep);
+    background: #eaf4fb;
+    opacity: 1;
+  }
+  dialog.detailSheet .settingList input[type='checkbox'] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 48px;
+    height: 28px;
+    margin-top: 0;
+    border-radius: 16px;
+    background: #8396a8;
+    padding: 3px;
+  }
+  dialog.detailSheet .settingList input[type='checkbox']::before {
+    content: '';
+    display: block;
+    width: 22px;
+    height: 22px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px #12345429;
+  }
+  dialog.detailSheet .settingList input:checked {
+    background: #0074ad;
+  }
+  dialog.detailSheet .settingList input:checked::before {
+    transform: translateX(20px);
+  }
+  dialog.detailSheet .settingList input:focus-visible {
+    outline-offset: 3px;
+  }
+  dialog.detailSheet .tableFrame {
+    max-width: 100%;
+  }
+  dialog.detailSheet .tableFrame :is(th, td) {
+    padding: 10px 8px;
+  }
+  dialog.detailSheet .tableFrame :is(th, td):first-child {
+    position: sticky;
+    left: 0;
+    background-color: #eef5fa;
+  }
+  dialog.sheet-brief [aria-label='只读就诊摘要'] {
+    padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+    padding-bottom: env(safe-area-inset-bottom);
+    font-size: 15px;
+  }
+  dialog.sheet-brief .readOnlyScene .bodyScene {
+    bottom: 48px;
+  }
+  dialog.sheet-brief .readOnlyScene .bodyScene.staticBody {
+    bottom: 72px;
+  }
+  dialog.sheet-brief .readOnlyCaption {
+    bottom: 3px;
+    font-size: 12px;
+    gap: 3px;
+  }
+  dialog.sheet-brief .readOnlyCaption .quiet {
+    min-height: 44px;
+  }
+  dialog.sheet-library .sheetBody :is(a, button):not([role='tab']) {
+    min-height: 44px;
+  }
+  dialog.sheet-library .sheetBody div:has(> input[type='search']) {
+    height: 48px;
+  }
+  dialog.sheet-library .sheetBody input[type='search']:focus-visible {
+    outline: none;
+  }
+  dialog.sheet-library .sheetBody [role='tab'][aria-selected='true'] {
+    background: #e4f3fc;
+    box-shadow: none;
+  }
+  dialog.sheet-library .sheetBody [role='tab'] span {
+    font-size: 15px;
+  }
+  dialog.sheet-library .sheetBody :is(dt, dd) {
+    font-size: 15px;
+  }
+  dialog.sheet-share .sheetBody .actionRow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(138px, 100%), 1fr));
+    gap: 8px;
+  }
+  dialog.detailSheet.sheet-shape {
+    width: 100% !important; /* The shared dialog sets its desktop width inline. */
+    height: min(47dvh, var(--sheet-height));
+    max-height: min(47dvh, var(--sheet-height));
+  }
+  dialog.detailSheet.sheet-shape > .sheetBody {
+    scroll-padding-bottom: calc(85px + env(safe-area-inset-bottom));
+    --foot: max(11px, env(safe-area-inset-bottom));
+  }
+  dialog.sheet-shape[open] > .sheetTitle {
+    padding-block: 4px;
+  }
+  dialog.detailSheet.sheet-shape > .sheetBody {
+    padding-top: 10px;
+  }
+  dialog.sheet-shape .shapeEditor {
+    gap: 10px;
+  }
+  dialog.sheet-shape .shapeEditor > section {
+    padding: 5px 0 12px;
+    gap: 7px;
+  }
+  dialog.sheet-shape .shapeEditor > section > div:first-child > button {
+    font-size: 13px;
+  }
+  dialog.sheet-shape [data-filled='false'] > label {
+    padding-block: 6px;
+    flex-direction: row;
+    gap: 6px;
+  }
+  dialog.sheet-shape [data-filled='false'] label > svg {
+    width: clamp(32px, 9vw, 42px);
+    height: 64px;
+  }
+  @container fit (max-width: 264px) {
+    dialog.sheet-shape [data-filled='false'] > label {
+      flex-direction: column;
+      gap: 3px;
+    }
+    dialog.sheet-shape [data-filled='false'] label > svg {
+      height: 46px;
+    }
+  }
+  dialog.sheet-shape .shapeEditor :is(input, button) {
+    scroll-margin-block: 12px;
+  }
+  dialog.sheet-shape .shapeAngles {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  dialog.sheet-shape .shapeAngles > .segmented {
+    flex: 1 0 153px;
+    min-width: 0;
+  }
+  dialog.sheet-shape .shapeAngles .quiet {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  dialog.sheet-shape .shapeEditor .saveAppearance {
+    margin: 0;
+    bottom: calc(-1 * var(--foot));
+    padding: 9px 0 var(--foot);
+    gap: 8px;
+    background: white;
+    box-shadow: 0 -6px 12px #fff;
+  }
+  dialog.sheet-shape [data-filled='true'] > button {
+    width: 44px;
+    height: 44px;
+    padding: 7px;
+    background-clip: content-box;
+  }
+  aside.floatingPanel,
+  aside.catalog {
+    position: fixed;
+    z-index: 12;
+    width: 100%;
+    padding: 9px var(--side-end) var(--foot) var(--side-start);
+    background: #fafdff;
+    max-height: min(79dvh, var(--sheet-height));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-padding-block: 52px var(--foot);
+  }
+  aside.floatingPanel.chainPanel {
+    padding-top: 9px;
+  }
+  aside.floatingPanel .hideDetails {
+    position: sticky;
+    top: -9px;
+    z-index: 3;
+    justify-content: center;
+    width: calc(100% + var(--side-start) + var(--side-end));
+    margin: -9px calc(-1 * var(--side-end)) 0 calc(-1 * var(--side-start));
+    background: #fafdff;
+    font-size: 14px;
+    color: #425e79;
+  }
+  aside.floatingPanel .subhead h2 {
+    font-size: 21px;
+  }
+  aside.floatingPanel .comparison small {
+    font-size: 12px;
+  }
+  aside.floatingPanel .comparison > div {
+    font-size: 14px;
+  }
+  aside.floatingPanel .subhead .tool,
+  aside.catalog .subhead .tool {
+    margin: 0;
+  }
+  aside.floatingPanel .infoInline {
+    font-size: 13px;
+  }
+  aside.floatingPanel .graphArea {
+    min-height: 214px;
+  }
+  aside.floatingPanel .graphLegend {
+    flex-wrap: wrap;
+  }
+  aside.floatingPanel .graphNode b {
+    font-size: 13px;
+  }
+  aside.floatingPanel .graphNode span {
+    font-size: 11px;
+  }
+  aside.floatingPanel .filterRow button {
+    font-size: 14px;
+  }
+  aside.floatingPanel .visitList .link {
+    margin-top: 0;
+  }
+  aside.floatingPanel .visitList > div {
+    padding-bottom: 4px;
+  }
+  aside.floatingPanel .clinicalTag {
+    margin: 5px 0 15px;
+  }
+  aside.catalog {
+    --foot: max(15px, env(safe-area-inset-bottom));
+    gap: 8px;
+    max-height: min(90dvh, var(--sheet-height));
+  }
+  aside.catalog:has(.partsList) {
+    container: aeParts / size;
+    height: min(90dvh, var(--sheet-height));
+  }
+  aside.catalog > * {
+    flex-shrink: 0;
+  }
+  aside.catalog .subhead {
+    position: sticky;
+    top: -9px;
+    z-index: 1;
+    min-height: 44px;
+    background: #fafdff;
+    box-shadow: 0 -9px #fafdff;
+  }
+  aside.catalog .subhead h2 {
+    font-size: 20px;
+  }
+  aside.catalog .catalogTabs {
+    gap: 6px;
+  }
+  aside.catalog .catalogTabs button {
+    flex: 1;
+    padding: 4px;
+    font-size: 15px;
+  }
+  aside.catalog .partsList {
+    gap: 9px;
+    min-height: 306px;
+  }
+  aside.catalog .listFind {
+    padding: 0 11px;
+  }
+  aside.catalog .listFind input {
+    min-height: 44px;
+  }
+  aside.catalog .listFind:focus-within {
+    outline: 2px solid #0a78b4;
+    outline-offset: -2px;
+  }
+  aside.catalog .listFind input:focus-visible {
+    outline: none;
+  }
+  aside.catalog .filterRow {
+    gap: 5px;
+  }
+  aside.catalog .filterRow button {
+    font-size: 14px;
+    flex: 1 0 21%;
+    font-weight: 540;
+  }
+  aside.catalog .catalogInfo {
+    font-size: 12px;
+  }
+  aside.catalog .catalogList {
+    min-height: 116px;
+    height: auto;
+    flex: 1 1 116px;
+    overflow: auto;
+    scroll-padding: 6px;
+  }
+  aside.catalog .catalogList button {
+    padding: 10px 7px;
+    border-radius: 10px;
+  }
+  aside.catalog .catalogList button > div {
+    min-width: 0;
+  }
+  aside.catalog .catalogList button strong {
+    font-size: 15px;
+  }
+  aside.catalog .catalogList button small {
+    font-size: 13px;
+  }
+  aside.catalog .catalogFoot {
+    padding-top: 8px;
+    background: #fafdff;
+  }
+  aside.catalog .catalogFoot > span {
+    font-size: 13px;
+  }
+  aside.catalog .catalogFoot > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(44px, 1fr));
+  }
+  aside.catalog .catalogFoot button {
+    font-size: 15px;
+  }
+  /* Keep the first results visible even above the software keyboard. */
+  @container aeParts (max-height: 468px) {
+    aside.catalog .filterRow {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      overscroll-behavior-inline: contain;
+      scroll-snap-type: inline proximity;
+      scrollbar-width: none;
+    }
+    aside.catalog .filterRow button {
+      flex: 1 0 55px;
+      scroll-snap-align: start;
+    }
+    aside.catalog .partsList {
+      gap: 5px;
+    }
+    aside.catalog .catalogList button {
+      padding-block: 7px;
+    }
+  }
+  /* Leave room for an unobstructed, live preview during slicing and blending. */
+  aside.catalog:has(:is(.cutTools, .displayTools)) {
+    max-height: min(47dvh, var(--sheet-height));
+  }
+  .workbench:has(.catalog :is(.cutTools, .displayTools)) .stageWrap {
+    bottom: 47dvh;
+  }
+  aside.catalog .displayTools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  aside.catalog .displayChoice {
+    padding-inline: 9px;
+    gap: 6px;
+    font-size: 14px;
+    background: #f0f5f9;
+  }
+  aside.catalog .displayChoice[aria-pressed='true'] {
+    color: #045684;
+    background: #d9effc;
+  }
+  aside.catalog .displayTools > :not(.displayChoice) {
+    grid-column: 1 / -1;
+  }
+  aside.catalog .skinRange,
+  aside.catalog .cutValue {
+    margin: 5px 0 0;
+    gap: 4px;
+    font-size: 14px;
+  }
+  aside.catalog .cutTools .actionRow {
+    margin: 1px 0;
+  }
+  aside.catalog .cutTools .actionRow button {
+    flex: 1 1 110px;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  /* Two control rows keep both full Chinese metric names and the lag legible. */
+  dialog.sheet-series .sheetBody div:has(> label > select[aria-label='上图指标']) {
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 1.15fr);
+    gap: 6px;
+  }
+  dialog.sheet-series .sheetBody label:has(> select[aria-label='上图指标']) {
+    grid-column: 1 / -1;
+  }
+  dialog.sheet-series .sheetBody div:has(> label > select[aria-label='上图指标']) > span {
+    display: none;
+  }
+  dialog.sheet-series .sheetBody label select {
+    font-size: 16px;
+    padding-left: 10px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  dialog.detailSheet[open],
+  aside.catalog.glass,
+  aside.floatingPanel.glass {
+    --inside: 15px;
+  }
+  aside.catalog .catalogFoot > div {
+    gap: 2px;
+  }
+  aside.floatingPanel .infoInline {
+    gap: 6px;
+    font-size: 12px;
+  }
+  aside.floatingPanel .graphNode b {
+    font-size: 12px;
+  }
+  dialog.detailSheet[open] > .sheetTitle h2 {
+    font-size: 18px;
+  }
+  dialog.detailSheet .stack .actionRow > :is(button, .field) {
+    padding-inline: 8px;
+  }
+  dialog.sheet-shape .shapeAngles > .segmented {
+    flex-basis: 145px;
+  }
+}
+
+@media screen and (max-height: 540px) {
+  aside.catalog:has(.partsList) {
+    max-height: var(--sheet-height);
+    height: var(--sheet-height);
+  }
+  aside.catalog .partsList {
+    min-height: 366px;
+  }
+  aside.catalog .catalogList {
+    min-height: 172px;
+  }
+  dialog.sheet-shape .shapeEditor .saveAppearance {
+    position: static;
+  }
+  dialog.detailSheet[open] > .sheetTitle {
+    padding-block: 3px;
+  }
+}
+
+@media screen and (max-height: 540px) and (max-width: 690px) {
+  dialog.sheet-shape[open] > .sheetTitle {
+    gap: 4px;
+    padding-inline: 11px;
+  }
+  dialog.sheet-shape[open] > .sheetTitle h2 {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-height: 756px) and (max-width: 540px) {
+  dialog.sheet-shape .shapeEditor:has([data-filled]) .saveAppearance {
+    position: static;
+  }
+}
+
+@media screen and (max-height: 540px) and (min-width: 541px) {
+  dialog.detailSheet.sheet-shape {
+    inset-inline: auto 0;
+    width: 42vw !important;
+    height: var(--usable);
+    max-height: var(--usable);
+    border-radius: 21px 0 0 21px;
+  }
+  aside.catalog:has(.partsList),
+  aside.catalog:has(:is(.cutTools, .displayTools)),
+  aside.catalog,
+  aside.floatingPanel {
+    inset-inline: auto 0;
+    max-height: var(--usable);
+    height: var(--usable);
+    border-radius: 21px 0 0 21px;
+    max-width: min(400px, 52vw);
+    --side-start: 15px;
+    --side-end: max(15px, env(safe-area-inset-right));
+    --inside: 15px;
+  }
+  .workbench:has(.catalog :is(.cutTools, .displayTools)) .stageWrap {
+    right: min(400px, 52vw);
+    bottom: 4px;
+  }
+}
+
+@media screen and (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .workbench:not(.reduced) dialog.detailSheet[open],
+  .workbench:not(.reduced) aside.catalog,
+  .workbench:not(.reduced) aside.floatingPanel {
+    animation: aeSheetIn 245ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  .workbench:not(.reduced) .sheet-settings input::before {
+    transition: transform 155ms var(--ease);
+  }
+}
+@keyframes aeSheetIn {
+  from {
+    opacity: 0.75;
+    transform: translateY(17px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,421 @@
+.root {
+  --ink: #0f243c;
+  --muted: #51647a;
+  --purple: #7c3aed;
+  --deep: #6029c3;
+  --hairline: rgb(51 74 112 / 14%);
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+
+.root *,
+.root *::before,
+.root *::after {
+  box-sizing: border-box;
+}
+
+.root p {
+  margin: 0;
+}
+
+.root button {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.16s,
+    color 0.16s,
+    box-shadow 0.16s;
+}
+
+.root button:focus-visible,
+.method summary:focus-visible,
+.plot:has(.seek:focus-visible) {
+  outline: 2px solid #0369a1;
+  outline-offset: 2px;
+}
+
+.toolbar,
+.caption,
+.timeAxis,
+.timeAxis span,
+.range,
+.method summary,
+.save {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.toolbar,
+.caption,
+.timeAxis {
+  justify-content: space-between;
+}
+.toolbar {
+  flex-wrap: wrap;
+  margin: 0 0 12px;
+}
+
+.badge {
+  border: 1px dashed rgb(124 58 237 / 55%);
+  border-radius: 8px;
+  padding: 3px 8px;
+  background: rgb(237 233 254 / 56%);
+  color: var(--deep);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.duration {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 12px;
+  background: rgb(66 92 140 / 8%);
+  box-shadow: inset 0 1px 3px rgb(45 70 117 / 7%);
+}
+
+.duration button {
+  padding: 4px 12px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-weight: 550;
+}
+
+.duration button:hover {
+  color: var(--deep);
+}
+.duration button[aria-pressed='true'] {
+  background-color: rgb(255 255 255 / 95%);
+  box-shadow: 0 1px 4px rgb(40 60 96 / 14%);
+  color: var(--deep);
+}
+
+.caption,
+.timeAxis,
+.note,
+.method p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.caption {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+.caption span:last-child {
+  font-weight: 550;
+  color: var(--deep);
+}
+
+.routes {
+  --rail: 56px;
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(3, minmax(44px, 1fr));
+  padding-left: var(--rail);
+  margin: 5px 0 9px;
+}
+
+.routes::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  top: calc(50% - 7px);
+  left: calc(var(--rail) * 12 / 56 - 7px);
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background: var(--purple);
+  box-shadow:
+    0 0 0 1px #a78bfa,
+    0 0 0 5px #7c3aed1a;
+  pointer-events: none;
+}
+
+.branchMap {
+  position: absolute;
+  left: calc(0px - var(--rail));
+  top: -2px;
+  height: calc(100% + 4px);
+  width: var(--rail);
+  fill: none;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.trail {
+  stroke: #a797c8;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: 2 4.5;
+}
+
+.hit {
+  stroke: transparent;
+  stroke-width: 16;
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.route[aria-pressed='true'] .trail,
+.route:hover .trail {
+  stroke: var(--purple);
+  stroke-width: 2.25;
+  stroke-dasharray: 5 4;
+  filter: drop-shadow(0 1px 3px rgb(124 58 237 / 30%));
+}
+
+.routes .route {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 9px;
+  align-items: center;
+  margin-block: 2px;
+  padding: 7px 10px 7px 0;
+  min-height: 40px;
+  text-align: left;
+  border-radius: 22px 10px 10px 22px;
+}
+
+.route:hover {
+  background-color: #ede9fe88;
+}
+
+.route[aria-pressed='true'] {
+  color: var(--deep);
+  background: linear-gradient(96deg, #ede9fe 0%, rgb(237 233 254 / 52%) 98%);
+  font-weight: 650;
+}
+
+.letter {
+  display: grid;
+  place-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: var(--deep);
+  background: #fcfaff;
+  border: 1px solid #c9baed;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.route[aria-pressed='true'] .letter {
+  color: #fff;
+  background: var(--purple);
+  border-color: #fff;
+  box-shadow:
+    0 0 0 3px #7c3aed20,
+    0 3px 9px #7c3aed44;
+}
+
+.route strong {
+  font-size: 15px;
+  white-space: nowrap;
+  font-weight: 620;
+}
+.route small {
+  font-size: 11px;
+  font-weight: 500;
+}
+.assumption {
+  display: flex;
+  align-items: baseline;
+  gap: 2px 10px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.assumption strong {
+  color: var(--deep);
+}
+.assumption + .note,
+.root p + .note {
+  margin-top: 4px;
+}
+.empty {
+  color: var(--muted);
+}
+.empty strong {
+  color: var(--ink);
+}
+.empty p {
+  margin-top: 4px;
+}
+
+.timeline {
+  margin: 18px 0 10px;
+}
+.plot {
+  position: relative;
+  height: 96px;
+  margin: 0 12px 0 23px;
+}
+.plot svg {
+  display: block;
+  overflow: visible;
+}
+
+.tick {
+  position: absolute;
+  left: -22px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  transform: translateY(-50%);
+  gap: 6px;
+  color: var(--muted);
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.tick::after {
+  content: '';
+  position: absolute;
+  left: 22px;
+  right: 0;
+  height: 1px;
+  background: var(--hairline);
+}
+
+/* A native range provides touch scrubbing and arrow/Home/End keys.
+   Let the thumb centre reach both ends of the plotted series. */
+.seek {
+  appearance: none;
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: calc(100% + 16px);
+  height: calc(100% + 16px);
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.seek::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+}
+.seek::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: 0;
+}
+.timeAxis {
+  margin: 9px 0 7px 20px;
+}
+.range {
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--deep);
+}
+.shaded,
+.hatched {
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  background: #7c3aed30;
+}
+.hatched {
+  background: repeating-linear-gradient(135deg, #7c3aed66 0 1px, transparent 1px 4px);
+}
+.limit {
+  color: var(--muted);
+  margin-left: auto;
+}
+
+.method {
+  margin: 10px 0;
+  border-block: 1px solid var(--hairline);
+}
+
+.method summary {
+  gap: 5px;
+  min-height: 41px;
+  font-size: 12px;
+  font-weight: 560;
+  list-style: none;
+  cursor: pointer;
+}
+.method summary::-webkit-details-marker {
+  display: none;
+}
+.method summary span:first-child {
+  text-wrap: balance;
+}
+.method summary svg {
+  flex-shrink: 0;
+  margin-left: auto;
+  transition: transform 0.16s;
+}
+.method[open] summary svg {
+  transform: rotate(180deg);
+}
+.method summary:hover {
+  color: var(--deep);
+}
+.method p {
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+.caution {
+  color: #95460b;
+  white-space: nowrap;
+}
+
+.root .save {
+  justify-content: center;
+  padding: 9px;
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 1px solid rgb(124 58 237 / 24%);
+  background: rgb(237 233 254 / 65%);
+  color: var(--deep);
+  font-weight: 620;
+}
+
+.root .save:hover {
+  background-color: #e5ddff;
+  box-shadow: 0 3px 12px rgb(124 58 237 / 10%);
+}
+
+@container (max-width: 285px) {
+  .routes {
+    --rail: 44px;
+  }
+  .routes .route {
+    gap: 6px;
+    padding-right: 5px;
+  }
+  .assumption {
+    column-gap: 6px;
+  }
+  .duration button {
+    padding-inline: 9px;
+  }
+  .method summary {
+    padding-block: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .root button,
+  .method summary svg {
+    transition: none;
+  }
+}

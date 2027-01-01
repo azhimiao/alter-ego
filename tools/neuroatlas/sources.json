@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "commit": "6271cab1422c5b7baf7ee2a16ac21695da1bb295",
+  "attribution": "https://raw.githubusercontent.com/Z-Anatomy/Models-of-human-anatomy/6271cab1422c5b7baf7ee2a16ac21695da1bb295/License.txt",
+  "archive": "Z-Anatomy.zip",
+  "archiveSha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736",
+  "entry": "Z-Anatomy/Startup.blend",
+  "blendSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+  "sourceLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "registration": "https://github.com/MervinR07/open-anatomy-3d",
+  "registrationVersion": "0.1.0",
+  "registrationLicense": "https://creativecommons.org/licenses/by/4.0/",
+  "models": {
+    "male": "48f3a49c6a32b7851b66ae9599a05592712cbc729495dd6c53d188acd729306c",
+    "female": "5e044399a874b500c9f77afc8394625f54bf4c3eb1fb9dc310d4d771dec646e7"
+  }
+}

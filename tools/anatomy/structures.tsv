@@ -1,0 +1,111 @@
+key	label	en	latin	aliases
+skin	体表外壳	Body surface (training shell)		表层 体表 皮肤
+ankle	踝关节	Ankle joint	Articulatio talocruralis	足踝 脚踝
+elbow	肘关节	Elbow joint	Articulatio cubiti	胳膊肘
+hip	髋关节	Hip joint	Articulatio coxae	髋部 胯关节
+knee	膝关节	Knee joint	Articulatio genus	膝部 膝盖
+shoulder	肩关节	Glenohumeral joint	Articulatio glenohumeralis	盂肱关节
+wrist	腕关节	Wrist joint	Articulatio radiocarpalis	桡腕关节
+abdominal_muscles	腹壁肌群	Abdominal wall muscles		腹肌 腹壁
+back_muscles	背部肌群	Back muscles		背肌
+calf	小腿后群肌	Posterior leg muscles		小腿肚 腓肠肌 比目鱼肌
+chest_muscles	胸大肌	Pectoralis major	Musculus pectoralis major	胸肌
+deltoid	三角肌	Deltoid	Musculus deltoideus	
+diaphragm	膈	Diaphragm	Diaphragma	膈肌 横膈膜
+foot_muscles	足肌	Foot muscles		足部肌群
+forearm_muscles	前臂肌群	Forearm muscles		前臂肌
+gluteal	臀部肌群	Gluteal muscles		臀肌
+hamstrings	大腿后群肌	Hamstrings		腘绳肌 大腿后侧
+hand_muscles	手肌	Hand muscles		手部肌群
+iliopsoas	髂腰肌	Iliopsoas	Musculus iliopsoas	腰大肌 髂肌
+adductors	大腿内收肌群	Thigh adductors		大腿内侧 内收肌
+intercostals	肋间肌与胸横肌	Intercostal muscles and transversus thoracis		肋间 肋间肌 胸横肌
+neck_muscles	颈部肌群	Neck muscles		颈肌
+pelvic_floor	盆底肌群	Pelvic floor muscles		盆底
+quadriceps	股前群肌	Anterior thigh muscles		大腿前侧 股四头肌 缝匠肌
+rotator_cuff	肩袖肌群	Rotator cuff		肩袖 旋转袖
+shin_muscles	小腿前外侧肌群	Anterior and lateral leg muscles		胫前肌 小腿前侧
+shoulder_muscles	肩带肌群	Shoulder girdle muscles		肩胛带肌
+trapezius	斜方肌	Trapezius	Musculus trapezius	上斜方肌
+upper_arm_muscles	上臂肌群	Arm muscles		肱二头肌 肱三头肌
+cranial_nerves	脑神经部分眶周分支	Selected orbital nerve branches		眶周神经 眼神经
+spinal_cord	脊髓	Spinal cord	Medulla spinalis	脊髓神经组织
+adrenal	肾上腺	Adrenal gland	Glandula suprarenalis	
+appendix	阑尾	Vermiform appendix	Appendix vermiformis	
+brain	大脑	Cerebrum	Cerebrum	脑部 脑组织
+brainstem	脑干	Brainstem	Truncus encephali	脑桥 延髓
+breast	乳腺组织	Mammary gland tissue		乳腺
+bronchi	主支气管	Main bronchi		支气管
+cerebellum	小脑	Cerebellum	Cerebellum	
+esophagus	食管	Esophagus	Oesophagus	食道
+eye	眼球及附属结构	Eyeball and accessory structures		眼部 眼球
+fallopian_tubes	输卵管	Uterine tubes	Tuba uterina	
+gallbladder	胆囊及胆道	Gallbladder and biliary ducts		胆囊 胆管
+heart	心脏	Heart	Cor	心房 心室
+kidney	肾	Kidney	Ren	肾脏
+colon	大肠	Large intestine	Intestinum crassum	结肠
+larynx	喉	Larynx	Larynx	喉部
+liver	肝	Liver	Hepar	肝脏
+lung	肺	Lung	Pulmo	肺部 肺脏
+ovary	卵巢	Ovary	Ovarium	
+pancreas	胰实质	Pancreatic parenchyma		胰 胰腺
+pharynx	咽	Pharynx	Pharynx	咽部
+pituitary	垂体	Pituitary gland	Hypophysis	脑垂体
+prostate	前列腺	Prostate	Prostata	
+salivary_glands	唾液腺	Salivary glands	Glandulae salivariae	涎腺
+small_intestine	小肠	Small intestine	Intestinum tenue	空肠 回肠 十二指肠
+spleen	脾	Spleen	Splen	脾脏
+stomach	胃	Stomach	Gaster	胃部
+thymus	胸腺	Thymus	Thymus	
+tongue	舌	Tongue	Lingua	舌头
+trachea	气管	Trachea	Trachea	
+ureter	输尿管	Ureter	Ureter	
+bladder	膀胱	Urinary bladder	Vesica urinaria	
+uterus	子宫	Uterus	Uterus	
+vagina	阴道	Vagina	Vagina	
+spine_cervical	颈椎	Cervical vertebrae	Vertebrae cervicales	颈椎骨
+clavicle	锁骨	Clavicle	Clavicula	
+foot	足骨	Foot bones	Ossa pedis	脚骨
+forearm	前臂骨	Forearm bones		尺骨 桡骨
+hand	手骨	Hand bones	Ossa manus	掌骨 指骨 腕骨
+mandible	下颌骨	Mandible	Mandibula	下颌
+patella	髌骨	Patella	Patella	膝盖骨
+spine_lumbar	腰椎	Lumbar vertebrae	Vertebrae lumbales	腰椎骨
+pelvis	骨盆及骶骨	Bony pelvis and sacrum		骨盆 骶骨
+ribs	肋骨	Ribs	Costae	肋部
+lower_leg	小腿骨	Leg bones		胫骨 腓骨
+scapula	肩胛骨	Scapula	Scapula	肩胛 蝴蝶骨
+skull	颅骨	Skull	Cranium	头骨 颅顶
+sternum	胸骨	Sternum	Sternum	胸骨体
+teeth	牙及牙龈	Teeth and gingiva		牙齿 牙龈
+femur	股骨	Femur	Femur	大腿骨
+spine_thoracic	胸椎	Thoracic vertebrae	Vertebrae thoracicae	胸椎骨
+humerus	肱骨	Humerus	Humerus	上臂骨
+aorta	主动脉	Aorta	Aorta	
+arteries_abdomen	腹部动脉	Abdominal arteries		腹腔动脉
+arteries_thorax	胸部动脉	Thoracic arteries		
+arteries_head	头颈动脉	Head and neck arteries		
+arteries_arm	上肢动脉	Upper limb arteries		
+arteries_leg	下肢动脉	Lower limb arteries		
+arteries_pelvis	盆部动脉	Pelvic arteries		
+carotid	颈动脉	Carotid artery		
+coronary_arteries	心脏冠状血管	Coronary vessels		冠脉 冠状动脉 冠状静脉
+vena_cava_inferior	下腔静脉	Inferior vena cava	Vena cava inferior	
+pulmonary_vessels	肺血管	Pulmonary vessels		肺动脉 肺静脉
+vena_cava_superior	上腔静脉	Superior vena cava	Vena cava superior	
+veins_abdomen	腹部静脉	Abdominal veins		
+veins_thorax	胸部静脉	Thoracic veins		
+veins_arm	上肢静脉	Upper limb veins		
+veins_leg	下肢静脉	Lower limb veins		
+veins_pelvis	盆部静脉	Pelvic veins		
+thyroid	甲状腺	Thyroid gland	Glandula thyroidea	
+amygdala	杏仁体	Amygdala	Corpus amygdaloideum	杏仁核
+hippocampus	海马本部	Hippocampus proper		海马
+hypothalamus	下丘脑	Hypothalamus	Hypothalamus	
+thalamus	丘脑	Thalamus	Thalamus	
+insula	岛叶	Insula	Insula	脑岛 岛皮层
+corpus_callosum	胼胝体	Corpus callosum	Corpus callosum	
+pineal	松果体	Pineal gland	Glandula pinealis	
+costal_cartilage	肋软骨	Costal cartilage	Cartilago costalis	
+cingulate	扣带回	Cingulate gyrus	Gyrus cinguli	扣带皮层
+intervertebral_discs	椎间盘	Intervertebral discs	Discus intervertebralis	椎间盘组织

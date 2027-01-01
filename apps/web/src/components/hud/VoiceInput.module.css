@@ -1,0 +1,144 @@
+.trigger {
+  display: inline-grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgb(140 174 197 / 32%);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 68%);
+  color: #33546d;
+  cursor: pointer;
+}
+
+.trigger:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.trigger:enabled:hover,
+.trigger[aria-expanded='true'],
+.cancel:hover {
+  background: #e7f5ff;
+  color: #006ca7;
+}
+
+.trigger:focus-visible,
+.actions button:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
+.panel {
+  position: fixed;
+  inset: auto;
+  box-sizing: border-box;
+  width: min(308px, 100vw - 24px);
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid rgb(255 255 255 / 92%);
+  border-radius: 19px;
+  background: linear-gradient(145deg, #fff, #f2f8fd);
+  box-shadow:
+    0 12px 38px rgb(30 64 92 / 16%),
+    0 1px 5px rgb(30 64 92 / 9%);
+  color: #0f243c;
+  font: inherit;
+}
+
+.panel::backdrop {
+  background: rgb(27 54 85 / 6%);
+}
+
+.content {
+  padding: 17px 18px 15px;
+}
+
+.content p {
+  margin: 8px 0 14px;
+  color: #496278;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.header,
+.actions,
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.header {
+  color: #087ab4;
+  font-size: 15px;
+}
+
+.header strong {
+  color: #0f243c;
+  font-weight: 600;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  margin-inline: 4px;
+  border-radius: 50%;
+  background: #c9424d;
+  box-shadow: 0 0 0 4px #fee6e8;
+}
+
+.time {
+  margin-left: auto;
+  color: #455f74;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.actions button {
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cancel {
+  background: transparent;
+  color: #385570;
+}
+
+.primary {
+  background: #0077b6;
+  color: white;
+}
+
+.primary:hover {
+  background: #00659b;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .spin {
+    animation: spin 1s linear infinite;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}

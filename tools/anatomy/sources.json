@@ -1,0 +1,2628 @@
+{
+  "source": "BodyParts3D, © The Database Center for Life Science",
+  "attribution": "BodyParts3D, Copyright© 2008 ライフサイエンス統合データベースセンター licensed by CC表示－継承2.1 日本",
+  "terms": "https://lifesciencedb.jp/bp3d/info_en/license/index.html",
+  "license": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+  "repository": "https://github.com/olivercase/body_parts_3d_api",
+  "commit": "fd527e6f4daf732fd814314d9257df5877b844bc",
+  "archive": "https://doi.org/10.5281/zenodo.22727172",
+  "baseUrl": "https://media.githubusercontent.com/media/olivercase/body_parts_3d_api/fd527e6f4daf732fd814314d9257df5877b844bc/meshes/",
+  "objects": {
+    "FJ1446M": {
+      "target": "chest_muscles_l",
+      "name": "Abdominal part of left pectoralis major",
+      "fma": "FMA45875",
+      "representation": "BP23068",
+      "filename": "FJ1446M_BP23068_FMA45875_Abdominal part of left pectoralis major.obj",
+      "sha256": "1752fa0aa1b27099ec4ea74c5d303b11b0f3824915c76ac0441cdaf474140676"
+    },
+    "FJ1446": {
+      "target": "chest_muscles_r",
+      "name": "Abdominal part of right pectoralis major",
+      "fma": "FMA45874",
+      "representation": "BP23178",
+      "filename": "FJ1446_BP23178_FMA45874_Abdominal part of right pectoralis major.obj",
+      "sha256": "df4d9d0e3a3826543dd97bcd5ed1d0c686001a22da84a97b7a236f02b289b497"
+    },
+    "FJ1447M": {
+      "target": "chest_muscles_l",
+      "name": "Clavicular part of left pectoralis major",
+      "fma": "FMA34691",
+      "representation": "BP23261",
+      "filename": "FJ1447M_BP23261_FMA34691_Clavicular part of left pectoralis major.obj",
+      "sha256": "970a5628001bd21a0cc41dd6cb8e9f7425f79f0d2eee3d6c28bd713bcea9f8dc"
+    },
+    "FJ1447": {
+      "target": "chest_muscles_r",
+      "name": "Clavicular part of right pectoralis major",
+      "fma": "FMA34690",
+      "representation": "BP23304",
+      "filename": "FJ1447_BP23304_FMA34690_Clavicular part of right pectoralis major.obj",
+      "sha256": "8946eb62e954e216065235ed2fd434137b5a0b7d9c53663eccb429bbcec1191a"
+    },
+    "FJ1464M": {
+      "target": "chest_muscles_l",
+      "name": "Sternocostal part of left pectoralis major",
+      "fma": "FMA79980",
+      "representation": "BP24065",
+      "filename": "FJ1464M_BP24065_FMA79980_Sternocostal part of left pectoralis major.obj",
+      "sha256": "08ba0e1a81a15e5c4052fb2b7c8959a7a607437a885e7c32f1d4438375f0ee8c"
+    },
+    "FJ1464": {
+      "target": "chest_muscles_r",
+      "name": "Sternocostal part of right pectoralis major",
+      "fma": "FMA79979",
+      "representation": "BP23276",
+      "filename": "FJ1464_BP23276_FMA79979_Sternocostal part of right pectoralis major.obj",
+      "sha256": "89f0094691e07d11ce3be57ad19dc986b83aa822b74a6a7b22fe2e3af4f8939c"
+    },
+    "FJ1467M": {
+      "target": "deltoid_l",
+      "name": "Acromial part of left deltoid",
+      "fma": "FMA34683",
+      "representation": "BP23036",
+      "filename": "FJ1467M_BP23036_FMA34683_Acromial part of left deltoid.obj",
+      "sha256": "615c8bb7daa5824e6d2a5d3ebdc3d28392a29c4ede76cf73751a4459cb87ce2b"
+    },
+    "FJ1467": {
+      "target": "deltoid_r",
+      "name": "Acromial part of right deltoid",
+      "fma": "FMA34682",
+      "representation": "BP23172",
+      "filename": "FJ1467_BP23172_FMA34682_Acromial part of right deltoid.obj",
+      "sha256": "da5c025e90963016d6ff7b982d45393167b2cd0bfe4fc4e733eb3ffcae3d5e74"
+    },
+    "FJ1468M": {
+      "target": "deltoid_l",
+      "name": "Clavicular part of left deltoid",
+      "fma": "FMA34681",
+      "representation": "BP23060",
+      "filename": "FJ1468M_BP23060_FMA34681_Clavicular part of left deltoid.obj",
+      "sha256": "3ef0c665b228c01c3b39e59e5ac20f609b95dfe2eec8a29c64e3ce73456195a1"
+    },
+    "FJ1468": {
+      "target": "deltoid_r",
+      "name": "Clavicular part of right deltoid",
+      "fma": "FMA34680",
+      "representation": "BP23257",
+      "filename": "FJ1468_BP23257_FMA34680_Clavicular part of right deltoid.obj",
+      "sha256": "6d381bac512e455e7816dcef19f1540d1a9c281cc86074cde2e6d5a1e4ad4330"
+    },
+    "FJ1513M": {
+      "target": "deltoid_l",
+      "name": "Spinal part of left deltoid",
+      "fma": "FMA34685",
+      "representation": "BP23094",
+      "filename": "FJ1513M_BP23094_FMA34685_Spinal part of left deltoid.obj",
+      "sha256": "3f6ec5b7c1fc0689b27f93850c15a5265787e86be4c76f8911e8a605bf83683a"
+    },
+    "FJ1513": {
+      "target": "deltoid_r",
+      "name": "Spinal part of right deltoid",
+      "fma": "FMA34684",
+      "representation": "BP23106",
+      "filename": "FJ1513_BP23106_FMA34684_Spinal part of right deltoid.obj",
+      "sha256": "4477f1b005b4492d637198f78707611c28a48b3c679e30960c6ac3de2fe08bc7"
+    },
+    "FJ1520M": {
+      "target": "trapezius_l",
+      "name": "Ascending part of left trapezius",
+      "fma": "FMA33583",
+      "representation": "BP21517",
+      "filename": "FJ1520M_BP21517_FMA33583_Ascending part of left trapezius.obj",
+      "sha256": "e705d72e6bc68daf72ebc5f6fef8fb009a35427c06aac9d3c225edccaa358cbd"
+    },
+    "FJ1520": {
+      "target": "trapezius_r",
+      "name": "Ascending part of right trapezius",
+      "fma": "FMA33581",
+      "representation": "BP21493",
+      "filename": "FJ1520_BP21493_FMA33581_Ascending part of right trapezius.obj",
+      "sha256": "33c4a8b6eed3581aa5d1ff94ae4cd034a928fe8f8ecfba9c9b5d9bb0abb5fb43"
+    },
+    "FJ1521M": {
+      "target": "trapezius_l",
+      "name": "Descending part of left trapezius",
+      "fma": "FMA33587",
+      "representation": "BP21478",
+      "filename": "FJ1521M_BP21478_FMA33587_Descending part of left trapezius.obj",
+      "sha256": "589b7a9ca35c659dee8b84cbd2bed215c212fd11801c75eefd51609ed2f43ef3"
+    },
+    "FJ1521": {
+      "target": "trapezius_r",
+      "name": "Descending part of right trapezius",
+      "fma": "FMA33586",
+      "representation": "BP21469",
+      "filename": "FJ1521_BP21469_FMA33586_Descending part of right trapezius.obj",
+      "sha256": "a8986422c04e3048d01d62febc7d9dbf4983c947a90d82db4428f3c97abef022"
+    },
+    "FJ1554M": {
+      "target": "trapezius_l",
+      "name": "Transverse part of left trapezius",
+      "fma": "FMA33585",
+      "representation": "BP23256",
+      "filename": "FJ1554M_BP23256_FMA33585_Transverse part of left trapezius.obj",
+      "sha256": "7d13a41be5aa3099b4425936d4ceb62d722c22eb5c29643975fbfccccffdc213"
+    },
+    "FJ1554": {
+      "target": "trapezius_r",
+      "name": "Transverse part of right trapezius",
+      "fma": "FMA33584",
+      "representation": "BP23026",
+      "filename": "FJ1554_BP23026_FMA33584_Transverse part of right trapezius.obj",
+      "sha256": "05f7027a0c0bba85bdb90c9ef634a96d618bf90e59f691643cec26b577a80eb9"
+    },
+    "FJ1732": {
+      "target": "brain",
+      "name": "Left angular gyrus",
+      "fma": "FMA72670",
+      "representation": "BP21657",
+      "filename": "FJ1732_BP21657_FMA72670_Left angular gyrus.obj",
+      "sha256": "b4091377b4dfd33f33a84a9a66f12f47fa534f6535429b2b0c0d4594a5b166cd"
+    },
+    "FJ1733": {
+      "target": "brain",
+      "name": "Right angular gyrus",
+      "fma": "FMA72669",
+      "representation": "BP23987",
+      "filename": "FJ1733_BP23987_FMA72669_Right angular gyrus.obj",
+      "sha256": "c8dd20ce18616ea43c4935733899a96ebf092de1eb65fe97f5dc6fec866cac68"
+    },
+    "FJ1742": {
+      "target": "corpus_callosum",
+      "name": "Corpus callosum",
+      "fma": "FMA86464",
+      "representation": "BP21574",
+      "filename": "FJ1742_BP21574_FMA86464_Corpus callosum.obj",
+      "sha256": "e7bed983960e969cf952245cc16cdd7a21b3c19705500f6c044a909a4fe28045"
+    },
+    "FJ1744": {
+      "target": "brain",
+      "name": "Left inferior frontal gyrus",
+      "fma": "FMA72658",
+      "representation": "BP22402",
+      "filename": "FJ1744_BP22402_FMA72658_Left inferior frontal gyrus.obj",
+      "sha256": "52fbd7c171a48cc746e221e2caf7285dd3236d1997471a83a1d871be477e410a"
+    },
+    "FJ1745": {
+      "target": "brain",
+      "name": "Right inferior frontal gyrus",
+      "fma": "FMA72657",
+      "representation": "BP22397",
+      "filename": "FJ1745_BP22397_FMA72657_Right inferior frontal gyrus.obj",
+      "sha256": "b4d47e04b64092abc56e522a3e1e49f74bed6afebaf1061a6567d842b724c464"
+    },
+    "FJ1748": {
+      "target": "insula_l",
+      "name": "Left insula",
+      "fma": "FMA72978",
+      "representation": "BP23978",
+      "filename": "FJ1748_BP23978_FMA72978_Left insula.obj",
+      "sha256": "941d824f461433d486be6291a55e5b9aad880f759e16b616a04fecae3d2d3a38"
+    },
+    "FJ1749": {
+      "target": "insula_r",
+      "name": "Right insula",
+      "fma": "FMA72977",
+      "representation": "BP21973",
+      "filename": "FJ1749_BP21973_FMA72977_Right insula.obj",
+      "sha256": "c724379de905744b0a6ffea5a20376af1a521bd577e9abdca9665dfd3daf39e0"
+    },
+    "FJ1750": {
+      "target": "brain",
+      "name": "Left internal capsule",
+      "fma": "FMA72907",
+      "representation": "BP22348",
+      "filename": "FJ1750_BP22348_FMA72907_Left internal capsule.obj",
+      "sha256": "cb931c008468da46fedbfeb3658cf558a057943ea175d7fbb0de3a42774c585f"
+    },
+    "FJ1751": {
+      "target": "brain",
+      "name": "Right internal capsule",
+      "fma": "FMA72906",
+      "representation": "BP22231",
+      "filename": "FJ1751_BP22231_FMA72906_Right internal capsule.obj",
+      "sha256": "9730c79f00ae16b6291626dbf6a01839628758883f2637223796487bdbd1ee63"
+    },
+    "FJ1753": {
+      "target": "amygdala_l",
+      "name": "Left amygdala",
+      "fma": "FMA72833",
+      "representation": "BP20316",
+      "filename": "FJ1753_BP20316_FMA72833_Left amygdala.obj",
+      "sha256": "41d3dad78b664b8cf1556dadf51fabfb41453f6e92b67099c0bde4429ab1154e"
+    },
+    "FJ1754": {
+      "target": "brain",
+      "name": "Left caudate nucleus",
+      "fma": "FMA72827",
+      "representation": "BP23921",
+      "filename": "FJ1754_BP23921_FMA72827_Left caudate nucleus.obj",
+      "sha256": "e14317d10dc2ee6ee38dc920973154049936c48e6151b6b619953af7d0878cd1"
+    },
+    "FJ1757": {
+      "target": "brain",
+      "name": "Left globus pallidus",
+      "fma": "FMA72831",
+      "representation": "BP20205",
+      "filename": "FJ1757_BP20205_FMA72831_Left globus pallidus.obj",
+      "sha256": "1431210b8185f3aba17d92456f847662ba5eb81ec764dfbfb021622815ac67e9"
+    },
+    "FJ1758": {
+      "target": "brain",
+      "name": "White matter of left temporal lobe",
+      "fma": "FMA261085",
+      "representation": "BP23298",
+      "filename": "FJ1758_BP23298_FMA261085_White matter of left temporal lobe.obj",
+      "sha256": "34cbb9c15d4cd0d023db83531f5ba8ded57a1c0eb8d837856b5fde0575b14777"
+    },
+    "FJ1759": {
+      "target": "hippocampus_l",
+      "name": "Left hippocampus proper",
+      "fma": "FMA72714",
+      "representation": "BP24047",
+      "filename": "FJ1759_BP24047_FMA72714_Left hippocampus proper.obj",
+      "sha256": "40a18c0e3266a029629e1faa19a81b88b6623428a33362fc87596234f4ac9986"
+    },
+    "FJ1760": {
+      "target": "hypothalamus",
+      "name": "Hypothalamus",
+      "fma": "FMA62008",
+      "representation": "BP21294",
+      "filename": "FJ1760_BP21294_FMA62008_Hypothalamus.obj",
+      "sha256": "c905d57330e86bcbc62f1494346fe25d77579bd3c10faa38c6cde4216288028c"
+    },
+    "FJ1769": {
+      "target": "brainstem",
+      "name": "Medulla oblongata",
+      "fma": "FMA62004",
+      "representation": "BP23201",
+      "filename": "FJ1769_BP23201_FMA62004_Medulla oblongata.obj",
+      "sha256": "6d898f913df68a12422df564f54ddf6ee4d73c6a412808b456f23f1b2c9330eb"
+    },
+    "FJ1770": {
+      "target": "brainstem",
+      "name": "Left cerebral crus",
+      "fma": "FMA242162",
+      "representation": "BP19692",
+      "filename": "FJ1770_BP19692_FMA242162_Left cerebral crus.obj",
+      "sha256": "4e7f9246c039cdca2cc46b6fb638e5dce34140c460e8c35848228a98359a3a87"
+    },
+    "FJ1775": {
+      "target": "brainstem",
+      "name": "Pons",
+      "fma": "FMA67943",
+      "representation": "BP22028",
+      "filename": "FJ1775_BP22028_FMA67943_Pons.obj",
+      "sha256": "755d10a5b4f471ed02b3188e2d70254a02152b89c803913afeec39cfac2131ec"
+    },
+    "FJ1776": {
+      "target": "brain",
+      "name": "Left putamen",
+      "fma": "FMA72829",
+      "representation": "BP20313",
+      "filename": "FJ1776_BP20313_FMA72829_Left putamen.obj",
+      "sha256": "a0abd6e6f017a26517d29d4c0d00a34adfeb6ae89dfb2e9c74493aa8146db731"
+    },
+    "FJ1781": {
+      "target": "cerebellum",
+      "name": "Cerebellum",
+      "fma": "FMA67944",
+      "representation": "BP22033",
+      "filename": "FJ1781_BP22033_FMA67944_Cerebellum.obj",
+      "sha256": "58a6513be18c30875ae3bc124a0c7658ad1dbb060391fb4b48a5c43bac91d03e"
+    },
+    "FJ1782": {
+      "target": "thalamus_l",
+      "name": "Left thalamus",
+      "fma": "FMA258716",
+      "representation": "BP21462",
+      "filename": "FJ1782_BP21462_FMA258716_Left thalamus.obj",
+      "sha256": "5ec986cc2be7519115ac6e1dfc8679de7164d56dbbae32ded69d584cb3fddf63"
+    },
+    "FJ1787": {
+      "target": "brain",
+      "name": "Left middle frontal gyrus",
+      "fma": "FMA72656",
+      "representation": "BP22367",
+      "filename": "FJ1787_BP22367_FMA72656_Left middle frontal gyrus.obj",
+      "sha256": "e6ca6e379b91d5f203c15f9f064e3958e390f91f819458f5fc4f37a4ce52344a"
+    },
+    "FJ1788": {
+      "target": "brain",
+      "name": "Right middle frontal gyrus",
+      "fma": "FMA72655",
+      "representation": "BP20959",
+      "filename": "FJ1788_BP20959_FMA72655_Right middle frontal gyrus.obj",
+      "sha256": "6a615bb30f034dfea5e954aef0f6a182e7aa32cf19e2bfd307c2a9a091ed3461"
+    },
+    "FJ1789": {
+      "target": "brain",
+      "name": "Left middle temporal gyrus",
+      "fma": "FMA72686",
+      "representation": "BP22697",
+      "filename": "FJ1789_BP22697_FMA72686_Left middle temporal gyrus.obj",
+      "sha256": "6c7165ea255b5d2da30ce1102b0f041e50a047e73c085e8a853e45b05ce5d6bb"
+    },
+    "FJ1790": {
+      "target": "brain",
+      "name": "Right middle temporal gyrus",
+      "fma": "FMA72685",
+      "representation": "BP22182",
+      "filename": "FJ1790_BP22182_FMA72685_Right middle temporal gyrus.obj",
+      "sha256": "6c77777a0abb4171da95d9f37edfdf7ba3f53d828b9df6a73e77e6c976592397"
+    },
+    "FJ1795": {
+      "target": "pineal",
+      "name": "Pineal body",
+      "fma": "FMA62033",
+      "representation": "BP21418",
+      "filename": "FJ1795_BP21418_FMA62033_Pineal body.obj",
+      "sha256": "8438f756dc24c4aca4ea6db11a15a5bb33f2f5e4c12ba0a964175561a922d2a0"
+    },
+    "FJ1796": {
+      "target": "pituitary",
+      "name": "Pituitary gland",
+      "fma": "FMA13889",
+      "representation": "BP23814",
+      "filename": "FJ1796_BP23814_FMA13889_Pituitary gland.obj",
+      "sha256": "545f63719b069a73dedff8c54dc716546726ddbc837d818a6c77dda1a966e93c"
+    },
+    "FJ1797": {
+      "target": "brain",
+      "name": "Left postcentral gyrus",
+      "fma": "FMA72666",
+      "representation": "BP22179",
+      "filename": "FJ1797_BP22179_FMA72666_Left postcentral gyrus.obj",
+      "sha256": "b15debc6839323f9465abd0ffbdb3e589c567110c77000a25de09ef85d086a9c"
+    },
+    "FJ1798": {
+      "target": "brain",
+      "name": "Right postcentral gyrus",
+      "fma": "FMA72665",
+      "representation": "BP22140",
+      "filename": "FJ1798_BP22140_FMA72665_Right postcentral gyrus.obj",
+      "sha256": "654bfc5d371b721596ef891e528905caa810031541de3da6d53045be2a119484"
+    },
+    "FJ1800": {
+      "target": "brain",
+      "name": "Left precentral gyrus",
+      "fma": "FMA72662",
+      "representation": "BP22183",
+      "filename": "FJ1800_BP22183_FMA72662_Left precentral gyrus.obj",
+      "sha256": "8d2f96c138a533222e1f70ea80c07ba0699e0985fa46e6f394bc64326c168d9c"
+    },
+    "FJ1801": {
+      "target": "brain",
+      "name": "Right precentral gyrus",
+      "fma": "FMA72661",
+      "representation": "BP22215",
+      "filename": "FJ1801_BP22215_FMA72661_Right precentral gyrus.obj",
+      "sha256": "9520c6260fdad81f12bb0a7d3ff4288a9ca82e894c612cb2ce2856a8a204dece"
+    },
+    "FJ1802": {
+      "target": "brain",
+      "name": "Right caudate nucleus",
+      "fma": "FMA72826",
+      "representation": "BP20207",
+      "filename": "FJ1802_BP20207_FMA72826_Right caudate nucleus.obj",
+      "sha256": "d26243a9a0c620f661c199e33539b4c7e00ea2fa949bec15ff66e7e6b9442dde"
+    },
+    "FJ1805": {
+      "target": "brain",
+      "name": "Right globus pallidus",
+      "fma": "FMA72830",
+      "representation": "BP20297",
+      "filename": "FJ1805_BP20297_FMA72830_Right globus pallidus.obj",
+      "sha256": "3c41d95b54f41c2480a054c29a5254dbe08022ef763137d36942ea72d90a87a4"
+    },
+    "FJ1806": {
+      "target": "brain",
+      "name": "White matter of right temporal lobe",
+      "fma": "FMA261083",
+      "representation": "BP23323",
+      "filename": "FJ1806_BP23323_FMA261083_White matter of right temporal lobe.obj",
+      "sha256": "e1aeb475a81097237604103c7570f1fb18f4e4dd3433c3f355ff5a18b7ac4551"
+    },
+    "FJ1807": {
+      "target": "hippocampus_r",
+      "name": "Right hippocampus proper",
+      "fma": "FMA72713",
+      "representation": "BP24044",
+      "filename": "FJ1807_BP24044_FMA72713_Right hippocampus proper.obj",
+      "sha256": "08882d712afe4782a89fa92d7290398938f1c2d099fa49c418f91b452d8e2f4a"
+    },
+    "FJ1808": {
+      "target": "hypothalamus",
+      "name": "Hypothalamus",
+      "fma": "FMA62008",
+      "representation": "BP21294",
+      "filename": "FJ1808_BP21294_FMA62008_Hypothalamus.obj",
+      "sha256": "677133923905d836da89e3641e006e35565412a6e8f8b22966ad1c807164dcd0"
+    },
+    "FJ1817": {
+      "target": "brainstem",
+      "name": "Right cerebral crus",
+      "fma": "FMA242160",
+      "representation": "BP19691",
+      "filename": "FJ1817_BP19691_FMA242160_Right cerebral crus.obj",
+      "sha256": "0fc89fa6d21b627912df8618c18d95846459660f65cb4b26da6dac8499f0379b"
+    },
+    "FJ1822": {
+      "target": "brainstem",
+      "name": "Pons",
+      "fma": "FMA67943",
+      "representation": "BP22028",
+      "filename": "FJ1822_BP22028_FMA67943_Pons.obj",
+      "sha256": "850dd4aa348b95a47c3e79cfcd0c745266f1254155e5af7ce2c3258bb9ea5cbf"
+    },
+    "FJ1823": {
+      "target": "brain",
+      "name": "Right putamen",
+      "fma": "FMA72828",
+      "representation": "BP20196",
+      "filename": "FJ1823_BP20196_FMA72828_Right putamen.obj",
+      "sha256": "ebcd224e3abccee31cfb3fa6d1dc80be2fbb9de0e51dc487ce622aab85deaaf3"
+    },
+    "FJ1827": {
+      "target": "thalamus_r",
+      "name": "Right thalamus",
+      "fma": "FMA258714",
+      "representation": "BP21533",
+      "filename": "FJ1827_BP21533_FMA258714_Right thalamus.obj",
+      "sha256": "9b4d914f47a49a2c77a0bb99e84fa11494a1dba124120a5646e2615d38527756"
+    },
+    "FJ1829": {
+      "target": "amygdala_r",
+      "name": "Right amygdala",
+      "fma": "FMA72832",
+      "representation": "BP20277",
+      "filename": "FJ1829_BP20277_FMA72832_Right amygdala.obj",
+      "sha256": "b2d79c61901ecd356cd2d07369a58f96174bf21f9076c081416d6bf94efc6ce1"
+    },
+    "FJ1830": {
+      "target": "cerebellum",
+      "name": "Cerebellum",
+      "fma": "FMA67944",
+      "representation": "BP22033",
+      "filename": "FJ1830_BP22033_FMA67944_Cerebellum.obj",
+      "sha256": "cf82a264696bdef138dd0f22e8a4d2fff4df4b04229410cc9212809a0ce16514"
+    },
+    "FJ1831": {
+      "target": "brainstem",
+      "name": "Medulla oblongata",
+      "fma": "FMA62004",
+      "representation": "BP23201",
+      "filename": "FJ1831_BP23201_FMA62004_Medulla oblongata.obj",
+      "sha256": "eab7e3bcb83eea47987673233d3965ea29a9b9e3d00bab9393c5ed12823f286e"
+    },
+    "FJ1833": {
+      "target": "brain",
+      "name": "Left superior frontal gyrus",
+      "fma": "FMA72654",
+      "representation": "BP22376",
+      "filename": "FJ1833_BP22376_FMA72654_Left superior frontal gyrus.obj",
+      "sha256": "2e2abf960f62ffa0ae8c26656778be0764bdc2b612c238bdace447a40e8b03dd"
+    },
+    "FJ1834": {
+      "target": "brain",
+      "name": "Right superior frontal gyrus",
+      "fma": "FMA72653",
+      "representation": "BP23996",
+      "filename": "FJ1834_BP23996_FMA72653_Right superior frontal gyrus.obj",
+      "sha256": "aa9948bdcefc28f079768397361f2ea640d81dac7dcf9ede83fb30ead3b964e7"
+    },
+    "FJ1841": {
+      "target": "brain",
+      "name": "Left supramarginal gyrus",
+      "fma": "FMA72668",
+      "representation": "BP22180",
+      "filename": "FJ1841_BP22180_FMA72668_Left supramarginal gyrus.obj",
+      "sha256": "2217ead15bb83b7556f1efca934afa2f308f1d9d606ba86cfd72b40a3ea7b7e6"
+    },
+    "FJ1842": {
+      "target": "brain",
+      "name": "Right supramarginal gyrus",
+      "fma": "FMA72667",
+      "representation": "BP22255",
+      "filename": "FJ1842_BP22255_FMA72667_Right supramarginal gyrus.obj",
+      "sha256": "f341ba331d13d72ecbe311e73f681b122bedb4d896263958327e236e50c06999"
+    },
+    "FJ2417": {
+      "target": "heart",
+      "name": "Left anterior cusp of pulmonary valve",
+      "fma": "FMA7247",
+      "representation": "BP22537",
+      "filename": "FJ2417_BP22537_FMA7247_Left anterior cusp of pulmonary valve.obj",
+      "sha256": "0c81208cb5e2194b2f78d940ec1980ce4d30e4d1101e742db0b0c391d25a9643"
+    },
+    "FJ2418": {
+      "target": "heart",
+      "name": "Anterolateral head of lateral papillary muscle of left ventricle",
+      "fma": "FMA7265",
+      "representation": "BP21732",
+      "filename": "FJ2418_BP21732_FMA7265_Anterolateral head of lateral papillary muscle of left ventricle.obj",
+      "sha256": "eeb55696ff4edbdf2ac6c978e1ceebe91ff556639c4a667ff906569ef375dcfe"
+    },
+    "FJ2419": {
+      "target": "heart",
+      "name": "Anterior papillary muscle of right ventricle",
+      "fma": "FMA7260",
+      "representation": "BP22413",
+      "filename": "FJ2419_BP22413_FMA7260_Anterior papillary muscle of right ventricle.obj",
+      "sha256": "25bc8c4fb742955f31bb4c7a3281d194c2c55f8fe3cd5e9b179ac4c2cf788ffc"
+    },
+    "FJ2420": {
+      "target": "heart",
+      "name": "Anterior leaflet of mitral valve",
+      "fma": "FMA7242",
+      "representation": "BP22549",
+      "filename": "FJ2420_BP22549_FMA7242_Anterior leaflet of mitral valve.obj",
+      "sha256": "5cbe2d2d949ba7463f353ba7755131a0446d36a85573cb066f22e98ad2413613"
+    },
+    "FJ2421": {
+      "target": "heart",
+      "name": "Anterior leaflet of tricuspid valve",
+      "fma": "FMA7238",
+      "representation": "BP22919",
+      "filename": "FJ2421_BP22919_FMA7238_Anterior leaflet of tricuspid valve.obj",
+      "sha256": "c0eb9cf8b8b6497c276e4f0b98db23f1298a36c709d1c9e5369438b2462cf23b"
+    },
+    "FJ2426": {
+      "target": "heart",
+      "name": "Left posterior cusp of aortic valve",
+      "fma": "FMA7254",
+      "representation": "BP22547",
+      "filename": "FJ2426_BP22547_FMA7254_Left posterior cusp of aortic valve.obj",
+      "sha256": "b9285bba5a95fb08e2a0f3cf6a59c454fed90aa5d392fd4b97f760f16bae7455"
+    },
+    "FJ2427": {
+      "target": "heart",
+      "name": "Posterior cusp of pulmonary valve",
+      "fma": "FMA7250",
+      "representation": "BP21607",
+      "filename": "FJ2427_BP21607_FMA7250_Posterior cusp of pulmonary valve.obj",
+      "sha256": "a78cfaf8ee0ff7e831d15b92168d3fc93de2a2909412105a27e95b210191da27"
+    },
+    "FJ2428": {
+      "target": "heart",
+      "name": "Wall of ventricle",
+      "fma": "FMA13884",
+      "representation": "BP21837",
+      "filename": "FJ2428_BP21837_FMA13884_Wall of ventricle.obj",
+      "sha256": "db5d6415f07c42b7b1af03f66190679595f8b6c4ff659b8d571ba8694afed75f"
+    },
+    "FJ2429": {
+      "target": "heart",
+      "name": "Posterior papillary muscle of left ventricle",
+      "fma": "FMA7266",
+      "representation": "BP22988",
+      "filename": "FJ2429_BP22988_FMA7266_Posterior papillary muscle of left ventricle.obj",
+      "sha256": "cdce718990828a4311f5d274141f33b67e0508672a4e504cda372334f464194d"
+    },
+    "FJ2430": {
+      "target": "heart",
+      "name": "Posterior papillary muscle of right ventricle",
+      "fma": "FMA7261",
+      "representation": "BP21414",
+      "filename": "FJ2430_BP21414_FMA7261_Posterior papillary muscle of right ventricle.obj",
+      "sha256": "8e7b9d7e574673905d701d0e78afb3cea8941832476eab24160c8e504ad1dd5f"
+    },
+    "FJ2431": {
+      "target": "heart",
+      "name": "Right posterior cusp of aortic valve",
+      "fma": "FMA7252",
+      "representation": "BP22800",
+      "filename": "FJ2431_BP22800_FMA7252_Right posterior cusp of aortic valve.obj",
+      "sha256": "f18d0b8355da6918c23a28901fb5078ec0c0a15bc8dcb27e3177e1aa096b27e9"
+    },
+    "FJ2432": {
+      "target": "heart",
+      "name": "Posterior leaflet of mitral valve",
+      "fma": "FMA7243",
+      "representation": "BP22942",
+      "filename": "FJ2432_BP22942_FMA7243_Posterior leaflet of mitral valve.obj",
+      "sha256": "7bf4f66e3081b7021a87cf778155e84ceee7994306723be62bfc712f79806591"
+    },
+    "FJ2433": {
+      "target": "heart",
+      "name": "Posterior leaflet of tricuspid valve",
+      "fma": "FMA7239",
+      "representation": "BP21500",
+      "filename": "FJ2433_BP21500_FMA7239_Posterior leaflet of tricuspid valve.obj",
+      "sha256": "29198c03d7745b4554d2a508d2a53a43cb84e8d65a6e1ef193ff2a02f116dd51"
+    },
+    "FJ2434": {
+      "target": "heart",
+      "name": "Right anterior cusp of pulmonary valve",
+      "fma": "FMA7249",
+      "representation": "BP22523",
+      "filename": "FJ2434_BP22523_FMA7249_Right anterior cusp of pulmonary valve.obj",
+      "sha256": "012b7bd449c974327144d2de8e13872448e0e4849df09604286ac263612ed1fa"
+    },
+    "FJ2435": {
+      "target": "heart",
+      "name": "Anterior cusp of aortic valve",
+      "fma": "FMA7253",
+      "representation": "BP22554",
+      "filename": "FJ2435_BP22554_FMA7253_Anterior cusp of aortic valve.obj",
+      "sha256": "15ead0ab5d697a839ad67f525f47bf5917938fcffe7191d1b7581023907d7893"
+    },
+    "FJ2436": {
+      "target": "heart",
+      "name": "Septal leaflet of tricuspid valve",
+      "fma": "FMA7240",
+      "representation": "BP22521",
+      "filename": "FJ2436_BP22521_FMA7240_Septal leaflet of tricuspid valve.obj",
+      "sha256": "3355adc3a160df8fd9e59d2fb80b6b35ac3f0b002faa6346d4fd4ebf04860797"
+    },
+    "FJ2437": {
+      "target": "heart",
+      "name": "Septal papillary muscle of right ventricle",
+      "fma": "FMA7262",
+      "representation": "BP21554",
+      "filename": "FJ2437_BP21554_FMA7262_Septal papillary muscle of right ventricle.obj",
+      "sha256": "b638fdffb640ecb02e95fbd2c08d983c0a122e71ae6b0d83de6cd0adaf22b2ea"
+    },
+    "FJ2438": {
+      "target": "heart",
+      "name": "Wall of left atrium",
+      "fma": "FMA9531",
+      "representation": "BP22747",
+      "filename": "FJ2438_BP22747_FMA9531_Wall of left atrium.obj",
+      "sha256": "17544b1214ea0626f9564aeb42b5bb9d52a126f22237a499f8de0eca6073d8a7"
+    },
+    "FJ2439": {
+      "target": "heart",
+      "name": "Wall of right atrium",
+      "fma": "FMA9457",
+      "representation": "BP21422",
+      "filename": "FJ2439_BP21422_FMA9457_Wall of right atrium.obj",
+      "sha256": "85fddffea47ac61de11d29219fc4f32dfc857d17b3082929a3f048c57522c887"
+    },
+    "FJ2541": {
+      "target": "trachea",
+      "name": "Trachea",
+      "fma": "FMA7394",
+      "representation": "BP21463",
+      "filename": "FJ2541_BP21463_FMA7394_Trachea.obj",
+      "sha256": "a070da7f54750cdeb3d169f13f0f2f0c0c420c253aba9c3ce42fecc36cb4c799"
+    },
+    "FJ2561": {
+      "target": "spleen",
+      "name": "Spleen",
+      "fma": "FMA7196",
+      "representation": "BP21570",
+      "filename": "FJ2561_BP21570_FMA7196_Spleen.obj",
+      "sha256": "1c23d098fb67b5175b81aa899e46d7ef5721a511dc60efd64f194fce591db38b"
+    },
+    "FJ2563": {
+      "target": "esophagus",
+      "name": "Esophagus",
+      "fma": "FMA7131",
+      "representation": "BP22674",
+      "filename": "FJ2563_BP22674_FMA7131_Esophagus.obj",
+      "sha256": "4dd22252e8c28e1c6f2bbc6c2fc7ce6b9613518ff9cbd38f43cb856f189d3417"
+    },
+    "FJ2564": {
+      "target": "stomach",
+      "name": "Stomach",
+      "fma": "FMA7148",
+      "representation": "BP22633",
+      "filename": "FJ2564_BP22633_FMA7148_Stomach.obj",
+      "sha256": "7dbab763e256f4cbbbb38417cf0a306eb62a46ae177fa728a613476dd77a063b"
+    },
+    "FJ2565": {
+      "target": "appendix",
+      "name": "Appendix",
+      "fma": "FMA14542",
+      "representation": "BP23696",
+      "filename": "FJ2565_BP23696_FMA14542_Appendix.obj",
+      "sha256": "6b08aeecda3239f4224f92b8ceba642625f6463dc5a482fd886cacbb1fbfce18"
+    },
+    "FJ2566": {
+      "target": "colon",
+      "name": "Ascending colon",
+      "fma": "FMA14545",
+      "representation": "BP22851",
+      "filename": "FJ2566_BP22851_FMA14545_Ascending colon.obj",
+      "sha256": "0724a484ff53f644d5c0104edcf23823ac723fd9d03ef7cea08678ff7e53c605"
+    },
+    "FJ2567": {
+      "target": "colon",
+      "name": "Descending colon",
+      "fma": "FMA14547",
+      "representation": "BP22849",
+      "filename": "FJ2567_BP22849_FMA14547_Descending colon.obj",
+      "sha256": "c0fc65886d1e215e2b123c27d42fca1f49ef31605368bc38edde5d499169ce53"
+    },
+    "FJ2571": {
+      "target": "colon",
+      "name": "Rectum",
+      "fma": "FMA14544",
+      "representation": "BP21902",
+      "filename": "FJ2571_BP21902_FMA14544_Rectum.obj",
+      "sha256": "a2b702d4603176010fc1a6201b9f1910ca7d68ec8db76e33bcbc9c55edb5782b"
+    },
+    "FJ2572": {
+      "target": "colon",
+      "name": "Transverse colon",
+      "fma": "FMA14546",
+      "representation": "BP23966",
+      "filename": "FJ2572_BP23966_FMA14546_Transverse colon.obj",
+      "sha256": "20d64fe3057546ef1ab86149455b93cae3740424798962ae99fc44211a604922"
+    },
+    "FJ2573": {
+      "target": "small_intestine",
+      "name": "Duodenum",
+      "fma": "FMA7206",
+      "representation": "BP24104",
+      "filename": "FJ2573_BP24104_FMA7206_Duodenum.obj",
+      "sha256": "4e864f74d938eca6d74a185539429c1d4bbb80a8b2add7f3662b34e406c85440"
+    },
+    "FJ2574": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2574_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "bd0866f49702a9701248bb239f548b0f57c8e0756dc801c76c12cee0ce992165"
+    },
+    "FJ2575": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2575_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "0b8f9d20cb8db1361f3ca18ac2fda58e14f933dab61ac6218d48f2ecf18aeec3"
+    },
+    "FJ2576": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2576_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "2ce78308407ac9793d1f0a681711d3ff1802253ab60867beb39eb3a480875b5b"
+    },
+    "FJ2577": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2577_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "c236c4293685fa579d3600ecdf54888443d74c00618567123469a9f741166e8f"
+    },
+    "FJ2578": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2578_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "2edf3b911e1f315b7d9deb645c1a0db606de3a4db78aafca1d6eaac68b6c5263"
+    },
+    "FJ2579": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2579_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "588739bd8f3719586d0f4c9b36031af990cf260441bd1c1ca045d6fd20cfc4de"
+    },
+    "FJ2580": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2580_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "aecae1f3ef51f5dcd867eb3cb8650bf09d48bf07d020fe10715ffecb1c80c75c"
+    },
+    "FJ2581": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2581_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "01810189074546a871fbe937eece5801d443cc5b07355a6cfd265354ff1d2435"
+    },
+    "FJ2582": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2582_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "5c813771f64e9f867d715b124f7ef145e79ff70ce6df22d678401d5f681edb16"
+    },
+    "FJ2583": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2583_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "9823b269382c1fb1d3cce568ca83e4e1a9e734219cc7673ad5226c2b214cd33a"
+    },
+    "FJ2584": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2584_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "15b0d0f7cad4d9f15ec3c9983e3f053f27706bc91614f5804e3c2c671819d358"
+    },
+    "FJ2585": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2585_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "4c6d5bbc1696335b3d9370b526ecf45d9ae7913d9cfdbf56eda5431c020033d1"
+    },
+    "FJ2586": {
+      "target": "small_intestine",
+      "name": "Middle part of ileum",
+      "fma": "FMA14965",
+      "representation": "BP22937",
+      "filename": "FJ2586_BP22937_FMA14965_Middle part of ileum.obj",
+      "sha256": "876fb01167eb6603452d7235d9ed79e7f78c6a374f7ddd190188e3dce2be2603"
+    },
+    "FJ2587": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2587_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "b206d71913e488fb807c6e038f8ec2fd2d15119a8a1a7268b0e3471b66ba2802"
+    },
+    "FJ2588": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2588_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "96a4017bfdcb97dcbee9c3bd894ad41d2f7fcf3ad02a9fb46edf7c42e907e0c4"
+    },
+    "FJ2589": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2589_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "81e62be6a3e5ae267d61f06e840d9c12a69cfeea707b76e353114d28ee28b663"
+    },
+    "FJ2590": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2590_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "7442195288c12d56c4ad52b032be2c89a439f43c5914b7365b95e8fd2099635a"
+    },
+    "FJ2591": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2591_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "f3826032301d2cb0d8fc57b02d7ad445d0e4ab798313b85b3688d50a767a1d5f"
+    },
+    "FJ2592": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2592_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "bf9717fbc26bd87e1017f9f854a09751fdcd137c54a695ea2088e23e600a1b1d"
+    },
+    "FJ2593": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2593_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "53c1cf29192a3d552550519b616982aab9e4c8c34e5fb64f5e98b60d2b210cac"
+    },
+    "FJ2594": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2594_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "f6dd6d4909eb4a14c62c6312bf5a363842aa574c3c65e52526f5f43607347dd1"
+    },
+    "FJ2595": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2595_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "939bc15f7c7f0cba4fea081bd23568aaa3b8ceafeca5249e440b1ec0c041bbfe"
+    },
+    "FJ2596": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2596_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "b5c57d9d2a80e91425875e5354ba9527962a733dba6913767408451d2162acc5"
+    },
+    "FJ2597": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2597_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "59b946e20d6d89ddc48712aa005fb826321594fe4b0b02227ca35768185b81a1"
+    },
+    "FJ2598": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2598_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "111d0e770cdfc8bdac58535b8ce55689c9e14f2d2784818643f7bd869d6d1261"
+    },
+    "FJ2599": {
+      "target": "small_intestine",
+      "name": "Distal part of ileum",
+      "fma": "FMA14966",
+      "representation": "BP23004",
+      "filename": "FJ2599_BP23004_FMA14966_Distal part of ileum.obj",
+      "sha256": "0a9c1759c7ec6d82593ec8180191517781fd6613084a4207eda82e58a5ff8275"
+    },
+    "FJ2600": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2600_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "7ea3bc2f95c0473711656b30754f370dc2648adb01713f8ec633567fbe011ecc"
+    },
+    "FJ2601": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2601_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "58f472b01fefe43958bbc5fdd3f0adab6b799a4ff4e4e703cb4b7451716d4c73"
+    },
+    "FJ2602": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2602_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "5d4a012758ae1762b04a3eb565092e8f76d4982718f0db2e958fb263e4ad0615"
+    },
+    "FJ2603": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2603_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "f457755fccfa3f979400e74d9ff5d4a060adeaf6a1eaf9303385f9acf9e85132"
+    },
+    "FJ2604": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2604_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "c31d9e4795f0376d3ca8421d4d864550e103be8537caa9c9d7db1ae076445cac"
+    },
+    "FJ2605": {
+      "target": "small_intestine",
+      "name": "Proximal part of ileum",
+      "fma": "FMA14964",
+      "representation": "BP21558",
+      "filename": "FJ2605_BP21558_FMA14964_Proximal part of ileum.obj",
+      "sha256": "b43b6e6a1bcec8963dde479c6813fa5b964b68707a380d66ab95c2b918544bc3"
+    },
+    "FJ2606": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2606_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "2b2372aacf3c014c1a8c2120740867b8424e8458328673069cd3eb3c4d06b554"
+    },
+    "FJ2607": {
+      "target": "small_intestine",
+      "name": "Middle part of jejunum",
+      "fma": "FMA16982",
+      "representation": "BP23049",
+      "filename": "FJ2607_BP23049_FMA16982_Middle part of jejunum.obj",
+      "sha256": "5c07bdc43e1cc1772007a0a8e9f3d0ce042fb909f8ca6436aecb2a7c7f5df91a"
+    },
+    "FJ2608": {
+      "target": "small_intestine",
+      "name": "Middle part of jejunum",
+      "fma": "FMA16982",
+      "representation": "BP23049",
+      "filename": "FJ2608_BP23049_FMA16982_Middle part of jejunum.obj",
+      "sha256": "01b45af97d3383bea3e64c0bac1815f052855b7ca974a72b7b61543cb9381631"
+    },
+    "FJ2609": {
+      "target": "small_intestine",
+      "name": "Middle part of jejunum",
+      "fma": "FMA16982",
+      "representation": "BP23049",
+      "filename": "FJ2609_BP23049_FMA16982_Middle part of jejunum.obj",
+      "sha256": "4c9a66684b9e2da4acedbb2d98c7ed240aeaf9fd88d86354fb9acad9ca7cda66"
+    },
+    "FJ2610": {
+      "target": "small_intestine",
+      "name": "Middle part of jejunum",
+      "fma": "FMA16982",
+      "representation": "BP23049",
+      "filename": "FJ2610_BP23049_FMA16982_Middle part of jejunum.obj",
+      "sha256": "26a820bd7906534046cd7421a2f6d7369856a731af1e941efc024dfd46f3677c"
+    },
+    "FJ2611": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2611_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "15949bc539dfdc9bf1fd38f7e0519c03c74b9b75bc7f6e695bf7ec351ea8979a"
+    },
+    "FJ2612": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2612_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "922dd4d23ed89fc5492fb69b172fdd6f4cde300b967403b52451dabb32437610"
+    },
+    "FJ2613": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2613_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "e9bf245e0c63947da66c6a78714eec707876c43769d744cbad2b0136986a6456"
+    },
+    "FJ2614": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2614_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "69b4901dd5865bfefa09c9878821c109db319e2df265eb7399feccfc04bc0506"
+    },
+    "FJ2615": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2615_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "e54fd310cfbeac54fead199c7d42d0e21bf7ad01f9b622bde8d5537e237619de"
+    },
+    "FJ2616": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2616_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "64051d49f38ff0dce48f555378dd617cab5394a2e3788b2918ec4494d7ca6656"
+    },
+    "FJ2617": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2617_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "d14b76f6be59f07acbd7c6baeae3bda5c97da2b3ffdd8ba28ed900e0660026f3"
+    },
+    "FJ2618": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2618_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "d4e50f4527ebac26058caeb725e246c3a07b9257bfe96c97731cab30cf8f1eef"
+    },
+    "FJ2619": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2619_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "fdc132c33a055fc208f0bedcd846750e4ae6ea51ac3b7fb9564b08586d2ff43e"
+    },
+    "FJ2620": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2620_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "2114715611081e19fc9705e10deee123295db90523afc96f343f604e3b3f4cf3"
+    },
+    "FJ2621": {
+      "target": "small_intestine",
+      "name": "Distal part of jejunum",
+      "fma": "FMA16983",
+      "representation": "BP21888",
+      "filename": "FJ2621_BP21888_FMA16983_Distal part of jejunum.obj",
+      "sha256": "34e64adbae1116ee1d056b94673a92912c9d0e109ecce0a9c16abbdd6e8256bc"
+    },
+    "FJ2622": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2622_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "72477f1944682e009d7a777a72d65047be37f41acca1294a19a24295b8230b16"
+    },
+    "FJ2623": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2623_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "11fe9e0e17d22f15ac8a0860130b8603ac2e965145452a9c012d928a75d470ac"
+    },
+    "FJ2624": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2624_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "ef749dfe6ab533d66cda0102aaebcdcda0ff2c70f2239f315c52e5e481ad2cae"
+    },
+    "FJ2625": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2625_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "9b3ad112afc3e5b0bd9a773cfbc202583c34214bcbc054e7b454b2d1f1d868fc"
+    },
+    "FJ2626": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2626_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "ae6743e0348d2e9c9797aece90fc10f54b5b925417a050f57dbb0b3f51b66b29"
+    },
+    "FJ2627": {
+      "target": "small_intestine",
+      "name": "Proximal part of jejunum",
+      "fma": "FMA16981",
+      "representation": "BP23892",
+      "filename": "FJ2627_BP23892_FMA16981_Proximal part of jejunum.obj",
+      "sha256": "db316abd2922a3c22747a1e38b026879e7643ecfa5917f41658a820068f13efe"
+    },
+    "FJ2628": {
+      "target": "small_intestine",
+      "name": "Middle part of jejunum",
+      "fma": "FMA16982",
+      "representation": "BP23049",
+      "filename": "FJ2628_BP23049_FMA16982_Middle part of jejunum.obj",
+      "sha256": "2c3387559b666f0c6672cb39e81e6095130c1256fd56f390596393a4437bd9de"
+    },
+    "FJ2629": {
+      "target": "pancreas",
+      "name": "Parenchyma of pancreas",
+      "fma": "FMA63120",
+      "representation": "BP22966",
+      "filename": "FJ2629_BP22966_FMA63120_Parenchyma of pancreas.obj",
+      "sha256": "dcdfe54c3deb35afb33f5c0e5ffba79dd39c249c8c7f2608f109603e5b5515c5"
+    },
+    "FJ2810": {
+      "target": "skin",
+      "name": "Skin",
+      "fma": "FMA7163",
+      "representation": "BP22617",
+      "filename": "FJ2810_BP22617_FMA7163_Skin.obj",
+      "sha256": "b96705b91fb861e4f63ca116c5fdc2c79d772083e9595ba1c0122a86ff2f7282"
+    },
+    "FJ2816": {
+      "target": "liver",
+      "name": "Caudate lobe of liver",
+      "fma": "FMA13365",
+      "representation": "BP23891",
+      "filename": "FJ2816_BP23891_FMA13365_Caudate lobe of liver.obj",
+      "sha256": "40d49b0509bcc639a2f494da3b8570d4d240453208f12e7c05b7294e97ac5726"
+    },
+    "FJ2818": {
+      "target": "liver",
+      "name": "Hepatovenous segment II",
+      "fma": "FMA15739",
+      "representation": "BP22945",
+      "filename": "FJ2818_BP22945_FMA15739_Hepatovenous segment II.obj",
+      "sha256": "2e6eb4656aa3a3e1e1bfde1e259da6afd5b2797b5767d1bcf5616e538853d967"
+    },
+    "FJ2819": {
+      "target": "liver",
+      "name": "Hepatovenous segment III",
+      "fma": "FMA15741",
+      "representation": "BP23896",
+      "filename": "FJ2819_BP23896_FMA15741_Hepatovenous segment III.obj",
+      "sha256": "82ec45f966de3fdb2de31c7f19b9fb96ecaf52627e64429c8d17ff0d597771fc"
+    },
+    "FJ2820": {
+      "target": "liver",
+      "name": "Hepatovenous segment IV",
+      "fma": "FMA15742",
+      "representation": "BP22976",
+      "filename": "FJ2820_BP22976_FMA15742_Hepatovenous segment IV.obj",
+      "sha256": "6e3ff56f2a6538a7964eb0a0764f45df2ef425a4921c11c93d399e33390e8d1b"
+    },
+    "FJ2821": {
+      "target": "liver",
+      "name": "Hepatovenous segment V",
+      "fma": "FMA15743",
+      "representation": "BP22003",
+      "filename": "FJ2821_BP22003_FMA15743_Hepatovenous segment V.obj",
+      "sha256": "db56694472aa9bb6171b1655dff06c1500d5630531f90a69d7afb4512871fd83"
+    },
+    "FJ2822": {
+      "target": "liver",
+      "name": "Hepatovenous segment VI",
+      "fma": "FMA15744",
+      "representation": "BP19699",
+      "filename": "FJ2822_BP19699_FMA15744_Hepatovenous segment VI.obj",
+      "sha256": "56ef3fa5c1cf92e6e214a7023983036c7b3f4ad873d67734735ebc44a501dc4b"
+    },
+    "FJ2823": {
+      "target": "liver",
+      "name": "Hepatovenous segment VIII",
+      "fma": "FMA15746",
+      "representation": "BP23025",
+      "filename": "FJ2823_BP23025_FMA15746_Hepatovenous segment VIII.obj",
+      "sha256": "0766bcc9d81de542c375481d670304269b69f9fde5b9f5af13b4a65051bf3108"
+    },
+    "FJ2824": {
+      "target": "liver",
+      "name": "Hepatovenous segment VIII",
+      "fma": "FMA15746",
+      "representation": "BP23025",
+      "filename": "FJ2824_BP23025_FMA15746_Hepatovenous segment VIII.obj",
+      "sha256": "66a2c62871e57a187e156b3616fc8218ab0fc4205b1f9ed3ea51d6d6068921e5"
+    },
+    "FJ2924": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of left pulmonary artery",
+      "fma": "FMA8614",
+      "representation": "BP23660",
+      "filename": "FJ2924_BP23660_FMA8614_Trunk of left pulmonary artery.obj",
+      "sha256": "46df23e8f3d0c95037ed4ed2daa9ce3c3fdb52098d5158992602120f63223b38"
+    },
+    "FJ2925": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of left superior pulmonary vein",
+      "fma": "FMA50305",
+      "representation": "BP22893",
+      "filename": "FJ2925_BP22893_FMA50305_Trunk of left superior pulmonary vein.obj",
+      "sha256": "579561c14121856fb0518e33d97ba7d39a533fa13bfb2931beab1d90e0a08192"
+    },
+    "FJ2933": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of left superior pulmonary vein",
+      "fma": "FMA50305",
+      "representation": "BP22893",
+      "filename": "FJ2933_BP22893_FMA50305_Trunk of left superior pulmonary vein.obj",
+      "sha256": "f5999e21ab13202781be359397d9b78069da0dfba97df702803f5878d7b91330"
+    },
+    "FJ2944": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of left inferior pulmonary vein",
+      "fma": "FMA50306",
+      "representation": "BP22896",
+      "filename": "FJ2944_BP22896_FMA50306_Trunk of left inferior pulmonary vein.obj",
+      "sha256": "6e463bf46a0ee86eab57a4456355b64992b6996d5b1dd9a1273c3c1cd521fec8"
+    },
+    "FJ2950": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of left inferior pulmonary vein",
+      "fma": "FMA50306",
+      "representation": "BP22896",
+      "filename": "FJ2950_BP22896_FMA50306_Trunk of left inferior pulmonary vein.obj",
+      "sha256": "7fa6712e3970995e7439eb9888f5bde4886b56cb934ed90407170006a8638fe4"
+    },
+    "FJ2955": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of left inferior pulmonary vein",
+      "fma": "FMA50306",
+      "representation": "BP22896",
+      "filename": "FJ2955_BP22896_FMA50306_Trunk of left inferior pulmonary vein.obj",
+      "sha256": "94b035dd2716a44e963e3b125f938cb1e349562a84448921ca1fb9160f4ffaea"
+    },
+    "FJ2966": {
+      "target": "pulmonary_vessels",
+      "name": "Pulmonary trunk",
+      "fma": "FMA8612",
+      "representation": "BP23682",
+      "filename": "FJ2966_BP23682_FMA8612_Pulmonary trunk.obj",
+      "sha256": "21cd36edc646954c795e8bd658f97448953b3e09d3e0c8b78f78711d7c9ef776"
+    },
+    "FJ3019": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of right pulmonary artery",
+      "fma": "FMA8613",
+      "representation": "BP23698",
+      "filename": "FJ3019_BP23698_FMA8613_Trunk of right pulmonary artery.obj",
+      "sha256": "5d11cd93c4fe142f059681e107bc174d53c1baf7288861a6b487df9b6a16ff58"
+    },
+    "FJ3020": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of right superior pulmonary vein",
+      "fma": "FMA50302",
+      "representation": "BP23802",
+      "filename": "FJ3020_BP23802_FMA50302_Trunk of right superior pulmonary vein.obj",
+      "sha256": "1950414c9d2faa611ad619cd34f4adf658265b3e26146a8c403018c426215f67"
+    },
+    "FJ3040": {
+      "target": "pulmonary_vessels",
+      "name": "Trunk of right inferior pulmonary vein",
+      "fma": "FMA50303",
+      "representation": "BP22871",
+      "filename": "FJ3040_BP22871_FMA50303_Trunk of right inferior pulmonary vein.obj",
+      "sha256": "da6674074ac28a735013aaefa030685719b7fcd61ca787c8f909af7f0a9bc6a3"
+    },
+    "FJ3129": {
+      "target": "adrenal_l",
+      "name": "Left adrenal gland",
+      "fma": "FMA15630",
+      "representation": "BP22924",
+      "filename": "FJ3129_BP22924_FMA15630_Left adrenal gland.obj",
+      "sha256": "bb76f6a00354e29ec48fc9a3448ddb78cefc68cb23d178d2039dfff5a4f511ba"
+    },
+    "FJ3130": {
+      "target": "adrenal_r",
+      "name": "Right adrenal gland",
+      "fma": "FMA15629",
+      "representation": "BP23803",
+      "filename": "FJ3130_BP23803_FMA15629_Right adrenal gland.obj",
+      "sha256": "657a496166291cbe2390aef7d55b3cc844fcae292317e8fca6a70d5bfa11ede7"
+    },
+    "FJ3144": {
+      "target": "ureter_l",
+      "name": "Left ureter",
+      "fma": "FMA15572",
+      "representation": "BP21722",
+      "filename": "FJ3144_BP21722_FMA15572_Left ureter.obj",
+      "sha256": "a272114f60f1fb1df428d8a05203f555fb97766f954ee0480a2471e25ee36393"
+    },
+    "FJ3145": {
+      "target": "kidney_l",
+      "name": "Left kidney",
+      "fma": "FMA7205",
+      "representation": "BP21596",
+      "filename": "FJ3145_BP21596_FMA7205_Left kidney.obj",
+      "sha256": "6284a5129713c3456d2d29ac4eaa450d68ea879a005d4abd84307cfd73541dcd"
+    },
+    "FJ3146": {
+      "target": "ureter_r",
+      "name": "Right ureter",
+      "fma": "FMA15571",
+      "representation": "BP22675",
+      "filename": "FJ3146_BP22675_FMA15571_Right ureter.obj",
+      "sha256": "a9669f3e45981d9ac2607078b0e7024e66d47b15a7bcb9568ae9e1b9be4fa6f2"
+    },
+    "FJ3147": {
+      "target": "kidney_r",
+      "name": "Right kidney",
+      "fma": "FMA7204",
+      "representation": "BP23801",
+      "filename": "FJ3147_BP23801_FMA7204_Right kidney.obj",
+      "sha256": "df2a928327de5d6ec21987274d6af704d49d12306786c9a75469c5ee89070b2b"
+    },
+    "FJ3149": {
+      "target": "bladder",
+      "name": "Urinary bladder",
+      "fma": "FMA15900",
+      "representation": "BP22630",
+      "filename": "FJ3149_BP22630_FMA15900_Urinary bladder.obj",
+      "sha256": "d47502a715addeec165a69270c1b94bc1d079609877cf0463882b9a4375ca4e4"
+    },
+    "FJ3150": {
+      "target": "thymus",
+      "name": "Left lobe of thymus",
+      "fma": "FMA71195",
+      "representation": "BP22421",
+      "filename": "FJ3150_BP22421_FMA71195_Left lobe of thymus.obj",
+      "sha256": "12f2530f399897766f9d917c213eb638acc888b3558c30fe76dd65f912cb4707"
+    },
+    "FJ3151": {
+      "target": "thymus",
+      "name": "Right lobe of thymus",
+      "fma": "FMA71194",
+      "representation": "BP23141",
+      "filename": "FJ3151_BP23141_FMA71194_Right lobe of thymus.obj",
+      "sha256": "a258bf4c8f724d268d16e41d611e97c7ba5eead2dcbeba5366efef540c34b57c"
+    },
+    "FJ3152": {
+      "target": "pelvis",
+      "name": "Right hip bone",
+      "fma": "FMA16586",
+      "representation": "BP23294",
+      "filename": "FJ3152_BP23294_FMA16586_Right hip bone.obj",
+      "sha256": "1ab3bfe0f8b279995928c27eec9e44c568d0eddf85765149cc942843df03c809"
+    },
+    "FJ3153": {
+      "target": "sternum",
+      "name": "Xiphoid process",
+      "fma": "FMA7488",
+      "representation": "BP22299",
+      "filename": "FJ3153_BP22299_FMA7488_Xiphoid process.obj",
+      "sha256": "78c5b7418f7a20e567c7fe238626febaa054faf623aa1fbda5d6f84d0906832d"
+    },
+    "FJ3154": {
+      "target": "spine_thoracic",
+      "name": "Tenth thoracic vertebra",
+      "fma": "FMA10037",
+      "representation": "BP23555",
+      "filename": "FJ3154_BP23555_FMA10037_Tenth thoracic vertebra.obj",
+      "sha256": "b8322a72a3fc0e720e22fdbbdc81f04adaaa12a7ce5a11b76013e6f6e0e974c7"
+    },
+    "FJ3155": {
+      "target": "spine_thoracic",
+      "name": "Eleventh thoracic vertebra",
+      "fma": "FMA10059",
+      "representation": "BP23648",
+      "filename": "FJ3155_BP23648_FMA10059_Eleventh thoracic vertebra.obj",
+      "sha256": "f1734b5a82b3134f392b770255947569b8fb7fcefd152846a1102e7fa3c7b543"
+    },
+    "FJ3156": {
+      "target": "spine_thoracic",
+      "name": "Twelfth thoracic vertebra",
+      "fma": "FMA10081",
+      "representation": "BP23373",
+      "filename": "FJ3156_BP23373_FMA10081_Twelfth thoracic vertebra.obj",
+      "sha256": "396f459937f9afd71ee42ed17cad6b989842c6ec072a1401dc184bc292a0d68d"
+    },
+    "FJ3157": {
+      "target": "spine_lumbar",
+      "name": "First lumbar vertebra",
+      "fma": "FMA13072",
+      "representation": "BP23647",
+      "filename": "FJ3157_BP23647_FMA13072_First lumbar vertebra.obj",
+      "sha256": "3d5c43595140cf7e17d3698ec8d03568cacfeb6352b82d9cf2ed3a6ab097868f"
+    },
+    "FJ3158": {
+      "target": "spine_thoracic",
+      "name": "First thoracic vertebra",
+      "fma": "FMA9165",
+      "representation": "BP23701",
+      "filename": "FJ3158_BP23701_FMA9165_First thoracic vertebra.obj",
+      "sha256": "decdbc71af9e3ed2ec870ec51cb13074293ad95365e11d51a0429fcde4e7be86"
+    },
+    "FJ3159": {
+      "target": "spine_lumbar",
+      "name": "Second lumbar vertebra",
+      "fma": "FMA13073",
+      "representation": "BP23671",
+      "filename": "FJ3159_BP23671_FMA13073_Second lumbar vertebra.obj",
+      "sha256": "f754ca81497dbf3d52a96d4243c74c692c6d3b4a5027db4d950bf6934e5a728a"
+    },
+    "FJ3160": {
+      "target": "spine_thoracic",
+      "name": "Second thoracic vertebra",
+      "fma": "FMA9187",
+      "representation": "BP23621",
+      "filename": "FJ3160_BP23621_FMA9187_Second thoracic vertebra.obj",
+      "sha256": "a80babd2d3d511869c791607dad70939daf0ea8974f28a0a0c37278a94a832b9"
+    },
+    "FJ3161": {
+      "target": "spine_cervical",
+      "name": "Third cervical vertebra",
+      "fma": "FMA12521",
+      "representation": "BP23693",
+      "filename": "FJ3161_BP23693_FMA12521_Third cervical vertebra.obj",
+      "sha256": "1fc32d22fd860e4fab228e2063a8a167ea2e85b14ad7570ac5c3a1d693df67e3"
+    },
+    "FJ3162": {
+      "target": "spine_lumbar",
+      "name": "Third lumbar vertebra",
+      "fma": "FMA13074",
+      "representation": "BP23454",
+      "filename": "FJ3162_BP23454_FMA13074_Third lumbar vertebra.obj",
+      "sha256": "eefd71864836c9138d817d757932c987f94b0aff72fd825d92153052d4bf25b4"
+    },
+    "FJ3163": {
+      "target": "spine_thoracic",
+      "name": "Third thoracic vertebra",
+      "fma": "FMA9209",
+      "representation": "BP23513",
+      "filename": "FJ3163_BP23513_FMA9209_Third thoracic vertebra.obj",
+      "sha256": "8e53609cdd7c5a49a1cbb9abd5e97a43e0a21a16708dcb71f085555010d190f8"
+    },
+    "FJ3164": {
+      "target": "spine_cervical",
+      "name": "Fourth cervical vertebra",
+      "fma": "FMA12522",
+      "representation": "BP23757",
+      "filename": "FJ3164_BP23757_FMA12522_Fourth cervical vertebra.obj",
+      "sha256": "8a211a85a55ca6ed0466a7ff9505656f80677b8c3fdaf133026b750974089111"
+    },
+    "FJ3165": {
+      "target": "spine_lumbar",
+      "name": "Fourth lumbar vertebra",
+      "fma": "FMA13075",
+      "representation": "BP23680",
+      "filename": "FJ3165_BP23680_FMA13075_Fourth lumbar vertebra.obj",
+      "sha256": "819bc08eef893a233a1292d76e9ba3c8d12151097526bca0624935dd10a95808"
+    },
+    "FJ3166": {
+      "target": "spine_thoracic",
+      "name": "Fourth thoracic vertebra",
+      "fma": "FMA9248",
+      "representation": "BP23564",
+      "filename": "FJ3166_BP23564_FMA9248_Fourth thoracic vertebra.obj",
+      "sha256": "6b6d555c6132b5dd673e9b702a76574f2869462aace2bb3892cd8e38387ce0dc"
+    },
+    "FJ3167": {
+      "target": "spine_cervical",
+      "name": "Fifth cervical vertebra",
+      "fma": "FMA12523",
+      "representation": "BP23524",
+      "filename": "FJ3167_BP23524_FMA12523_Fifth cervical vertebra.obj",
+      "sha256": "b5e0cb9386110c82189b036d56d8be640a29c7f56fa88cf922bce80c93a33825"
+    },
+    "FJ3168": {
+      "target": "spine_lumbar",
+      "name": "Fifth lumbar vertebra",
+      "fma": "FMA13076",
+      "representation": "BP23617",
+      "filename": "FJ3168_BP23617_FMA13076_Fifth lumbar vertebra.obj",
+      "sha256": "91a45192b217738af6e18cd979907d858b8dc5ae30831c3d0edcc7c83bf112b0"
+    },
+    "FJ3169": {
+      "target": "spine_thoracic",
+      "name": "Fifth thoracic vertebra",
+      "fma": "FMA9922",
+      "representation": "BP23466",
+      "filename": "FJ3169_BP23466_FMA9922_Fifth thoracic vertebra.obj",
+      "sha256": "2a06234c1a3837b3b643f0dd3af11843c85f6bd2a8ed29a011da31fea08d0682"
+    },
+    "FJ3170": {
+      "target": "spine_cervical",
+      "name": "Sixth cervical vertebra",
+      "fma": "FMA12524",
+      "representation": "BP24077",
+      "filename": "FJ3170_BP24077_FMA12524_Sixth cervical vertebra.obj",
+      "sha256": "ca1c7507951b7a16bbd4286492391af0a4f60c8f07fb59a876f6526853ce9f60"
+    },
+    "FJ3171": {
+      "target": "spine_thoracic",
+      "name": "Sixth thoracic vertebra",
+      "fma": "FMA9945",
+      "representation": "BP24088",
+      "filename": "FJ3171_BP24088_FMA9945_Sixth thoracic vertebra.obj",
+      "sha256": "082ac32fee22c34609758a61d58227d7dcd84220bf4264f8f110f64f2ebb3992"
+    },
+    "FJ3172": {
+      "target": "spine_cervical",
+      "name": "Seventh cervical vertebra",
+      "fma": "FMA12525",
+      "representation": "BP23626",
+      "filename": "FJ3172_BP23626_FMA12525_Seventh cervical vertebra.obj",
+      "sha256": "20df76505e5d21ad9eac99e1dd241576a4411a3fa0d2c1d3dda7aa69a9f79f32"
+    },
+    "FJ3173": {
+      "target": "spine_thoracic",
+      "name": "Seventh thoracic vertebra",
+      "fma": "FMA9968",
+      "representation": "BP23615",
+      "filename": "FJ3173_BP23615_FMA9968_Seventh thoracic vertebra.obj",
+      "sha256": "9f20e518e1a27a7c4be01a829bef7afda1a032cedf45c0fe165539a7df2edc8e"
+    },
+    "FJ3174": {
+      "target": "spine_thoracic",
+      "name": "Eighth thoracic vertebra",
+      "fma": "FMA9991",
+      "representation": "BP23727",
+      "filename": "FJ3174_BP23727_FMA9991_Eighth thoracic vertebra.obj",
+      "sha256": "3f4f6575d9392332f5a8e04efdc2e1525fdd5d3ac1c3dac6b2f5f540d9833dad"
+    },
+    "FJ3175": {
+      "target": "spine_thoracic",
+      "name": "Ninth thoracic vertebra",
+      "fma": "FMA10014",
+      "representation": "BP23429",
+      "filename": "FJ3175_BP23429_FMA10014_Ninth thoracic vertebra.obj",
+      "sha256": "41be91d8fd03e9894d868be28e931c66f5d805764bf143f91e8f8990c5784d15"
+    },
+    "FJ3176": {
+      "target": "spine_cervical",
+      "name": "Atlas",
+      "fma": "FMA12519",
+      "representation": "BP23663",
+      "filename": "FJ3176_BP23663_FMA12519_Atlas.obj",
+      "sha256": "0adae3222ad287eb367bbf83c1cd6fbcd7664f40a1d2536feb6d768d7518e6bf"
+    },
+    "FJ3177": {
+      "target": "spine_cervical",
+      "name": "Axis",
+      "fma": "FMA12520",
+      "representation": "BP23565",
+      "filename": "FJ3177_BP23565_FMA12520_Axis.obj",
+      "sha256": "6cf7e5c7936a928dd6a53e177f05a1342be97fd4093b8cb0750ab958ad57fc55"
+    },
+    "FJ3178": {
+      "target": "sternum",
+      "name": "Body of sternum",
+      "fma": "FMA7487",
+      "representation": "BP22232",
+      "filename": "FJ3178_BP22232_FMA7487_Body of sternum.obj",
+      "sha256": "2778645a031486a98f2e26be0c67f664f2de391a5e760427db96a403e676391f"
+    },
+    "FJ3202": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of axis",
+      "fma": "FMA25058",
+      "representation": "BP23556",
+      "filename": "FJ3202_BP23556_FMA25058_Intervertebral disk of axis.obj",
+      "sha256": "a00d34def49239402d52c4cf6c254570dff0792cbf9df89adf1c4285a14f5a64"
+    },
+    "FJ3203": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of fourth thoracic vertebra",
+      "fma": "FMA13501",
+      "representation": "BP23395",
+      "filename": "FJ3203_BP23395_FMA13501_Intervertebral disk of fourth thoracic vertebra.obj",
+      "sha256": "3f7b88045dcf1ee6f7ac00f951d2f0c2a1fc89c63e77dd2f87ea8d8f88c12786"
+    },
+    "FJ3204": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of fifth thoracic vertebra",
+      "fma": "FMA13502",
+      "representation": "BP23548",
+      "filename": "FJ3204_BP23548_FMA13502_Intervertebral disk of fifth thoracic vertebra.obj",
+      "sha256": "26383360a9ce7ab69998185e58ff11c8b6c5cc6deb4b2a6f33c1c5ee86856d5b"
+    },
+    "FJ3205": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of sixth thoracic vertebra",
+      "fma": "FMA13503",
+      "representation": "BP23378",
+      "filename": "FJ3205_BP23378_FMA13503_Intervertebral disk of sixth thoracic vertebra.obj",
+      "sha256": "7ba98ac182ae384902306b9f811c85f37afa6f5831d52a085ed57d73c9a08597"
+    },
+    "FJ3206": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of seventh thoracic vertebra",
+      "fma": "FMA13504",
+      "representation": "BP23588",
+      "filename": "FJ3206_BP23588_FMA13504_Intervertebral disk of seventh thoracic vertebra.obj",
+      "sha256": "d62bb5e51751735b1cbc61a116ddc914d7df397b42210332c2e8515a41f422d5"
+    },
+    "FJ3207": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of eighth thoracic vertebra",
+      "fma": "FMA13505",
+      "representation": "BP23381",
+      "filename": "FJ3207_BP23381_FMA13505_Intervertebral disk of eighth thoracic vertebra.obj",
+      "sha256": "42ee1a498f882c99d6e8e7a68988daaecae8ba17cac0fec4abe2472c82523731"
+    },
+    "FJ3208": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of ninth thoracic vertebra",
+      "fma": "FMA13506",
+      "representation": "BP23570",
+      "filename": "FJ3208_BP23570_FMA13506_Intervertebral disk of ninth thoracic vertebra.obj",
+      "sha256": "f3cb730a0db38b2c61227a1302136393bf3038d4298c5ba972968b47bf34dce4"
+    },
+    "FJ3209": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of tenth thoracic vertebra",
+      "fma": "FMA13507",
+      "representation": "BP23730",
+      "filename": "FJ3209_BP23730_FMA13507_Intervertebral disk of tenth thoracic vertebra.obj",
+      "sha256": "21ce916d9e706032f7b40731206f94c131c1359c1a96be14adf71d3b04210508"
+    },
+    "FJ3210": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of eleventh thoracic vertebra",
+      "fma": "FMA13508",
+      "representation": "BP23504",
+      "filename": "FJ3210_BP23504_FMA13508_Intervertebral disk of eleventh thoracic vertebra.obj",
+      "sha256": "833ace3f03d5d510695a2b92e4d5c14ec31924a616786024efb152fd5a3d1745"
+    },
+    "FJ3211": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of twelfth thoracic vertebra",
+      "fma": "FMA13509",
+      "representation": "BP19656",
+      "filename": "FJ3211_BP19656_FMA13509_Intervertebral disk of twelfth thoracic vertebra.obj",
+      "sha256": "e441ca0b9ca0ba03f38ba21df5e59b5d1495e06920d9a3159f4fb66d22ee88df"
+    },
+    "FJ3212": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of first lumbar vertebra",
+      "fma": "FMA16033",
+      "representation": "BP23645",
+      "filename": "FJ3212_BP23645_FMA16033_Intervertebral disk of first lumbar vertebra.obj",
+      "sha256": "dbb06d83aaa9db2ffb709734ad4e1bb87091a7d7766dc1ce8a9e23f3daa8f3e8"
+    },
+    "FJ3213": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of third cervical vertebra",
+      "fma": "FMA13896",
+      "representation": "BP23714",
+      "filename": "FJ3213_BP23714_FMA13896_Intervertebral disk of third cervical vertebra.obj",
+      "sha256": "941380d19e2be9b6cbf97ebe2f5cc3f47c656cbd961967665bc83ef94d3fe408"
+    },
+    "FJ3214": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of second lumbar vertebra",
+      "fma": "FMA16034",
+      "representation": "BP23406",
+      "filename": "FJ3214_BP23406_FMA16034_Intervertebral disk of second lumbar vertebra.obj",
+      "sha256": "4f282d710c20d9e5df48897ce4eb4959f85f039053bbb4b61f440f2d508c58eb"
+    },
+    "FJ3215": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of third lumbar vertebra",
+      "fma": "FMA16035",
+      "representation": "BP23492",
+      "filename": "FJ3215_BP23492_FMA16035_Intervertebral disk of third lumbar vertebra.obj",
+      "sha256": "acb6cc9e42c21395d01ffada9b7b76564818fefdf4787bd728ca216749793a37"
+    },
+    "FJ3216": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of fourth lumbar vertebra",
+      "fma": "FMA16036",
+      "representation": "BP24073",
+      "filename": "FJ3216_BP24073_FMA16036_Intervertebral disk of fourth lumbar vertebra.obj",
+      "sha256": "74cbf4b6ec23fe9d4f57af85bf5f9c1e3a0376a3caa01ea6a3ef46eb223b1f1d"
+    },
+    "FJ3217": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of fifth lumbar vertebra",
+      "fma": "FMA16037",
+      "representation": "BP23709",
+      "filename": "FJ3217_BP23709_FMA16037_Intervertebral disk of fifth lumbar vertebra.obj",
+      "sha256": "e1cb74e7c5031df0b0004833df43465ca502866cfb50dacdb31b647fc49b1035"
+    },
+    "FJ3218": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of fourth cervical vertebra",
+      "fma": "FMA13897",
+      "representation": "BP23423",
+      "filename": "FJ3218_BP23423_FMA13897_Intervertebral disk of fourth cervical vertebra.obj",
+      "sha256": "fc8ca687ae2db092cf7873d66974c89b0f3ae3818c854703f60e98068e0717f6"
+    },
+    "FJ3219": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of fifth cervical vertebra",
+      "fma": "FMA13898",
+      "representation": "BP23710",
+      "filename": "FJ3219_BP23710_FMA13898_Intervertebral disk of fifth cervical vertebra.obj",
+      "sha256": "bc5feec465f04f070de074bb2f6f9770473048d49f2518de6f7c93848b8d7cb0"
+    },
+    "FJ3220": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of sixth cervical vertebra",
+      "fma": "FMA13899",
+      "representation": "BP23991",
+      "filename": "FJ3220_BP23991_FMA13899_Intervertebral disk of sixth cervical vertebra.obj",
+      "sha256": "fc4330356dd0aa56c50bcb356303711cc9b7e96b2b7e30e7031547c83806d86a"
+    },
+    "FJ3221": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of seventh cervical vertebra",
+      "fma": "FMA13900",
+      "representation": "BP23990",
+      "filename": "FJ3221_BP23990_FMA13900_Intervertebral disk of seventh cervical vertebra.obj",
+      "sha256": "b766aa63a293d3de68c761ca4a4501d0278cfa5c4b7c481c24bc9fbe782e374b"
+    },
+    "FJ3222": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of first thoracic vertebra",
+      "fma": "FMA10458",
+      "representation": "BP23623",
+      "filename": "FJ3222_BP23623_FMA10458_Intervertebral disk of first thoracic vertebra.obj",
+      "sha256": "f5c2af84b26e8bd1010f67c6ba2194bf54c3e541b6d089c114ce933ce7b641bb"
+    },
+    "FJ3223": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of second thoracic vertebra",
+      "fma": "FMA13495",
+      "representation": "BP23787",
+      "filename": "FJ3223_BP23787_FMA13495_Intervertebral disk of second thoracic vertebra.obj",
+      "sha256": "e4f42fbb1ff973a61a566fb4a9ab4e0757f2f110544cc75eed6d3fbbf9a784df"
+    },
+    "FJ3224": {
+      "target": "intervertebral_discs",
+      "name": "Intervertebral disk of third thoracic vertebra",
+      "fma": "FMA13500",
+      "representation": "BP23785",
+      "filename": "FJ3224_BP23785_FMA13500_Intervertebral disk of third thoracic vertebra.obj",
+      "sha256": "fb5a2310f93e646d982c8cd75104df95aa5e4633a79f05342acd9ee4f64ec7a9"
+    },
+    "FJ3237": {
+      "target": "clavicle_l",
+      "name": "Left clavicle",
+      "fma": "FMA13323",
+      "representation": "BP23283",
+      "filename": "FJ3237_BP23283_FMA13323_Left clavicle.obj",
+      "sha256": "a7eda265732db6c87ab0fb8c8f78a274882ceca59510991b0e7b32078c08152f"
+    },
+    "FJ3239": {
+      "target": "costal_cartilage",
+      "name": "Left first costal cartilage",
+      "fma": "FMA8005",
+      "representation": "BP21373",
+      "filename": "FJ3239_BP21373_FMA8005_Left first costal cartilage.obj",
+      "sha256": "5ae7390557de025f0be9a3044664d2996e442013688e27dfc18e323001eb32fb"
+    },
+    "FJ3242": {
+      "target": "costal_cartilage",
+      "name": "Left second costal cartilage",
+      "fma": "FMA8031",
+      "representation": "BP22752",
+      "filename": "FJ3242_BP22752_FMA8031_Left second costal cartilage.obj",
+      "sha256": "33ec240cf5e4f5dd11a5ee3b19ce2d026baa207650729be12134852a64b6a732"
+    },
+    "FJ3245": {
+      "target": "costal_cartilage",
+      "name": "Left third costal cartilage",
+      "fma": "FMA8058",
+      "representation": "BP22750",
+      "filename": "FJ3245_BP22750_FMA8058_Left third costal cartilage.obj",
+      "sha256": "bf21ca805673e90d2fa277bd369b1f9b427de0ad7aa8291144ec7248b3b689fe"
+    },
+    "FJ3248": {
+      "target": "costal_cartilage",
+      "name": "Left fourth costal cartilage",
+      "fma": "FMA8167",
+      "representation": "BP22751",
+      "filename": "FJ3248_BP22751_FMA8167_Left fourth costal cartilage.obj",
+      "sha256": "9b35ba20fb4eb7f2e9f71cb71b1d3fa0bce4fa132106b9186bf624f8993d7154"
+    },
+    "FJ3251": {
+      "target": "costal_cartilage",
+      "name": "Left fifth costal cartilage",
+      "fma": "FMA8112",
+      "representation": "BP21380",
+      "filename": "FJ3251_BP21380_FMA8112_Left fifth costal cartilage.obj",
+      "sha256": "46de52741e3407a108c40a584714afc0aa6201818ea4dab0fe162583d3c4bbcb"
+    },
+    "FJ3254": {
+      "target": "costal_cartilage",
+      "name": "Left sixth costal cartilage",
+      "fma": "FMA8221",
+      "representation": "BP21377",
+      "filename": "FJ3254_BP21377_FMA8221_Left sixth costal cartilage.obj",
+      "sha256": "53dfca2e5124c10f68f68cc4b2ef01c4edebc3124a5ed61fe06d46befa28ab68"
+    },
+    "FJ3255": {
+      "target": "costal_cartilage",
+      "name": "Left seventh costal cartilage",
+      "fma": "FMA8275",
+      "representation": "BP22753",
+      "filename": "FJ3255_BP22753_FMA8275_Left seventh costal cartilage.obj",
+      "sha256": "80a1b623c7d3805f51d141d783bc148f3e1a216b77620a2953ca940c00784528"
+    },
+    "FJ3259": {
+      "target": "femur_l",
+      "name": "Left femur",
+      "fma": "FMA24475",
+      "representation": "BP23820",
+      "filename": "FJ3259_BP23820_FMA24475_Left femur.obj",
+      "sha256": "caaeea4b7fd4ff7b5065b03a991c47e35a57f2aa7bac793f52b06a704c7eca53"
+    },
+    "FJ3260": {
+      "target": "lower_leg_l",
+      "name": "Left fibula",
+      "fma": "FMA24481",
+      "representation": "BP24067",
+      "filename": "FJ3260_BP24067_FMA24481_Left fibula.obj",
+      "sha256": "94d8f624931202824a1394bd12f583d8a3944c2a96ffd286c2d09d517c6e6120"
+    },
+    "FJ3262": {
+      "target": "humerus_l",
+      "name": "Left humerus",
+      "fma": "FMA23131",
+      "representation": "BP24066",
+      "filename": "FJ3262_BP24066_FMA23131_Left humerus.obj",
+      "sha256": "c9512362bc5bb07b29292a5444eda8be7f6f6a0959f59213a695bc6323aa0010"
+    },
+    "FJ3277": {
+      "target": "forearm_l",
+      "name": "Left radius",
+      "fma": "FMA23465",
+      "representation": "BP23197",
+      "filename": "FJ3277_BP23197_FMA23465_Left radius.obj",
+      "sha256": "ebc1afbbf440d816b93d95a2381d82188491924a806bf0a4eb564ceb50a87f4f"
+    },
+    "FJ3282": {
+      "target": "lower_leg_l",
+      "name": "Left tibia",
+      "fma": "FMA24478",
+      "representation": "BP23963",
+      "filename": "FJ3282_BP23963_FMA24478_Left tibia.obj",
+      "sha256": "38346f7a254ac8f574facdbed1099a7894b87ebee06d1151dcee41583680e5da"
+    },
+    "FJ3286": {
+      "target": "forearm_l",
+      "name": "Left ulna",
+      "fma": "FMA23468",
+      "representation": "BP23154",
+      "filename": "FJ3286_BP23154_FMA23468_Left ulna.obj",
+      "sha256": "58cf7a9d905ac649ff38bb8b75e5d9cb1c26dd11574052e70dd8d29766dee734"
+    },
+    "FJ3288": {
+      "target": "pelvis",
+      "name": "Left hip bone",
+      "fma": "FMA16587",
+      "representation": "BP23152",
+      "filename": "FJ3288_BP23152_FMA16587_Left hip bone.obj",
+      "sha256": "7f1304382fe7882e2172d5367ee996a363da872f0981bd889a0c7a820147d384"
+    },
+    "FJ3290": {
+      "target": "sternum",
+      "name": "Manubrium",
+      "fma": "FMA7486",
+      "representation": "BP22794",
+      "filename": "FJ3290_BP22794_FMA7486_Manubrium.obj",
+      "sha256": "734e95c8265b6458f2db41a04c61ba706ed9b55ea1aefa9d0a8f048310651a68"
+    },
+    "FJ3333": {
+      "target": "costal_cartilage",
+      "name": "Right first costal cartilage",
+      "fma": "FMA7875",
+      "representation": "BP21366",
+      "filename": "FJ3333_BP21366_FMA7875_Right first costal cartilage.obj",
+      "sha256": "5c8d82a785fb34d753164a0d3f5368c82c84f06821d2e3e29bbe22080d2caf33"
+    },
+    "FJ3335": {
+      "target": "costal_cartilage",
+      "name": "Right second costal cartilage",
+      "fma": "FMA7886",
+      "representation": "BP21383",
+      "filename": "FJ3335_BP21383_FMA7886_Right second costal cartilage.obj",
+      "sha256": "98f173ff6aa109c173cf9401fe2843cce125fbe4c37dec3cdca20b51084d94d5"
+    },
+    "FJ3337": {
+      "target": "costal_cartilage",
+      "name": "Right third costal cartilage",
+      "fma": "FMA7913",
+      "representation": "BP21360",
+      "filename": "FJ3337_BP21360_FMA7913_Right third costal cartilage.obj",
+      "sha256": "fce39adfab01b0619df6143fc03da771e7be9e0dc2d253a0402784dead4679b1"
+    },
+    "FJ3339": {
+      "target": "costal_cartilage",
+      "name": "Right fourth costal cartilage",
+      "fma": "FMA7976",
+      "representation": "BP21410",
+      "filename": "FJ3339_BP21410_FMA7976_Right fourth costal cartilage.obj",
+      "sha256": "2e6f362cb2e2541cdd379e2d7286f5719c666e1d204076c302719b13978034ad"
+    },
+    "FJ3341": {
+      "target": "costal_cartilage",
+      "name": "Right fifth costal cartilage",
+      "fma": "FMA8070",
+      "representation": "BP21376",
+      "filename": "FJ3341_BP21376_FMA8070_Right fifth costal cartilage.obj",
+      "sha256": "7d6a9cf8835d7d58e44c1029b27612432786c258e77abe5b629e01627c5abb4f"
+    },
+    "FJ3343": {
+      "target": "costal_cartilage",
+      "name": "Right sixth costal cartilage",
+      "fma": "FMA8194",
+      "representation": "BP22071",
+      "filename": "FJ3343_BP22071_FMA8194_Right sixth costal cartilage.obj",
+      "sha256": "21254bf943da0b309de0f6719cbf1c09539a65545a5e706b068f1261452bcf84"
+    },
+    "FJ3345": {
+      "target": "costal_cartilage",
+      "name": "Right seventh costal cartilage",
+      "fma": "FMA8248",
+      "representation": "BP21381",
+      "filename": "FJ3345_BP21381_FMA8248_Right seventh costal cartilage.obj",
+      "sha256": "62db8ee22c64127930c5c3451dcd841267d49ff8add3294f10d7a9dad9ea5b84"
+    },
+    "FJ3349": {
+      "target": "forearm_r",
+      "name": "Right radius",
+      "fma": "FMA23464",
+      "representation": "BP23239",
+      "filename": "FJ3349_BP23239_FMA23464_Right radius.obj",
+      "sha256": "c04d4b27108c2a8764e0eb8c7b6505ff2b212e7993c5184a759f3f3a1ec305e6"
+    },
+    "FJ3362": {
+      "target": "clavicle_r",
+      "name": "Right clavicle",
+      "fma": "FMA13322",
+      "representation": "BP23174",
+      "filename": "FJ3362_BP23174_FMA13322_Right clavicle.obj",
+      "sha256": "ea1c86d112c0635759ecf6ca9633b023b87e16511f01d6ef165b98d729316970"
+    },
+    "FJ3365": {
+      "target": "femur_r",
+      "name": "Right femur",
+      "fma": "FMA24474",
+      "representation": "BP23346",
+      "filename": "FJ3365_BP23346_FMA24474_Right femur.obj",
+      "sha256": "4ecf1a20a04bcf7963c23fde40e41bef9842c4a584337ea131c6a090bd53e9cb"
+    },
+    "FJ3366": {
+      "target": "lower_leg_r",
+      "name": "Right fibula",
+      "fma": "FMA24480",
+      "representation": "BP23268",
+      "filename": "FJ3366_BP23268_FMA24480_Right fibula.obj",
+      "sha256": "64272264d3aba3cd3226a1d2df47008c4f4375df52367be85df765dac83cdba6"
+    },
+    "FJ3368": {
+      "target": "humerus_r",
+      "name": "Right humerus",
+      "fma": "FMA23130",
+      "representation": "BP23164",
+      "filename": "FJ3368_BP23164_FMA23130_Right humerus.obj",
+      "sha256": "0ad8a599aa3189fe4085c3d2d9b51f38c4aa46dcc8491769b4d5a03fc5666e38"
+    },
+    "FJ3387": {
+      "target": "lower_leg_r",
+      "name": "Right tibia",
+      "fma": "FMA24477",
+      "representation": "BP23960",
+      "filename": "FJ3387_BP23960_FMA24477_Right tibia.obj",
+      "sha256": "5fe201dfb80da682439c70444d97c705b9b3079b340aec00406074a304688d61"
+    },
+    "FJ3391": {
+      "target": "forearm_r",
+      "name": "Right ulna",
+      "fma": "FMA23467",
+      "representation": "BP23195",
+      "filename": "FJ3391_BP23195_FMA23467_Right ulna.obj",
+      "sha256": "dee852d107cd345be4461734f8155f01799352bacf4505471c4c1f82f676683b"
+    },
+    "FJ3393": {
+      "target": "pelvis",
+      "name": "Sacrum",
+      "fma": "FMA16202",
+      "representation": "BP22840",
+      "filename": "FJ3393_BP22840_FMA16202_Sacrum.obj",
+      "sha256": "075790fa7c698f2128c83c9321167a19f67d09830cbc93b465619b4ac86bd7e6"
+    },
+    "FJ3411": {
+      "target": "aorta",
+      "name": "Arch of aorta",
+      "fma": "FMA3768",
+      "representation": "BP23913",
+      "filename": "FJ3411_BP23913_FMA3768_Arch of aorta.obj",
+      "sha256": "6b72258bcc413abbcf6193e11575933d08f3ba960b52a7b8462a7b0ccb4607eb"
+    },
+    "FJ3413": {
+      "target": "aorta",
+      "name": "Ascending aorta",
+      "fma": "FMA3736",
+      "representation": "BP20272",
+      "filename": "FJ3413_BP20272_FMA3736_Ascending aorta.obj",
+      "sha256": "6903aed5746a4e210ebd7c0a15bba69707b2ef29398b97903bc2815c2f82c2bc"
+    },
+    "FJ3427": {
+      "target": "aorta",
+      "name": "Descending aorta",
+      "fma": "FMA3784",
+      "representation": "BP23707",
+      "filename": "FJ3427_BP23707_FMA3784_Descending aorta.obj",
+      "sha256": "5d461cda0a71eaa0136f3a13bf1938ad7660ee3e4cc1750eb4ac865c91ba4668"
+    },
+    "FJ3441": {
+      "target": "vena_cava_inferior",
+      "name": "Inferior vena cava",
+      "fma": "FMA10951",
+      "representation": "BP23720",
+      "filename": "FJ3441_BP23720_FMA10951_Inferior vena cava.obj",
+      "sha256": "22cee979046d6ade5883a10e2eca4b08222403e7e1adf5802973a21ee6b44b97"
+    },
+    "FJ3645": {
+      "target": "vena_cava_superior",
+      "name": "Superior vena cava",
+      "fma": "FMA4720",
+      "representation": "BP23624",
+      "filename": "FJ3645_BP23624_FMA4720_Superior vena cava.obj",
+      "sha256": "48a2c870ff2dbb3f6eef1817cf0ebf57501c78f0726787d3a40424178095e902"
+    },
+    "FJ3659": {
+      "target": "vena_cava_inferior",
+      "name": "Inferior vena cava",
+      "fma": "FMA10951",
+      "representation": "BP23720",
+      "filename": "FJ3659_BP23720_FMA10951_Inferior vena cava.obj",
+      "sha256": "e795b17885e03eb14174a527ebc0467b003fd1dc3e5b96c7a327e21b3dc4fe5b"
+    },
+    "FJ3667M": {
+      "target": "costal_cartilage",
+      "name": "Right tenth costal cartilage",
+      "fma": "FMA8464",
+      "representation": "BP21440",
+      "filename": "FJ3667M_BP21440_FMA8464_Right tenth costal cartilage.obj",
+      "sha256": "db3fd2a54736116c611ec9608533607e95bab0be4bbef221d4c9237000175604"
+    },
+    "FJ3667": {
+      "target": "costal_cartilage",
+      "name": "Left tenth costal cartilage",
+      "fma": "FMA8491",
+      "representation": "BP22463",
+      "filename": "FJ3667_BP22463_FMA8491_Left tenth costal cartilage.obj",
+      "sha256": "2de810fb46622f4caf916860533c97579162c0f960a495f9eba7fae2fcf3d268"
+    },
+    "FJ3668M": {
+      "target": "costal_cartilage",
+      "name": "Right eighth costal cartilage",
+      "fma": "FMA8302",
+      "representation": "BP21439",
+      "filename": "FJ3668M_BP21439_FMA8302_Right eighth costal cartilage.obj",
+      "sha256": "37e3c0c6c44db5b090699686fb67d60c46cca57678b5f111773043edf24da873"
+    },
+    "FJ3668": {
+      "target": "costal_cartilage",
+      "name": "Left eighth costal cartilage",
+      "fma": "FMA8329",
+      "representation": "BP22462",
+      "filename": "FJ3668_BP22462_FMA8329_Left eighth costal cartilage.obj",
+      "sha256": "8579345813434c27a5575dc6fb3055e7b93a43c028b518f01ef10053cf7372be"
+    },
+    "FJ3669M": {
+      "target": "costal_cartilage",
+      "name": "Right ninth costal cartilage",
+      "fma": "FMA8383",
+      "representation": "BP21430",
+      "filename": "FJ3669M_BP21430_FMA8383_Right ninth costal cartilage.obj",
+      "sha256": "421396b89396541acf22d0bd0a30a884ef4e2e852f403c704b6b39aab2ffb511"
+    },
+    "FJ3669": {
+      "target": "costal_cartilage",
+      "name": "Left ninth costal cartilage",
+      "fma": "FMA8410",
+      "representation": "BP22484",
+      "filename": "FJ3669_BP22484_FMA8410_Left ninth costal cartilage.obj",
+      "sha256": "3fd162a897326bac9f391b159e10139ecdd1b1900ce989661172817b88ed8eea"
+    },
+    "FJ3670": {
+      "target": "thyroid",
+      "name": "Isthmus of thyroid gland",
+      "fma": "FMA49178",
+      "representation": "BP21406",
+      "filename": "FJ3670_BP21406_FMA49178_Isthmus of thyroid gland.obj",
+      "sha256": "798a3b54f78eb3cc20f118b914202855e003b252a7e479f022fe1c2d6b9b14c0"
+    },
+    "FJ3671": {
+      "target": "thyroid",
+      "name": "Left lobe of thyroid gland",
+      "fma": "FMA13369",
+      "representation": "BP21433",
+      "filename": "FJ3671_BP21433_FMA13369_Left lobe of thyroid gland.obj",
+      "sha256": "2a137c718b0f7f6150978730c78f9003db6dce5324e31ba5cb368d6ce7f57c58"
+    },
+    "FJ3672": {
+      "target": "thyroid",
+      "name": "Right lobe of thyroid gland",
+      "fma": "FMA13368",
+      "representation": "BP19828",
+      "filename": "FJ3672_BP19828_FMA13368_Right lobe of thyroid gland.obj",
+      "sha256": "579d28267ec22b2536878fe2c78947f812d60e3ce3b9e5621f1faab7ce6f63f2"
+    },
+    "FJ4426": {
+      "target": "spinal_cord",
+      "name": "Neural tissue of spinal cord",
+      "fma": "FMA242005",
+      "representation": "BP29816",
+      "filename": "FJ4426_BP29816_FMA242005_Neural tissue of spinal cord.obj",
+      "sha256": "16a3dbf5a0fbc6334df956071a8e27b4f538a9d1f18178919984df0856aa7053"
+    },
+    "FJ6533": {
+      "target": "bronchi",
+      "name": "Left main bronchus",
+      "fma": "FMA7396",
+      "representation": "BP23336",
+      "filename": "FJ6533_BP23336_FMA7396_Left main bronchus.obj",
+      "sha256": "cb361618c33118d493ad332b5804c32bea9f0873c8006da7bf5394feb11f342f"
+    },
+    "FJ6583": {
+      "target": "bronchi",
+      "name": "Right main bronchus",
+      "fma": "FMA7395",
+      "representation": "BP29545",
+      "filename": "FJ6583_BP29545_FMA7395_Right main bronchus.obj",
+      "sha256": "1c6232e43c7b153a275f274d1a71f82d3a5a5049693579e9e5a8b56a3b128bfc"
+    },
+    "FJ6595": {
+      "target": "lung_l",
+      "name": "Parenchyma of apicoposterior bronchopulmonary segment",
+      "fma": "FMA27368",
+      "representation": "BP29727",
+      "filename": "FJ6595_BP29727_FMA27368_Parenchyma of apicoposterior bronchopulmonary segment.obj",
+      "sha256": "7ea4893b69f3939ab0759329314e82e08b8843cdd5284f495e72c152ba99c501"
+    },
+    "FJ6596": {
+      "target": "lung_l",
+      "name": "Parenchyma of left posterior basal bronchopulmonary segment",
+      "fma": "FMA27394",
+      "representation": "BP29748",
+      "filename": "FJ6596_BP29748_FMA27394_Parenchyma of left posterior basal bronchopulmonary segment.obj",
+      "sha256": "9118fad4b7ec3961f631e9c823bb2e26c3d0d4f22b7e4b84ca7a527ce3097bb2"
+    },
+    "FJ6597": {
+      "target": "lung_l",
+      "name": "Parenchyma of apicoposterior bronchopulmonary segment",
+      "fma": "FMA27368",
+      "representation": "BP29727",
+      "filename": "FJ6597_BP29727_FMA27368_Parenchyma of apicoposterior bronchopulmonary segment.obj",
+      "sha256": "cdb94282a4b2eff1f5382f3807413e277323b242878f77e81de8defba87aa6e0"
+    },
+    "FJ6598": {
+      "target": "lung_l",
+      "name": "Parenchyma of left anterior bronchopulmonary segment",
+      "fma": "FMA27374",
+      "representation": "BP29733",
+      "filename": "FJ6598_BP29733_FMA27374_Parenchyma of left anterior bronchopulmonary segment.obj",
+      "sha256": "bd5397777af624b53aec390f917b1943e993ca05523ccd052c3e2c0406a75523"
+    },
+    "FJ6599": {
+      "target": "lung_l",
+      "name": "Parenchyma of superior lingular bronchopulmonary segment",
+      "fma": "FMA27375",
+      "representation": "BP29752",
+      "filename": "FJ6599_BP29752_FMA27375_Parenchyma of superior lingular bronchopulmonary segment.obj",
+      "sha256": "29ed36210a5c1c838f75392b1613a1be7cabf6a652f67cdc0885237ca8375a3a"
+    },
+    "FJ6600": {
+      "target": "lung_l",
+      "name": "Parenchyma of inferior lingular bronchopulmonary segment",
+      "fma": "FMA27376",
+      "representation": "BP29730",
+      "filename": "FJ6600_BP29730_FMA27376_Parenchyma of inferior lingular bronchopulmonary segment.obj",
+      "sha256": "75e86567fbaa11cc44a2b8762805634483ed65b2cce989f86cab4d6c5aa91daf"
+    },
+    "FJ6601": {
+      "target": "lung_l",
+      "name": "Parenchyma of left superior bronchopulmonary segment",
+      "fma": "FMA27386",
+      "representation": "BP29750",
+      "filename": "FJ6601_BP29750_FMA27386_Parenchyma of left superior bronchopulmonary segment.obj",
+      "sha256": "c8b7c7829ce551fe05164dd3ec36219683ae835c4d2d5d208d80d5d7056cce4c"
+    },
+    "FJ6602": {
+      "target": "lung_l",
+      "name": "Parenchyma of left anterior basal bronchopulmonary segment",
+      "fma": "FMA27392",
+      "representation": "BP29736",
+      "filename": "FJ6602_BP29736_FMA27392_Parenchyma of left anterior basal bronchopulmonary segment.obj",
+      "sha256": "1e566045c052a67b15451bc8b19418c2002e0edd5a13d9888e508ce3e76306ef"
+    },
+    "FJ6603": {
+      "target": "lung_l",
+      "name": "Parenchyma of left lateral basal bronchopulmonary segment",
+      "fma": "FMA27390",
+      "representation": "BP29740",
+      "filename": "FJ6603_BP29740_FMA27390_Parenchyma of left lateral basal bronchopulmonary segment.obj",
+      "sha256": "31cb5ac0e564a3fc261454cc6bbf92f9209af0a4c8dc6a8ffd5f66aee7cdadf6"
+    },
+    "FJ6604": {
+      "target": "lung_r",
+      "name": "Parenchyma of right apical bronchopulmonary segment",
+      "fma": "FMA27369",
+      "representation": "BP29747",
+      "filename": "FJ6604_BP29747_FMA27369_Parenchyma of right apical bronchopulmonary segment.obj",
+      "sha256": "1c7ce21579d68bfe40b634afe28fc1879119563b49f810a3f8be3487743c24ac"
+    },
+    "FJ6605": {
+      "target": "lung_r",
+      "name": "Parenchyma of right posterior basal bronchopulmonary segment",
+      "fma": "FMA27393",
+      "representation": "BP29757",
+      "filename": "FJ6605_BP29757_FMA27393_Parenchyma of right posterior basal bronchopulmonary segment.obj",
+      "sha256": "34e470e53185584a1426de78f5acc10010d15613ef4bd1b6f621f0c3b847b14d"
+    },
+    "FJ6606": {
+      "target": "lung_r",
+      "name": "Parenchyma of right posterior bronchopulmonary segment",
+      "fma": "FMA27371",
+      "representation": "BP29759",
+      "filename": "FJ6606_BP29759_FMA27371_Parenchyma of right posterior bronchopulmonary segment.obj",
+      "sha256": "93aed0947f6b07097b8ffa5919add13a43ac2ee28057fd71d1c33608dfe947db"
+    },
+    "FJ6607": {
+      "target": "lung_r",
+      "name": "Parenchyma of right anterior bronchopulmonary segment",
+      "fma": "FMA27373",
+      "representation": "BP29754",
+      "filename": "FJ6607_BP29754_FMA27373_Parenchyma of right anterior bronchopulmonary segment.obj",
+      "sha256": "6974afbef91d64cd79f72ce4610817d410070d1c3dbefbf45e4534618de0eb9e"
+    },
+    "FJ6608": {
+      "target": "lung_r",
+      "name": "Parenchyma of lateral bronchopulmonary segment",
+      "fma": "FMA27452",
+      "representation": "BP29731",
+      "filename": "FJ6608_BP29731_FMA27452_Parenchyma of lateral bronchopulmonary segment.obj",
+      "sha256": "27532577854c67efca554e397a377f78028788f26b0f9a918ef2df5bc5279622"
+    },
+    "FJ6609": {
+      "target": "lung_r",
+      "name": "Parenchyma of medial bronchopulmonary segment",
+      "fma": "FMA27448",
+      "representation": "BP29735",
+      "filename": "FJ6609_BP29735_FMA27448_Parenchyma of medial bronchopulmonary segment.obj",
+      "sha256": "03b2794808796e8370c11263c7a9a599779b7bac72e58387414c3c60d7a3a7c3"
+    },
+    "FJ6610": {
+      "target": "lung_r",
+      "name": "Parenchyma of right superior bronchopulmonary segment",
+      "fma": "FMA27385",
+      "representation": "BP29745",
+      "filename": "FJ6610_BP29745_FMA27385_Parenchyma of right superior bronchopulmonary segment.obj",
+      "sha256": "15d635ce8fd7c4ead1c9fe7d4c38ec33ce3187857c52fd83eea4b1d735a4b3c8"
+    },
+    "FJ6611": {
+      "target": "lung_r",
+      "name": "Parenchyma of right anterior basal bronchopulmonary segment",
+      "fma": "FMA27391",
+      "representation": "BP29753",
+      "filename": "FJ6611_BP29753_FMA27391_Parenchyma of right anterior basal bronchopulmonary segment.obj",
+      "sha256": "f07524ff4d25a2473e6137f1153255be9e1f0b5793467a65aa08f8325a6c4547"
+    },
+    "FJ6612": {
+      "target": "lung_r",
+      "name": "Parenchyma of right lateral basal bronchopulmonary segment",
+      "fma": "FMA27389",
+      "representation": "BP29741",
+      "filename": "FJ6612_BP29741_FMA27389_Parenchyma of right lateral basal bronchopulmonary segment.obj",
+      "sha256": "c92b62bcd36076479b00ae78cb094289cd68f54202f48389450f36db12500256"
+    },
+    "FJ7462M": {
+      "target": "brain",
+      "name": "Right precuneus",
+      "fma": "FMA72673",
+      "representation": "BP29930",
+      "filename": "FJ7462M_BP29930_FMA72673_Right precuneus.obj",
+      "sha256": "b79d31c480296763aa56f29aba364f739053ac23a0707947eefd2355e619ad58"
+    },
+    "FJ7462": {
+      "target": "brain",
+      "name": "Left precuneus",
+      "fma": "FMA72674",
+      "representation": "BP29926",
+      "filename": "FJ7462_BP29926_FMA72674_Left precuneus.obj",
+      "sha256": "862da9144e77c8f8ba57ddf891e3840de623fd56466f9c108514bbb8a2719675"
+    },
+    "FJ7463M": {
+      "target": "brain",
+      "name": "Right superior parietal lobule",
+      "fma": "FMA72671",
+      "representation": "BP22214",
+      "filename": "FJ7463M_BP22214_FMA72671_Right superior parietal lobule.obj",
+      "sha256": "422948376b4795386e3c2eeedae94530e7b92e530df5c6f1a32ad2338527b82f"
+    },
+    "FJ7463": {
+      "target": "brain",
+      "name": "Left superior parietal lobule",
+      "fma": "FMA72672",
+      "representation": "BP22159",
+      "filename": "FJ7463_BP22159_FMA72672_Left superior parietal lobule.obj",
+      "sha256": "9c37400a0047439901bc872d1255b83ff4c84774564c77557efa2c15b3649e6b"
+    },
+    "FJ7465M": {
+      "target": "brain",
+      "name": "Right anterior orbital gyrus",
+      "fma": "FMA256198",
+      "representation": "BP29916",
+      "filename": "FJ7465M_BP29916_FMA256198_Right anterior orbital gyrus.obj",
+      "sha256": "09576da7e67c3a3d4d75e95d155138fd45f14b22fd595703f9a51e41c32b935a"
+    },
+    "FJ7465": {
+      "target": "brain",
+      "name": "Left anterior orbital gyrus",
+      "fma": "FMA256200",
+      "representation": "BP29911",
+      "filename": "FJ7465_BP29911_FMA256200_Left anterior orbital gyrus.obj",
+      "sha256": "002e84a975f6c26b5a68094a1576a3aee80f55a11ab645d3adeee091d68962ac"
+    },
+    "FJ7466M": {
+      "target": "brain",
+      "name": "Right lateral orbital gyrus",
+      "fma": "FMA72756",
+      "representation": "BP29920",
+      "filename": "FJ7466M_BP29920_FMA72756_Right lateral orbital gyrus.obj",
+      "sha256": "a25229cc5a70693fa5e3436df878850c0feac6863a2132dd8f68a44e198c8639"
+    },
+    "FJ7466": {
+      "target": "brain",
+      "name": "Left lateral orbital gyrus",
+      "fma": "FMA72757",
+      "representation": "BP29925",
+      "filename": "FJ7466_BP29925_FMA72757_Left lateral orbital gyrus.obj",
+      "sha256": "a1a988a7f55e0901bebbf8bf17c9cf897a850bd4a75362023b0dbef5548c9d8b"
+    },
+    "FJ7467M": {
+      "target": "brain",
+      "name": "Right medial orbital gyrus",
+      "fma": "FMA72758",
+      "representation": "BP29929",
+      "filename": "FJ7467M_BP29929_FMA72758_Right medial orbital gyrus.obj",
+      "sha256": "65dd56dc8726f7cddfb5cd788a8eca68ec70a448265d5303d5e7149a78adebdb"
+    },
+    "FJ7467": {
+      "target": "brain",
+      "name": "Left medial orbital gyrus",
+      "fma": "FMA72759",
+      "representation": "BP29924",
+      "filename": "FJ7467_BP29924_FMA72759_Left medial orbital gyrus.obj",
+      "sha256": "77f98495380b4ef0293021e404c1d55f86b03f4ae64e4f4babf092499e03b509"
+    },
+    "FJ7468M": {
+      "target": "brain",
+      "name": "Right posterior orbital gyrus",
+      "fma": "FMA80187",
+      "representation": "BP29918",
+      "filename": "FJ7468M_BP29918_FMA80187_Right posterior orbital gyrus.obj",
+      "sha256": "3cf80e55f9b44de75dd78128068576b0e2625e7217056359f42ca3e5c1c47af4"
+    },
+    "FJ7468": {
+      "target": "brain",
+      "name": "Left posterior orbital gyrus",
+      "fma": "FMA80188",
+      "representation": "BP29931",
+      "filename": "FJ7468_BP29931_FMA80188_Left posterior orbital gyrus.obj",
+      "sha256": "9e8457534de9697799e7b1f9fa8d1db4edd651278b2961e93037d9f4fb32a174"
+    },
+    "FJ7469M": {
+      "target": "brain",
+      "name": "Right straight gyrus",
+      "fma": "FMA72659",
+      "representation": "BP29910",
+      "filename": "FJ7469M_BP29910_FMA72659_Right straight gyrus.obj",
+      "sha256": "e8815236b093437b264412a5c6776def2e62f022f9eab6f19bf853f84d629045"
+    },
+    "FJ7469": {
+      "target": "brain",
+      "name": "Left straight gyrus",
+      "fma": "FMA72660",
+      "representation": "BP29922",
+      "filename": "FJ7469_BP29922_FMA72660_Left straight gyrus.obj",
+      "sha256": "3e4c6f8fcd00333350c77861486cdd84c8eed6c4a9f120c0fff742e6c8211948"
+    },
+    "FJ7470M": {
+      "target": "cingulate_r",
+      "name": "Right cingulate gyrus",
+      "fma": "FMA72717",
+      "representation": "BP23974",
+      "filename": "FJ7470M_BP23974_FMA72717_Right cingulate gyrus.obj",
+      "sha256": "f253cd14553fded9c8e468eeb7338f0b9d3fd83654c9ee1d75ff000dad809e9f"
+    },
+    "FJ7470": {
+      "target": "cingulate_l",
+      "name": "Left cingulate gyrus",
+      "fma": "FMA72718",
+      "representation": "BP20829",
+      "filename": "FJ7470_BP20829_FMA72718_Left cingulate gyrus.obj",
+      "sha256": "fc45f2b5c6086d04bce56e6201c967121822b2999291ce92fdc88ef5a863b915"
+    },
+    "FJ7471M": {
+      "target": "brain",
+      "name": "Right cuneus",
+      "fma": "FMA72679",
+      "representation": "BP29915",
+      "filename": "FJ7471M_BP29915_FMA72679_Right cuneus.obj",
+      "sha256": "ca9aa9bd102eaaafb3e45942fc01c5ba6814141dafd244708a6615a35a93dc6c"
+    },
+    "FJ7471": {
+      "target": "brain",
+      "name": "Left cuneus",
+      "fma": "FMA72680",
+      "representation": "BP29919",
+      "filename": "FJ7471_BP29919_FMA72680_Left cuneus.obj",
+      "sha256": "73c145d98459fe3af73b2024b91630c90f5b70b2ec650e91b7b3ca3655b1274a"
+    },
+    "FJ7472M": {
+      "target": "brain",
+      "name": "Right fusiform gyrus",
+      "fma": "FMA72689",
+      "representation": "BP24018",
+      "filename": "FJ7472M_BP24018_FMA72689_Right fusiform gyrus.obj",
+      "sha256": "b9c10f3eee2fb2df89c7bc44aa2fc9ed8f83f357e79657e79ad754d0a3bdffcd"
+    },
+    "FJ7472": {
+      "target": "brain",
+      "name": "Left fusiform gyrus",
+      "fma": "FMA72690",
+      "representation": "BP20995",
+      "filename": "FJ7472_BP20995_FMA72690_Left fusiform gyrus.obj",
+      "sha256": "b7010be8c87e1e9080258028c9a223408c02b7f1bcbf61bdfaa0d48715e53ad6"
+    },
+    "FJ7473M": {
+      "target": "brain",
+      "name": "Right inferior temporal gyrus",
+      "fma": "FMA72687",
+      "representation": "BP22176",
+      "filename": "FJ7473M_BP22176_FMA72687_Right inferior temporal gyrus.obj",
+      "sha256": "c6883a1604ad987b6d0254ee9699c3162c2f27151877610dcbd7d2c80f97c96d"
+    },
+    "FJ7473": {
+      "target": "brain",
+      "name": "Left inferior temporal gyrus",
+      "fma": "FMA72688",
+      "representation": "BP22696",
+      "filename": "FJ7473_BP22696_FMA72688_Left inferior temporal gyrus.obj",
+      "sha256": "5c9dc83eb8bef81115e6699f105d2679a2fa980d07d142d9c0028a78861d194f"
+    },
+    "FJ7474M": {
+      "target": "brain",
+      "name": "Right lateral occipital gyrus",
+      "fma": "FMA72677",
+      "representation": "BP29928",
+      "filename": "FJ7474M_BP29928_FMA72677_Right lateral occipital gyrus.obj",
+      "sha256": "e482b0fce22285a46de2242ca3ec6ebfb40a8000d9ad3f8f3d5c9590deb26266"
+    },
+    "FJ7474": {
+      "target": "brain",
+      "name": "Left lateral occipital gyrus",
+      "fma": "FMA72678",
+      "representation": "BP29927",
+      "filename": "FJ7474_BP29927_FMA72678_Left lateral occipital gyrus.obj",
+      "sha256": "c70d6edd2319f537e027e6a476af2d0d377d9f22e07a547174fae19d5b0a6108"
+    },
+    "FJ7475M": {
+      "target": "brain",
+      "name": "Right lingual gyrus",
+      "fma": "FMA72681",
+      "representation": "BP29912",
+      "filename": "FJ7475M_BP29912_FMA72681_Right lingual gyrus.obj",
+      "sha256": "e0b3ee38b759259e3a1b5f5087e2f2a6eef761d9fa85e47e4dd3992d220c564e"
+    },
+    "FJ7475": {
+      "target": "brain",
+      "name": "Left lingual gyrus",
+      "fma": "FMA72682",
+      "representation": "BP29917",
+      "filename": "FJ7475_BP29917_FMA72682_Left lingual gyrus.obj",
+      "sha256": "78efbe613c543f4b75b5775c9ac8ff9c2998f9028713e681bd8129156a78365a"
+    },
+    "FJ7476M": {
+      "target": "brain",
+      "name": "Right parahippocampal gyrus",
+      "fma": "FMA72705",
+      "representation": "BP22184",
+      "filename": "FJ7476M_BP22184_FMA72705_Right parahippocampal gyrus.obj",
+      "sha256": "541c9b6836ebcea582fbd4d78a98afa499a979edd0dd041f87f0b5c84e76a35e"
+    },
+    "FJ7476": {
+      "target": "brain",
+      "name": "Left parahippocampal gyrus",
+      "fma": "FMA72706",
+      "representation": "BP22707",
+      "filename": "FJ7476_BP22707_FMA72706_Left parahippocampal gyrus.obj",
+      "sha256": "0328cb7c089ef863c3ee899f048496a98ebb6cf5b439b6d83dba205f89948d05"
+    },
+    "FJ7478M": {
+      "target": "brain",
+      "name": "Right superior occipital gyrus",
+      "fma": "FMA72675",
+      "representation": "BP29921",
+      "filename": "FJ7478M_BP29921_FMA72675_Right superior occipital gyrus.obj",
+      "sha256": "0f31a80151c865b7650a1326af0faedadc6197e41949ed52919598697f0f572f"
+    },
+    "FJ7478": {
+      "target": "brain",
+      "name": "Left superior occipital gyrus",
+      "fma": "FMA72676",
+      "representation": "BP29923",
+      "filename": "FJ7478_BP29923_FMA72676_Left superior occipital gyrus.obj",
+      "sha256": "9a041dfa3d25991caa1f3863cfedd76c7300d3b9f38bedd5b064dc3b2ab5caf1"
+    },
+    "FJ7479M": {
+      "target": "brain",
+      "name": "Right superior temporal gyrus",
+      "fma": "FMA72683",
+      "representation": "BP29913",
+      "filename": "FJ7479M_BP29913_FMA72683_Right superior temporal gyrus.obj",
+      "sha256": "161625f7a1434cb04b02c8b930781ec68c57d1fa00b51665f40d3a0393bc4f55"
+    },
+    "FJ7479": {
+      "target": "brain",
+      "name": "Left superior temporal gyrus",
+      "fma": "FMA72684",
+      "representation": "BP29914",
+      "filename": "FJ7479_BP29914_FMA72684_Left superior temporal gyrus.obj",
+      "sha256": "81446a29e939e6afe5d1889d3dd564c43ef719e6a2fb955d917828a90a51e607"
+    }
+  }
+}

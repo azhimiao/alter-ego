@@ -1,0 +1,441 @@
+.root {
+  --ink: #0f243c;
+  --muted: #50657a;
+  --blue: #036b9d;
+  --line: rgb(48 82 116 / 16%);
+  --pale: rgb(2 132 199 / 8%);
+  width: 100%;
+  min-width: 0;
+  container-type: inline-size;
+  color: var(--ink);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.root *,
+.root *::before,
+.root *::after {
+  box-sizing: border-box;
+}
+.root :is(p, h3, h4, fieldset, legend, button, input, select) {
+  margin: 0;
+  padding: 0;
+}
+.root :is(fieldset, button, input, select) {
+  min-width: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+.root :is(button, select, input[type='radio']) {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.root button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 5px 10px;
+  gap: 5px;
+  border-radius: 9px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 560;
+}
+.root button:enabled:hover {
+  background-color: var(--pale);
+}
+.root button:disabled {
+  opacity: 0.57;
+  cursor: default;
+}
+.root :is(button, select, input, summary, [tabindex]):focus-visible,
+.duration input:focus-visible + span {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+.root svg {
+  flex-shrink: 0;
+}
+
+.toolbar,
+.presets,
+.commit,
+.coverage,
+.stats,
+.meta,
+.meta div,
+.meta span,
+.notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.toolbar h3 {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 630;
+  letter-spacing: 0.02em;
+}
+.toolbar button:last-child {
+  margin-left: auto;
+}
+.toolbar button[aria-pressed='true'],
+.presets button[aria-pressed='true'] {
+  color: #035f8c;
+  background-color: #e3f3fc;
+  box-shadow: inset 0 0 0 1px rgb(2 132 199 / 21%);
+}
+.root .primary {
+  padding: 8px 15px;
+  min-height: 39px;
+  background-color: #0375ae;
+  box-shadow:
+    0 2px 7px rgb(2 106 157 / 12%),
+    inset 0 1px 0 rgb(255 255 255 / 28%);
+  color: white;
+  white-space: nowrap;
+}
+.root .primary:enabled:hover {
+  background-color: #035e90;
+}
+.intro,
+.note,
+.empty,
+.meta,
+.coverage {
+  color: var(--muted);
+  font-size: 13px;
+}
+.root .intro {
+  margin-block: 5px 14px;
+  text-wrap: pretty;
+}
+.intro strong {
+  color: #8a4e11;
+  font-weight: 620;
+  margin-right: 8px;
+}
+.root .notice {
+  color: #14634f;
+  margin-bottom: 10px;
+  flex-wrap: nowrap;
+}
+.root .warning {
+  color: #95450b;
+  padding-block: 7px;
+}
+.root .empty {
+  padding-block: 24px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+}
+
+.root .form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.presets {
+  gap: 3px 6px;
+}
+.presets > span {
+  margin-right: 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.presets button {
+  color: #344f68;
+  background-color: rgb(255 255 255 / 68%);
+}
+.fields,
+.settings {
+  display: grid;
+  gap: 12px;
+}
+.fields {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.settings {
+  grid-template-columns: minmax(0, 1fr) minmax(265px, 37%);
+  gap: 18px;
+}
+.fields label,
+.settings :is(label, legend) {
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 560;
+  color: #374e66;
+}
+.settings small {
+  margin-left: 4px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.fields select,
+.settings input[type='text'] {
+  display: block;
+  width: 100%;
+  height: 40px;
+  margin-top: 5px;
+  padding: 0 9px;
+  border: 1px solid rgb(47 83 116 / 27%);
+  border-radius: 9px;
+  background-color: rgb(255 255 255 / 78%);
+  font-size: 14px;
+  font-weight: 450;
+  color: var(--ink);
+}
+.settings input::placeholder {
+  color: #5a7187;
+  opacity: 1;
+}
+.duration > div {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-radius: 10px;
+  background-color: rgb(50 95 134 / 8%);
+  padding: 3px;
+  margin-top: 5px;
+}
+.duration label {
+  position: relative;
+}
+.duration input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.duration span {
+  display: block;
+  text-align: center;
+  line-height: 34px;
+  white-space: nowrap;
+  border-radius: 8px;
+}
+.duration input:hover + span {
+  color: var(--blue);
+}
+.duration input:checked + span {
+  background-color: white;
+  color: var(--blue);
+  box-shadow: 0 1px 4px rgb(40 60 96 / 14%);
+}
+.root .hypothesis {
+  padding-left: 12px;
+  border-left: 2px dashed #7c3aed;
+  font-size: 15px;
+}
+.hypothesis strong {
+  margin-right: 10px;
+  color: #622cb9;
+  font-size: 13px;
+}
+.root .note:not(:empty) {
+  margin-top: 5px;
+}
+.commit {
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  gap: 12px;
+}
+.commit > div {
+  flex: 1 1 300px;
+}
+.commit b,
+.stats b,
+.coverage b {
+  color: var(--blue);
+}
+.commit .primary {
+  min-height: 42px;
+  padding-inline: 20px;
+}
+
+.row {
+  border-top: 1px solid var(--line);
+}
+.row h3 button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) 16px;
+  text-align: left;
+  min-height: 51px;
+  gap: 12px;
+  padding: 11px 6px 11px 2px;
+  font-size: 16px;
+  font-weight: 620;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.row [data-status] {
+  font-size: 13px;
+  color: var(--blue);
+}
+.row [data-status='scheduled'] {
+  color: var(--muted);
+}
+.row [data-status='complete'] {
+  color: #126450;
+}
+.row [data-status='insufficient'] {
+  color: #8c4a0b;
+}
+.row [aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.readout {
+  padding: 1px 2px 4px;
+}
+.coverage {
+  margin-top: 16px;
+  justify-content: space-between;
+}
+.readout progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  margin-block: 7px 16px;
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  background: #dfeaf3;
+  overflow: hidden;
+  accent-color: #0284c7;
+}
+.readout progress::-webkit-progress-bar {
+  background: #dfeaf3;
+}
+.readout progress::-webkit-progress-value {
+  background: #0284c7;
+  border-radius: 8px;
+}
+.readout progress::-moz-progress-bar {
+  background: #0284c7;
+  border-radius: 8px;
+}
+.readout h4 {
+  font-weight: 620;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+.stats {
+  gap: 5px 20px;
+  margin-block: 7px;
+  color: #344c63;
+}
+.stats b {
+  margin-left: 3px;
+  font-size: 16px;
+}
+.readout .note + p {
+  margin-top: 5px;
+}
+.exceptions summary {
+  display: flex;
+  width: fit-content;
+  min-height: 36px;
+  align-items: center;
+  gap: 4px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 560;
+  list-style: none;
+  cursor: pointer;
+}
+.exceptions summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.exceptions summary::-webkit-details-marker {
+  display: none;
+}
+.exceptions[open] summary svg {
+  transform: rotate(180deg);
+}
+.exceptions ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  padding: 0;
+  margin-block: 5px 10px;
+  list-style: none;
+  font-size: 13px;
+}
+.meta {
+  justify-content: space-between;
+  margin-block: 10px 14px;
+  border-top: 1px dotted rgb(62 91 120 / 30%);
+  padding-top: 5px;
+  min-height: 42px;
+}
+
+@container (max-width: 580px) {
+  .fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .settings {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 11px;
+  }
+  .form {
+    gap: 13px;
+  }
+  .presets > span {
+    width: 100%;
+  }
+  .commit .primary {
+    width: 100%;
+  }
+  .commit > div {
+    flex-basis: 100%;
+  }
+  .toolbar {
+    gap: 3px;
+  }
+  .toolbar button,
+  .presets button {
+    padding-inline: 7px;
+  }
+  .settings input[type='text'] {
+    font-size: 16px;
+  }
+  .row h3 button {
+    gap: 8px;
+    font-size: 15px;
+  }
+  .readout {
+    padding-inline: 0;
+  }
+}
+
+@container (max-width: 350px) {
+  .toolbar .primary {
+    padding-inline: 9px;
+  }
+  .toolbar h3 {
+    font-size: 16px;
+  }
+  .presets button {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+  .fields {
+    gap: 10px;
+  }
+  .fields select {
+    padding-inline: 5px;
+  }
+}

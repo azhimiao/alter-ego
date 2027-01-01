@@ -1,0 +1,6 @@
+# Authoring and numerical verification only. Tested on CPython 3.11.
+numpy==2.4.6
+scipy==1.17.1
+scikit-image==0.26.0
+fast-simplification==0.2.0
+trimesh==5.2.6

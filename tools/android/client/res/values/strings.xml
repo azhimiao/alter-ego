@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALTER EGO</string>
+    <string name="joining">正在连接电脑</string>
+    <string name="waiting">等待电脑端的配对页面…</string>
+    <string name="offline">暂时连不上电脑</string>
+    <string name="connect_help">用 USB 数据线连接自己的电脑。\n在电脑上运行「连接安卓手机」，看到新的配对码后再试。\n\n本次演示只使用模拟资料。</string>
+    <string name="no_render">页面已暂停</string>
+    <string name="restore_help">请检查电脑端的连接窗口。若反复出现这个提示，请更新 Android 系统 WebView。</string>
+    <string name="retry">重新连接</string>
+    <string name="export">此操作请在电脑端完成。</string>
+    <string name="blocked">外部页面不在此客户端中打开。</string>
+    <string name="read_failed">请选择本机中受支持的照片或资料文件。</string>
+    <string name="mic_title">允许这次语音输入？</string>
+    <string name="mic_explain">录音通过 USB 交给已连接的电脑转成文字。请只用虚构的例子，发送前核对文字。</string>
+    <string name="allow_mic">继续</string>
+    <string name="decline_mic">改用文字</string>
+    <string name="no_mic">未开启麦克风，仍可使用文字。</string>
+</resources>
